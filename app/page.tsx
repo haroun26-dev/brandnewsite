@@ -2961,6 +2961,7 @@ const SWEEPSTAKES: Listing[] = [
   {
     id: 643,
     title: "The View and Emerald Cruises and Tours Sweepstakes",
+        type: "sweepstakes",
         prizes: "1 Winner + Guest: Emerald Raiya Cruise Departing Aug 14, 2027 \u2014 Balcony Stateroom, Wi-Fi, Meals/Drinks, Gratuities, Airport Transfers, Excursions, Round-Trip Economy Air for 2 + $250 Spa Credit Per Guest (ARV $26,184); US + DC, 18+",
     frequency: "Enter Daily",
     ends: "2026-12-31",
