@@ -13,6 +13,68 @@ export interface Post {
 
 export const POSTS: Post[] = [
   {
+    slug: "sweepstakes-odds-simple-math",
+    title: "The Truth About Sweepstakes Odds: Simple Math Every Entrant Should Know",
+    description:
+      "Sweepstakes odds explained in plain language — how entries change your chances, why smaller prizes often beat huge ones, and how to use your time well.",
+    date: "December 3, 2026",
+    readTime: "5 min read",
+    content: `Every sweepstakes has odds, whether the sponsor prints them or not. Most don't. The official rules will tell you the prize, the end date, and who can enter — but almost never how many people entered. That missing number is the whole story, because your chance of winning is mostly decided by how many other entries are in the pool next to yours.
+
+You don't need to be good at math to understand this. You just need one simple idea, and it will change how you pick what to enter.
+
+## The one idea: your share of the pool
+
+Think of a drawing as a hat full of tickets. Your chance of winning is your tickets divided by all the tickets in the hat.
+
+Say a sweepstakes offers one prize and gets 10,000 entries. You entered once. Your chance is 1 out of 10,000 — that's 0.01%. Not zero, but small. If the same prize only drew 1,000 entries, your one entry is 1 out of 1,000, or 0.1% — ten times better, with the exact same effort from you.
+
+That's the part most people miss. The prize doesn't decide your odds. The size of the pool does. A $500 prize with 1,000 entries gives you a better chance than a $50,000 prize with 500,000 entries, even though the second one looks a hundred times more exciting.
+
+## How daily entry changes your share
+
+Many sweepstakes let you enter once a day. This helps, but not as much as people hope — because everyone else can enter daily too.
+
+Here's a simple example. A 30-day sweepstakes gets entries from 5,000 people. If everyone enters every day, the pool holds about 150,000 entries. If you also enter every day, you hold 30 of them. Your chance is 30 out of 150,000 — which works out to 1 in 5,000. That's exactly the same as if everyone had entered once.
+
+Daily entry only improves your odds compared to people who enter less often. If most people enter once and you enter daily, your share grows. If the regulars all enter daily and you enter once, your share shrinks to almost nothing. The lesson isn't "enter daily or don't bother." It's that consistency matters most in promotions where other people are inconsistent — and that skipping a day here and there costs you very little.
+
+One warning: never enter more often than the rules allow. Extra entries don't improve your odds. In most promotions, they get you disqualified entirely.
+
+## Why smaller and local prizes often win
+
+Big national prizes attract big national pools. A car giveaway promoted on TV and social media can draw millions of entries. Your single entry in a pool of two million is a lottery ticket, not a strategy.
+
+Smaller prizes draw smaller pools:
+
+- **Local and regional promotions** — a grocery chain, a local radio station, a state fair. Fewer eligible people means fewer entries.
+- **Niche prizes** — a guitar rig, a fishing boat, a year of pet food. People who don't want the prize don't enter, so the pool stays small.
+- **Boring prizes** — gift cards to unglamorous stores, household products, services. Less excitement, fewer entries, better odds.
+- **Short entry windows** — a promotion open for one week collects far fewer entries than one open for six months.
+
+None of this makes a small prize a sure thing. A $100 gift card with 2,000 entries still gives you 1 chance in 2,000. But compare that honestly with 1 in 2,000,000 for the car, and you can see where your time actually has a chance to pay off.
+
+## Expected value, in plain terms
+
+There's a simple way to compare promotions: divide the prize value by the number of entries. That gives the average value of one entry — what statisticians call expected value.
+
+A $1,000 prize with 10,000 entries: each entry is worth about 10 cents on average. A $100 prize with 500 entries: each entry is worth about 20 cents. The smaller prize is, entry for entry, worth twice as much.
+
+You will almost never actually receive that average — you'll win the whole prize or nothing. Expected value is just a comparison tool. It tells you which promotion respects your time more. And it explains a hard truth: since entry is free, the real cost is your minutes. Spending an hour a day chasing entries worth a few cents each is a hobby, not an income. That's fine — hobbies are allowed to be fun. Just don't mistake it for a paycheck, and never spend money you can't afford on products just to enter. Legitimate sweepstakes always offer a free way in.
+
+## What odds can't tell you
+
+A few honest limits:
+
+- **You rarely know the real pool size.** Sponsors don't publish entry counts. The examples here are illustrations, not promises about any specific promotion.
+- **Instant win games work differently.** Many are decided by pre-set winning times rather than a drawing, so pool math applies differently. Entering at odd hours doesn't reliably help.
+- **Odds don't stack into a guarantee.** Entering 100 sweepstakes at 1-in-1,000 each doesn't make winning certain. It makes winning more likely over time — that's all anyone can honestly say.
+
+## The bottom line
+
+You can't control the pool, but you can choose which pools to swim in. Favor smaller, local, niche, and short-window promotions. Enter consistently where daily entry is allowed, but don't burn hours on giant national drawings where your entry is one in millions. Treat the whole thing as a free hobby with occasional pleasant surprises — because that's exactly what the math says it is.`,
+  },
+  {
     slug: "how-i-verify-every-listing",
     title: "How I Verify Every Listing on Sweepstakes Central",
     description:
