@@ -17,10 +17,10 @@ interface Listing {
   added: string; // YYYY-MM-DD — NEW badge shows when added within the last 3 days
 }
 
-// Listings verified December 2, 2026. Update this list regularly —
+// Listings verified December 3, 2026. Update this list regularly —
 // remove ended sweepstakes and add new ones by editing this file and redeploying.
 const SWEEPSTAKES: Listing[] = [
-// Listings verified December 2, 2026. Update this list regularly —
+// Listings verified December 3, 2026. Update this list regularly —
 // remove ended sweepstakes and add new ones by editing this file and redeploying.
   // ---- Instant Win Games ----
 
@@ -93,6 +93,7 @@ const SWEEPSTAKES: Listing[] = [
 
 
 
+
   {
     id: 216,
     title: "Margaritaville Vacation Club “Vacation a Day” Instant Win Game",
@@ -158,6 +159,7 @@ const SWEEPSTAKES: Listing[] = [
 
 
 
+
   {
     id: 260,
     title: "Natural Light \u201cGreat Prizes\u201d Instant Win Game",
@@ -179,6 +181,7 @@ const SWEEPSTAKES: Listing[] = [
     url: "https://76feedback.com",
     added: "2026-10-23",
   },
+
 
 
 
@@ -432,17 +435,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-11-06",
   },
 
-  {
-    id: 413,
-    title: "Alpha Prime \u201cPrime Bites Pink Ticket\u201d Instant Win Game",
-    type: "instant",
-    prizes: "82 Winners: (1) Grand: $10,000 Cash + (1) Apple AirPods Max + (25) Prime Bites for a Year (12 Monthly Boxes Each) + (25) $25 Target Gift Cards + (30) Prime Bites Seasonal Samplers (Total ARV $24,371; Every Valid Ticket Also Wins at Least a Discount/Free-Shipping Code); 50 US + DC, 18+ (Excl. NY, FL, RI)",
-    frequency: "Enter Daily",
-    ends: "2026-12-02",
-    url: "https://primebites.com/pages/pinkticket",
-    hot: true,
-    added: "2026-11-06",
-  },
 
 
 
@@ -493,7 +485,10 @@ const SWEEPSTAKES: Listing[] = [
     url: "https://www.clevelandbrowns.com/scratchoffs",
     added: "2026-11-07",
   },
-    {
+
+
+
+  {
     id: 444,
     title: "Sudocrem \u201cAnd Win\u201d Instant Win Game",
     type: "instant",
@@ -503,7 +498,6 @@ const SWEEPSTAKES: Listing[] = [
     url: "https://sudocremwin.com",
     added: "2026-11-08",
   },
-
   {
     id: 445,
     title: "Sprite Squad \u201cObey Your Thirst\u201d Instant Win Game",
@@ -789,17 +783,6 @@ const SWEEPSTAKES: Listing[] = [
 
 
 
-  {
-    id: 651,
-    title: "Texas A&M x PenFed Scratch and Win Instant Win Game",
-    type: "instant",
-    prizes: "3 Winners: (1) $5,000 Visa Gift Card Grand Prize (Drawing Dec 2) + (1) Signed Texas A&M Jersey ($250) and (1) Signed Football ($150) Awarded Instantly Upon Entry (Total ARV $5,400); Texas Residents Only, 18+ (Limit 1 Entry/Person)",
-    frequency: "Enter Once",
-    ends: "2026-12-02",
-    url: "https://web.witcontests.com/tamu-aggies/giveaway/scratchnwin/texas-aandm-scratch-and-win-26111",
-    hot: true,
-    added: "2026-11-23",
-  },
 
   {
     id: 652,
@@ -886,16 +869,6 @@ const SWEEPSTAKES: Listing[] = [
     prizes: "200 Winners: $10 Staples eGift Cards Each (Total ARV $2,000); 50 US + DC, 18+ (Free AARP Rewards Enrollment — No Paid Membership; Free No-Points Entry Form; Limit 1 Prize/Person)",
     frequency: "Enter Daily",
     ends: "2026-12-03",
-    url: "https://sweeps.aarp.org/",
-    added: "2026-11-27",
-  },
-  {
-    id: 689,
-    title: "AARP Rewards Outback Steakhouse eGift Card Instant Win Game",
-    type: "instant",
-    prizes: "200 Winners: $10 Outback Steakhouse eGift Cards Each (Total ARV $2,000); 50 US + DC, 18+ (Free AARP Rewards Enrollment — No Paid Membership; Free No-Points Entry Form; Limit 1 Prize/Person)",
-    frequency: "Enter Daily",
-    ends: "2026-12-02",
     url: "https://sweeps.aarp.org/",
     added: "2026-11-27",
   },
@@ -993,7 +966,7 @@ const SWEEPSTAKES: Listing[] = [
     frequency: "Enter Daily",
     ends: "2026-12-03",
     url: "https://btc.day",
-        hot: true,
+    hot: true,
     added: "2026-12-01",
   },
 
@@ -1024,7 +997,6 @@ const SWEEPSTAKES: Listing[] = [
   {
     id: 741,
     title: "Kinder Bueno “Yes Bueno” Sweepstakes and Instant Win Game",
-    type: "instant",
     prizes: "3,509 Winners: Grand: $50,000 Certified Bank Check + 3,508 Instant Prizes incl. 13 Fan Cave Packages (70-Inch TV, Soundbar, LED Sign, Hoodie; ARV $2,865 Each), 2,000 × $50 Fanatics Gift Cards, Water Bottles, Sweatshirts, Slippers, Totes + T-Shirts (Total ARV $246,395); 50 US + DC + PR, 18+",
     frequency: "Enter Daily",
     ends: "2027-02-28",
@@ -1064,6 +1036,62 @@ const SWEEPSTAKES: Listing[] = [
     ends: "2026-12-04",
     url: "https://secure.cataboom.com/direct/flx-rewards-amoe-Wins-Days",
     added: "2026-12-02",
+  },
+
+  {
+    id: 753,
+    title: "Smoothie King \u201cHealthy Habits Holidays Giveaway Game\u201d Instant Win Game",
+    type: "instant",
+    prizes: "Grand: $25,000 Cash + Instant Reveal Prizes incl. 100,000 \u00d7 $2 Healthy Rewards, 75,000 Free Flat Breads ($5.99 Each), 50,000 Free 20 oz Holiday Smoothies ($6.89 Each), $2 Smoothie Bowl Rewards + Golden Tickets (Total ARV $1,493,250 per Official Rules); 50 US + DC, 18+ (Free Healthy Rewards Membership; Free AMOE Form + Mail-in Postcard)",
+    frequency: "Enter Daily",
+    ends: "2026-12-26",
+    url: "https://games.partech.com/direct/healthy-habit-holiday-amoe-step-1",
+    hot: true,
+    added: "2026-12-03",
+  },
+
+  {
+    id: 754,
+    title: "Game Show Network \u201c25 Days of Christmas\u201d Instant Win Game",
+    type: "instant",
+    prizes: "250 Winners: 25 \u00d7 $100 Gift Cards, 25 \u00d7 $50 Gift Cards, 100 \u00d7 $25 Gift Cards + 100 \u00d7 Prevagen Extra Strength Capsules (ARV $59.95 Each) (Total ARV $12,245); 50 US + DC, Age of Majority (Limit 1 Prize/Person)",
+    frequency: "Enter Daily",
+    ends: "2026-12-25",
+    url: "https://www.gameshownetwork.com/25daysofchristmas",
+    added: "2026-12-03",
+  },
+
+  {
+    id: 755,
+    title: "Shokz \u201cWinter Holiday\u201d Instant Win Game",
+    type: "instant",
+    prizes: "1,115 Winners: 5 \u00d7 OpenRun Pro 2 Headphones (ARV $179.95 Each) + 10 \u00d7 $100 Coupons, 100 \u00d7 $10 Coupons, 1,000 \u00d7 $5 Coupons (Coupons Valid Dec 10\u201325, 2026; Restrictions Apply); 50 US + DC, 18+",
+    frequency: "Enter Once",
+    ends: "2026-12-09",
+    url: "https://shokz.com/pages/christmas-sales",
+    added: "2026-12-03",
+  },
+
+  {
+    id: 756,
+    title: "TapX Gear \u201c12 Days of Christmas Spin & Win\u201d Instant Win Game",
+    type: "instant",
+    prizes: "Daily Instant Spin Prizes: 5% / 10% Discounts, Free Shipping, 25% Discount + BOGO 50% Off (Limited Quantities) + Free Rashguard / T-Shirt / Hoodie (Max 3 Physical Prizes Total) + Grand-Prize Drawing: $75 TapX Store Credit; 50 US + DC, 18+",
+    frequency: "Enter Daily",
+    ends: "2026-12-12",
+    url: "https://contest.tapxgear.com/",
+    added: "2026-12-03",
+  },
+
+  {
+    id: 757,
+    title: "Nolinor Aviation \u201c2026 Advent Calendar\u201d Instant Win Game",
+    type: "instant",
+    prizes: "25 Winners: 24 Daily Prizes \u2014 1 Nolinor Boutique Item Per Day, Dec 1\u201324 + Grand Prize: Boeing 737-200 Scale Model (Drawing Jan 4, 2027); Age of Majority (Free Boarding Pass Signup)",
+    frequency: "Enter Daily",
+    ends: "2026-12-24",
+    url: "https://nolinor.com/en/contest/",
+    added: "2026-12-03",
   },
 
 // ---- Sweepstakes ----
@@ -1243,6 +1271,7 @@ const SWEEPSTAKES: Listing[] = [
     hot: true,
     added: "2026-10-19",
   },
+
 
 
 
@@ -1443,6 +1472,7 @@ const SWEEPSTAKES: Listing[] = [
 
 
 
+
   {
     id: 294,
     title: "Visit Beloit \u201cConnect in Beloit\u201d Sweepstakes",
@@ -1468,7 +1498,6 @@ const SWEEPSTAKES: Listing[] = [
 
 
 
-
   {
     id: 305,
     title: "Glenmorangie \u201cOnce Upon A Time In Scotland\u201d Sweepstakes",
@@ -1491,7 +1520,9 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-10-26",
   },
 
-  
+
+
+
 
 
 
@@ -1887,16 +1918,6 @@ const SWEEPSTAKES: Listing[] = [
   },
 
 
-  {
-    id: 472,
-    title: "Kraft Parmesan Cheese \u201cParmsgiving\u201d Sweepstakes",
-    type: "sweepstakes",
-    prizes: "Grand: $4,900 Visa Gift Card + 1-Year Supply of Kraft Parmesan Cheese (12 \u00d7 8 oz Canisters; ARV $4,959); US, 18+",
-    frequency: "Enter Once",
-    ends: "2026-12-02",
-    url: "https://kraftnaturalcheese.com/parmsgiving",
-    added: "2026-11-09",
-  },
 
   {
     id: 473,
@@ -1989,7 +2010,7 @@ const SWEEPSTAKES: Listing[] = [
     prizes: "4 Winners: ghd Cashmere Collection Ultimate Styling Bundle ($818), ghd Duet Blowdry in Cashmere Beige ($449), ghd Chronos Max Festive Gift Set ($389), ghd Sculpt Festive Gift Set ($459); 50 US + DC (Excl. RI), 18+",
     frequency: "Enter Once",
     ends: "2026-12-15",
-        url: "https://www.ghdhair.com/us/sweepstakes-entry",
+    url: "https://www.ghdhair.com/us/sweepstakes-entry",
     added: "2026-11-11",
   },
 
@@ -2490,8 +2511,7 @@ const SWEEPSTAKES: Listing[] = [
 
 
 
-
-    {
+  {
     id: 626,
     title: "MRT Tires “Final Tire Set of the Year” Sweepstakes",
     type: "sweepstakes",
@@ -2561,16 +2581,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-11-21",
   },
 
-  {
-    id: 637,
-    title: "Sports Illustrated Resorts Sweepstakes",
-    type: "sweepstakes",
-    prizes: "9 Winners: Grand: College Football National Championship Experience \u2014 $1,000 Ticketmaster E-Gift Card + $1,500 Travel Credit (ARV $2,500) + (7) Ultimate Tailgate Packages \u2014 Smoker (Up to $2,000), YETI Cooler ($295) + $150 Grocery Card (ARV $2,445 Each) + (1) Away Game Experience \u2014 $1,000 Ticketmaster Card + $200 Travel Credit (ARV $1,200; Total ARV $20,815); 50 US + DC, 28+",
-    frequency: "Enter Once",
-    ends: "2026-12-02",
-    url: "https://gameon.sportsillustratedresorts.com/sweepstakes-2026",
-    added: "2026-11-21",
-  },
 
   {
     id: 638,
@@ -2845,16 +2855,6 @@ const SWEEPSTAKES: Listing[] = [
     hot: true,
     added: "2026-11-26",
   },
-  {
-    id: 686,
-    title: "Kraft Music “Kawai ES60 Digital Piano” Giveaway",
-    type: "sweepstakes",
-    prizes: "1 Winner: Kawai ES60 Digital Piano — 88 Weighted Keys, 17 Sounds + Pedal (ARV $449); US, 18+",
-    frequency: "Enter Once",
-    ends: "2026-12-02",
-    url: "https://kraftmusic.com/pages/kawai-es60-digital-piano-giveaway",
-    added: "2026-11-26",
-  },
 
   {
     id: 690,
@@ -2991,7 +2991,7 @@ const SWEEPSTAKES: Listing[] = [
     url: "https://woobox.com/yicag9",
     added: "2026-11-28",
   },
-  
+
   {
     id: 709,
     title: "Go Roam Supply Co \u201cGiveaway #10 \u2014 Sequoia + Tundra\u201d Sweepstakes",
@@ -3307,6 +3307,96 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-12-02",
   },
 
+  {
+    id: 758,
+    title: "Bass Pro Shops & Cabela\u2019s \u201cThe Great Outdoors 2026\u201d Giveaway",
+    type: "sweepstakes",
+    prizes: "3 Winners: Grand: 2027 Toyota Tundra Limited TRD Off-Road (MSRP up to $75,000, US Entrants Only) + 2027 Bass TRACKER 175 CC Boat w/60hp Mercury & Trailer (ARV $25,995) + 2025 TRACKER OFF ROAD 600 ATV (ARV $7,999) (Total ARV $108,994); Continental US + DC, 21+ (Excl. AK/HI)",
+    frequency: "Enter Daily",
+    ends: "2026-12-31",
+    url: "https://www.basspro.com/b/great-outdoors-giveaway",
+    hot: true,
+    added: "2026-12-03",
+  },
+
+  {
+    id: 759,
+    title: "OREO \u201c2026 Holiday\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "4 Winners: Grand: 6-Night Trip for 2 to Lapland, Finland \u2014 Roundtrip Coach Airfare, Hotel, Airport Transfers, $2,000 Activity Allowance, Gift Bag + $2,710 Spending Money (ARV $16,260) + 3 \u00d7 Year\u2019s Supply of OREO Cookies (ARV $240 Each; Total ARV $16,980); 50 US + DC, 18+ (PR 21+)",
+    frequency: "Enter Once",
+    ends: "2027-01-03",
+    url: "https://www.oreo.com/holiday",
+    hot: true,
+    added: "2026-12-03",
+  },
+
+  {
+    id: 760,
+    title: "Potandon Produce \u201cGiant Hawaiian\u201d Giveaway Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner: Trip for 2 to Hawaii \u2014 Roundtrip Economy Airfare + 4 Consecutive Nights Hotel (ARV $7,052); 50 US + DC, 18+",
+    frequency: "Enter Once",
+    ends: "2027-01-30",
+    url: "https://www.sproutstakes.com/",
+    added: "2026-12-03",
+  },
+
+  {
+    id: 761,
+    title: "INSP \u201c12 Days of INSP\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "12 Winners: Daily Prizes incl. 65-Inch Roku Smart TV (ARV $550), $300/$500 Visa Gift Cards, YETI Roadie 32 Cooler (ARV $375), Le Creuset Set (ARV $450), Blackstone 36-Inch Griddle (ARV $400), Shark Robot Vacuum (ARV $400) + Apple Watch SE (ARV $300) (Total ARV up to $4,800); 50 US + DC, 18+",
+    frequency: "Enter Daily",
+    ends: "2026-12-13",
+    url: "https://www.insp.com/sweepstakes/",
+    added: "2026-12-03",
+  },
+
+  {
+    id: 762,
+    title: "Extended Stay America \u201c12 Days of Holiday Cheer\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "12 Winners: $300 Amazon Gift Card Each, 1 Per Day (Total ARV $3,600); 50 US + DC, 21+ (Follow + Tag 3 Friends on Sponsor Social Post)",
+    frequency: "Enter Daily",
+    ends: "2026-12-12",
+    url: "https://www.extendedstayamerica.com/cheer",
+    added: "2026-12-03",
+  },
+
+  {
+    id: 763,
+    title: "Blick Art Materials \u201c12 Days of Blick\u201d Holiday Sweepstakes",
+    type: "sweepstakes",
+    prizes: "36 Winners: $100 Blick Gift Card Each, 3 Winners Per Day Dec 2\u201313 (Total ARV $3,600); 50 US + DC, 18+",
+    frequency: "Enter Daily",
+    ends: "2026-12-13",
+    url: "https://www.dickblick.com/wyng/12-days-of-blick/",
+    added: "2026-12-03",
+  },
+
+  {
+    id: 764,
+    title: "Sanders Grossman Law \u201cPuerto Rico Bowl\u201d Giveaway",
+    type: "sweepstakes",
+    prizes: "1 Winner: Trip for 2 to Sanders Grossman Law Puerto Rico Bowl Dec 22, 2026 \u2014 2 Game Tickets, Roundtrip Coach Airfare, 2 Nights Hotel in San Juan + Dinner for 2 (Total ARV $2,500); 50 US + DC + PR, 18+",
+    frequency: "Enter Once",
+    ends: "2026-12-12",
+    url: "https://sandersgrossmanlaw.com/giveaway/",
+    added: "2026-12-03",
+  },
+
+  {
+    id: 765,
+    title: "Rifle Paper Co. \u201cEnter to Win $1,000\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner: $1,000 Rifle Paper Co. Gift Card, Redeemable at riflepaperco.com (ARV $1,000); 48 Contiguous US + DC, 21+",
+    frequency: "Enter Once",
+    ends: "2026-12-05",
+    url: "https://riflepaperco.com/",
+    added: "2026-12-03",
+  },
+
 ];
 
 
@@ -3491,7 +3581,7 @@ export default function Home() {
   }
 
   return (
-        <div
+    <div
       style={{
         minHeight: "100vh",
         background: "#f8fafc",
@@ -3639,7 +3729,7 @@ export default function Home() {
         </section>
 
         <p style={{ color: "#94a3b8", fontSize: "0.8rem", marginTop: "40px", lineHeight: 1.6 }}>
-          Listings last verified December 2, 2026. Always check the official rules on
+          Listings last verified December 3, 2026. Always check the official rules on
           the sponsor&apos;s page before entering. Sweepstakes Central is not affiliated
           with the sponsors listed.
         </p>
