@@ -997,6 +997,7 @@ const SWEEPSTAKES: Listing[] = [
   {
     id: 741,
     title: "Kinder Bueno “Yes Bueno” Sweepstakes and Instant Win Game",
+    type: "instant",
     prizes: "3,509 Winners: Grand: $50,000 Certified Bank Check + 3,508 Instant Prizes incl. 13 Fan Cave Packages (70-Inch TV, Soundbar, LED Sign, Hoodie; ARV $2,865 Each), 2,000 × $50 Fanatics Gift Cards, Water Bottles, Sweatshirts, Slippers, Totes + T-Shirts (Total ARV $246,395); 50 US + DC + PR, 18+",
     frequency: "Enter Daily",
     ends: "2027-02-28",
