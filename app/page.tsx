@@ -17,10 +17,10 @@ interface Listing {
   added: string; // YYYY-MM-DD — NEW badge shows when added within the last 3 days
 }
 
-// Listings verified December 3, 2026. Update this list regularly —
+// Listings verified December 4, 2026. Update this list regularly —
 // remove ended sweepstakes and add new ones by editing this file and redeploying.
 const SWEEPSTAKES: Listing[] = [
-// Listings verified December 3, 2026. Update this list regularly —
+// Listings verified December 4, 2026. Update this list regularly —
 // remove ended sweepstakes and add new ones by editing this file and redeploying.
   // ---- Instant Win Games ----
 
@@ -75,7 +75,6 @@ const SWEEPSTAKES: Listing[] = [
 
 
 
-
   {
     id: 173,
     title: "Tecate “Liga MX” Instant Win",
@@ -86,7 +85,6 @@ const SWEEPSTAKES: Listing[] = [
     url: "https://www.tecatebeerusa.com/ligamx",
     added: "2026-10-17",
   },
-
 
 
 
@@ -159,7 +157,6 @@ const SWEEPSTAKES: Listing[] = [
 
 
 
-
   {
     id: 260,
     title: "Natural Light \u201cGreat Prizes\u201d Instant Win Game",
@@ -181,7 +178,6 @@ const SWEEPSTAKES: Listing[] = [
     url: "https://76feedback.com",
     added: "2026-10-23",
   },
-
 
 
 
@@ -862,16 +858,6 @@ const SWEEPSTAKES: Listing[] = [
     hot: true,
     added: "2026-11-27",
   },
-  {
-    id: 688,
-    title: "AARP Rewards Staples eGift Card Instant Win Game",
-    type: "instant",
-    prizes: "200 Winners: $10 Staples eGift Cards Each (Total ARV $2,000); 50 US + DC, 18+ (Free AARP Rewards Enrollment — No Paid Membership; Free No-Points Entry Form; Limit 1 Prize/Person)",
-    frequency: "Enter Daily",
-    ends: "2026-12-03",
-    url: "https://sweeps.aarp.org/",
-    added: "2026-11-27",
-  },
 
   {
     id: 698,
@@ -958,17 +944,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-12-01",
   },
 
-  {
-    id: 738,
-    title: "Cash App “Lightning Lake” Instant Win Game",
-    type: "instant",
-    prizes: "1 Bitcoin Grand Prize + 253,500 Smaller Bitcoin Prizes of $1–$21 Each (Total ARV $985,369.75); 50 US + DC, 18+, Eligible Cash App Account",
-    frequency: "Enter Daily",
-    ends: "2026-12-03",
-    url: "https://btc.day",
-    hot: true,
-    added: "2026-12-01",
-  },
 
   {
     id: 739,
@@ -1093,6 +1068,39 @@ const SWEEPSTAKES: Listing[] = [
     ends: "2026-12-24",
     url: "https://nolinor.com/en/contest/",
     added: "2026-12-03",
+  },
+
+  {
+    id: 766,
+    title: "2026 NHL \u201cHoliday Prize Wheel\u201d Instant Win Game",
+    type: "instant",
+    prizes: "426 Winners: 400 \u00d7 $10, 16 \u00d7 $25, 8 \u00d7 $50 + 2 \u00d7 $100 NHL Shop Gift Codes (Total ARV $5,000); 50 US + DC or Canada, Age of Majority (Limit 1 Entry/Person; Canadian Winners Answer a Skill-Testing Question)",
+    frequency: "Enter Once",
+    ends: "2026-12-21",
+    url: "https://www.nhl.com/HOLIDAYPRIZE",
+    added: "2026-12-04",
+  },
+
+  {
+    id: 767,
+    title: "AARP Rewards Publix eGift Card Instant Win Game",
+    type: "instant",
+    prizes: "200 Winners: $10 Publix eGift Card Each (Total ARV $2,000); 50 US + DC, 18+ (Free AARP Rewards Enrollment \u2014 No Paid Membership; Free No-Points Entry Form; Limit 1 Prize/Person)",
+    frequency: "Enter Daily",
+    ends: "2026-12-10",
+    url: "https://sweeps.aarp.org/",
+    added: "2026-12-04",
+  },
+
+  {
+    id: 768,
+    title: "Nestl\u00e9 \u201cHoliday Advent Calendar\u201d Instant Win Contest",
+    type: "instant",
+    prizes: "480 Instant Winners: incl. 240 \u00d7 $10 Digital Prepaid Gift Cards + KITKAT, S.Pellegrino, After Eight/Turtles, Maison Perrier, Nescaf\u00e9 + Carnation Prizes (Total ARV $8,895 CAD); Canada Only, Age of Majority (1 Entry/Day, 24 Total; Skill-Testing Question for Winners)",
+    frequency: "Enter Daily",
+    ends: "2026-12-24",
+    url: "https://madewithnestle.ca/holidayadvent",
+    added: "2026-12-04",
   },
 
 // ---- Sweepstakes ----
@@ -1272,7 +1280,6 @@ const SWEEPSTAKES: Listing[] = [
     hot: true,
     added: "2026-10-19",
   },
-
 
 
 
@@ -1474,6 +1481,7 @@ const SWEEPSTAKES: Listing[] = [
 
 
 
+
   {
     id: 294,
     title: "Visit Beloit \u201cConnect in Beloit\u201d Sweepstakes",
@@ -1497,8 +1505,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-10-25",
   },
 
-
-
   {
     id: 305,
     title: "Glenmorangie \u201cOnce Upon A Time In Scotland\u201d Sweepstakes",
@@ -1520,15 +1526,6 @@ const SWEEPSTAKES: Listing[] = [
     url: "https://www.santamargheritawines.com/holidaygiveaway",
     added: "2026-10-26",
   },
-
-
-
-
-
-
-
-
-
 
   {
     id: 336,
@@ -1553,10 +1550,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-10-29",
   },
 
-
-
-
-
   {
     id: 349,
     title: "Dave Ramsey \u201cChristmas Cash\u201d Sweepstakes",
@@ -1580,8 +1573,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-10-30",
   },
 
-
-
   {
     id: 357,
     title: "Tourism Whistler \u201cGo Bigger in Whistler\u201d Sweepstakes",
@@ -1592,7 +1583,6 @@ const SWEEPSTAKES: Listing[] = [
     url: "https://www.whistler.com/winter-contest/",
     added: "2026-10-31",
   },
-
 
   {
     id: 359,
@@ -1616,7 +1606,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-10-31",
   },
 
-
   {
     id: 362,
     title: "Hallmark Channel \u201cSnack Watch and Win\u201d Sweepstakes",
@@ -1627,16 +1616,6 @@ const SWEEPSTAKES: Listing[] = [
     url: "https://www.snackwatchandwin.com",
     added: "2026-10-31",
   },
-
-
-
-
-
-
-
-
-
-
 
   {
     id: 387,
@@ -1660,11 +1639,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-11-03",
   },
 
-
-
-
-  
-
   {
     id: 406,
     title: "Macerich \u201cJingle All The Way To 100K\u201d Sweepstakes",
@@ -1677,8 +1651,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-11-05",
   },
 
-
-
   {
     id: 410,
     title: "Chewy Claus 2026 Sweepstakes",
@@ -1689,11 +1661,6 @@ const SWEEPSTAKES: Listing[] = [
     url: "https://www.chewy.com/education/chewy-claus/form",
     added: "2026-11-05",
   },
-
-
-
-
-
 
   {
     id: 422,
@@ -1718,7 +1685,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-11-06",
   },
 
-  
   {
     id: 425,
     title: "Starbucks Customer Experience Sweepstakes 2026",
@@ -1741,7 +1707,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-11-06",
   },
 
-  
   {
     id: 436,
     title: "Disney Imagination Campus \u201c2027 Teachers\u201d Sweepstakes",
@@ -1787,7 +1752,6 @@ const SWEEPSTAKES: Listing[] = [
     url: "https://lnpromos.com/jerseymikes",
     added: "2026-11-07",
   },
-
 
   {
     id: 441,
@@ -1836,7 +1800,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-11-08",
   },
 
-
   {
     id: 458,
     title: "Visit Lauderdale \u201cWinterfest Get-Away\u201d Sweepstakes",
@@ -1872,7 +1835,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-11-09",
   },
 
-  
   {
     id: 466,
     title: "Jim Beam \u201cHit The Beam\u201d Sweepstakes",
@@ -1895,7 +1857,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-11-09",
   },
 
-  
   {
     id: 469,
     title: "Stella Rosa \u201cStellabrate the Moment\u201d Sweepstakes",
@@ -1918,8 +1879,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-11-09",
   },
 
-
-
   {
     id: 473,
     title: "AriZona \u201cLegends Tour\u201d Sweepstakes",
@@ -1930,14 +1889,6 @@ const SWEEPSTAKES: Listing[] = [
     url: "https://drinkarizona.com",
     added: "2026-11-09",
   },
-
-
-
-
-
-
-  
-
 
   {
     id: 489,
@@ -1963,10 +1914,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-11-10",
   },
 
-
-  
-  
-  
   {
     id: 500,
     title: "Murphy’s Diesel “Freedom” Sweepstakes",
@@ -1991,7 +1938,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-11-11",
   },
 
-
   {
     id: 503,
     title: "Hilton Grand Vacations Jackpot Sweepstakes",
@@ -2015,7 +1961,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-11-11",
   },
 
-  
   {
     id: 507,
     title: "Maverick “Rhythm and Flow” Sweepstakes",
@@ -2063,7 +2008,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-11-12",
   },
 
-
   {
     id: 517,
     title: "Continental Tire 2026 CRM Sweepstakes",
@@ -2074,8 +2018,6 @@ const SWEEPSTAKES: Listing[] = [
     url: "https://continentaltire.com/newsletter-signup",
     added: "2026-11-12",
   },
-
-
 
   {
     id: 520,
@@ -2088,7 +2030,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-11-12",
   },
 
-
   {
     id: 522,
     title: "Clubtails “Holiday Cash” Sweepstakes",
@@ -2099,9 +2040,6 @@ const SWEEPSTAKES: Listing[] = [
     url: "https://www.hp2win.com/CLUBTAILSHOLIDAY26/",
     added: "2026-11-12",
   },
-
-
-
 
   {
     id: 530,
@@ -2115,7 +2053,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-11-13",
   },
 
-
   {
     id: 533,
     title: "Guitar Center “Gear Giveaway” Sweepstakes",
@@ -2126,11 +2063,6 @@ const SWEEPSTAKES: Listing[] = [
     url: "https://www.guitarcenter.com/gear-giveaway.gc",
     added: "2026-11-13",
   },
-
-
-
-
-
 
   {
     id: 543,
@@ -2189,21 +2121,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-11-14",
   },
 
-
-
-  {
-    id: 550,
-    title: "Music City \u201cHoliday Trip to Music City\u201d Giveaway",
-    type: "sweepstakes",
-    prizes: "Trip for 4 to Nashville, Dec 18\u201321, 2026: 3-Night Stay at The Chloe Nashville, 4 VIP Tickets to Country Roads USA Christmas Show, 4 Goo Goo Cluster Workshops, 2 Nashville Attractions Passes + 2 Music City Gift Bags (ARV $3,993); US, 21+",
-    frequency: "Enter Once",
-    ends: "2026-12-03",
-    url: "https://www.visitmusiccity.com/holiday-trip-musiccity-giveaway",
-    added: "2026-11-14",
-  },
-
-
-
   {
     id: 555,
     title: "VanLife US \u201cVL14\u201d \u2014 Restored 1977 Airstream Excella 500 + Ford F-150 + $20K Cash",
@@ -2216,7 +2133,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-11-15",
   },
 
-
   {
     id: 557,
     title: "Boost Mobile \u201c12 Days of Giveaways\u201d Sweepstakes (12 Days of Boostmas)",
@@ -2228,10 +2144,6 @@ const SWEEPSTAKES: Listing[] = [
     hot: true,
     added: "2026-11-15",
   },
-
-
-  
-
 
   {
     id: 565,
@@ -2287,7 +2199,6 @@ const SWEEPSTAKES: Listing[] = [
     url: "https://www.aa.com/longhornsperks",
     added: "2026-11-16",
   },
-
 
   {
     id: 571,
@@ -2382,7 +2293,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-11-17",
   },
 
-
   {
     id: 591,
     title: "Eggland’s Best “Egg-citing Hallmark Holiday” Sweepstakes",
@@ -2393,10 +2303,6 @@ const SWEEPSTAKES: Listing[] = [
     url: "https://www.ebfamilysweeps.com/",
     added: "2026-11-17",
   },
-
-  
-
-
 
   {
     id: 607,
@@ -2433,7 +2339,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-11-18",
   },
 
-
   {
     id: 611,
     title: "Food Network “Enchanting Bakes and Magical Escapes” Sweepstakes",
@@ -2458,7 +2363,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-11-18",
   },
 
-
   {
     id: 615,
     title: "Ramsey “Cash Giveaway” Sweepstakes",
@@ -2470,7 +2374,6 @@ const SWEEPSTAKES: Listing[] = [
     hot: true,
     added: "2026-11-18",
   },
-
 
   {
     id: 617,
@@ -2495,8 +2398,6 @@ const SWEEPSTAKES: Listing[] = [
     hot: true,
     added: "2026-11-19",
   },
-
-
   {
     id: 622,
     title: "Hawaiian Bros “Trip to Hawaii” Sweepstakes",
@@ -2508,10 +2409,6 @@ const SWEEPSTAKES: Listing[] = [
     hot: true,
     added: "2026-11-19",
   },
-
-
-
-
   {
     id: 626,
     title: "MRT Tires “Final Tire Set of the Year” Sweepstakes",
@@ -2522,7 +2419,6 @@ const SWEEPSTAKES: Listing[] = [
     url: "https://mrt.tires/blogs/the-tread-thread/final-mrt-tire-set-giveaway-of-the-year",
     added: "2026-11-19",
   },
-
   {
     id: 629,
     title: "Ole Smoky \u201cGrammy Museum After Party Flyaway\u201d Sweepstakes",
@@ -2534,7 +2430,6 @@ const SWEEPSTAKES: Listing[] = [
     hot: true,
     added: "2026-11-20",
   },
-
   {
     id: 630,
     title: "Bravo Insider \u201cWatch What Happens Live Audience Experience\u201d Sweepstakes",
@@ -2545,8 +2440,6 @@ const SWEEPSTAKES: Listing[] = [
     url: "https://www.bravotv.com/bravo-insider-watch-what-happens-live-with-andy-cohen-sweepstakes-2026",
     added: "2026-11-20",
   },
-
-
   {
     id: 632,
     title: "iHeartRadio \u201cHolidays Taste Better with Ghirardelli\u201d Sweepstakes",
@@ -2557,7 +2450,6 @@ const SWEEPSTAKES: Listing[] = [
     url: "https://news.iheart.com/promotions/the-holidays-taste-better-with-ghirardelli-1924835/",
     added: "2026-11-20",
   },
-
   {
     id: 633,
     title: "M&M\u2019s \u201c2026 Heroic\u201d Sweepstakes",
@@ -2569,7 +2461,6 @@ const SWEEPSTAKES: Listing[] = [
     hot: true,
     added: "2026-11-20",
   },
-
   {
     id: 636,
     title: "Kellogg\u2019s \u201cFun In The Making\u201d Sweepstakes",
@@ -2581,8 +2472,6 @@ const SWEEPSTAKES: Listing[] = [
     hot: true,
     added: "2026-11-21",
   },
-
-
   {
     id: 638,
     title: "Electrolit \u201cHoliday Hydration\u201d Sweepstakes",
@@ -2593,7 +2482,6 @@ const SWEEPSTAKES: Listing[] = [
     url: "https://hydrateandwin2026.com",
     added: "2026-11-21",
   },
-
   {
     id: 639,
     title: "Fireball \u201cHoliday Spirit\u201d Sweepstakes",
@@ -2604,7 +2492,6 @@ const SWEEPSTAKES: Listing[] = [
     url: "https://www.fireballholiday.com",
     added: "2026-11-21",
   },
-
   {
     id: 643,
     title: "The View and Emerald Cruises and Tours Sweepstakes",
@@ -2616,7 +2503,6 @@ const SWEEPSTAKES: Listing[] = [
     hot: true,
     added: "2026-11-22",
   },
-
   {
     id: 644,
     title: "Tito\u2019s Holiday Sweepstakes 2026",
@@ -2627,7 +2513,6 @@ const SWEEPSTAKES: Listing[] = [
     url: "https://www.titosvodka.com/holiday",
     added: "2026-11-22",
   },
-
   {
     id: 645,
     title: "Groupon \u201cDrift Into\u201d Sweepstakes",
@@ -2638,7 +2523,6 @@ const SWEEPSTAKES: Listing[] = [
     url: "https://www.groupon.com/sweepstakes/universal-studios-2026",
     added: "2026-11-22",
   },
-
   {
     id: 646,
     title: "ExxonMobil / Mobil 1 Universal Studios Hollywood Sweepstakes",
@@ -2649,9 +2533,6 @@ const SWEEPSTAKES: Listing[] = [
     url: "https://loveofdriving.mobil.com/mobil-1-dr1vrs-club/engage/universalsweeps/enter-to-win",
     added: "2026-11-22",
   },
-
-
-
   {
     id: 654,
     title: "Lowe's “Home for the Holidays” Sweepstakes",
@@ -2663,7 +2544,6 @@ const SWEEPSTAKES: Listing[] = [
     hot: true,
     added: "2026-11-23",
   },
-
   {
     id: 655,
     title: "Toyota “Gameday Giveaways” Sweepstakes",
@@ -2675,7 +2555,6 @@ const SWEEPSTAKES: Listing[] = [
     hot: true,
     added: "2026-11-23",
   },
-
   {
     id: 656,
     title: "U.S. Bank “Ultimate Super Bowl LXI” Sweepstakes",
@@ -2687,7 +2566,6 @@ const SWEEPSTAKES: Listing[] = [
     hot: true,
     added: "2026-11-23",
   },
-
   {
     id: 657,
     title: "Corona Premier “Golf 2026” Sweepstakes",
@@ -2699,7 +2577,6 @@ const SWEEPSTAKES: Listing[] = [
     hot: true,
     added: "2026-11-23",
   },
-
   {
     id: 658,
     title: "Ritas “Cash In With Ritas” Sweepstakes",
@@ -2710,7 +2587,6 @@ const SWEEPSTAKES: Listing[] = [
     url: "https://www.playmaker.beer/cashinwithritas",
     added: "2026-11-23",
   },
-
   {
     id: 659,
     title: "iHeartRadio “ALTer EGO” Flyaway Sweepstakes",
@@ -2721,8 +2597,6 @@ const SWEEPSTAKES: Listing[] = [
     url: "https://news.iheart.com/promotions/win-a-trip-to-our-2027-1934709/",
     added: "2026-11-23",
   },
-
-
   {
     id: 664,
     title: "Tide Cleaners “Super Bowl LXI” Sweepstakes",
@@ -2734,7 +2608,6 @@ const SWEEPSTAKES: Listing[] = [
     hot: true,
     added: "2026-11-24",
   },
-
   {
     id: 665,
     title: "Valvoline “Oil Change on Us” Sweepstakes",
@@ -2745,7 +2618,6 @@ const SWEEPSTAKES: Listing[] = [
     url: "https://www.valvolineglobal.com/en/promotions/advance-auto-parts/weeklywinners/",
     added: "2026-11-24",
   },
-
   {
     id: 666,
     title: "Travel + Leisure Vacations “2-2-2 Getaway” Sweepstakes",
@@ -2756,9 +2628,6 @@ const SWEEPSTAKES: Listing[] = [
     url: "https://222getaways.com/pro-sport",
     added: "2026-11-24",
   },
-
-
-
   {
     id: 673,
     title: "Dove Men “Holiday Playbook” Sweepstakes",
@@ -2802,7 +2671,6 @@ const SWEEPSTAKES: Listing[] = [
     url: "https://jenhatmaker.com/giftguide",
     added: "2026-11-25",
   },
-
   {
     id: 680,
     title: "90+ Cellars “Ciao Chianti Wine Trip” Sweepstakes",
@@ -2856,7 +2724,6 @@ const SWEEPSTAKES: Listing[] = [
     hot: true,
     added: "2026-11-26",
   },
-
   {
     id: 690,
     title: "DeFranco Million Sweepstakes",
@@ -2921,17 +2788,6 @@ const SWEEPSTAKES: Listing[] = [
     url: "https://www.beaches.com/shelf-to-shore-sweepstakes",
     added: "2026-11-27",
   },
-
-  {
-    id: 701,
-    title: "Universal \u201cSense and Sensibility\u201d Sweepstakes",
-    type: "sweepstakes",
-    prizes: "1 Winner: Prize Bundle \u2014 Framed Elinor Dashwood Portrait, Lola Blanket in Driftwood, Dashwood Journals, Film Tie-In Book + Digital Code Card (ARV $250); 50 US + DC, 18+",
-    frequency: "Enter Daily",
-    ends: "2026-12-03",
-    url: "https://cloud.email.universalpicturesathome.com/senseandsensibility_upheportal_sweeps_form",
-    added: "2026-11-28",
-  },
   {
     id: 702,
     title: "INSP \u201cTop 5 Trivia\u201d Sweepstakes",
@@ -2992,7 +2848,6 @@ const SWEEPSTAKES: Listing[] = [
     url: "https://woobox.com/yicag9",
     added: "2026-11-28",
   },
-
   {
     id: 709,
     title: "Go Roam Supply Co \u201cGiveaway #10 \u2014 Sequoia + Tundra\u201d Sweepstakes",
@@ -3069,19 +2924,6 @@ const SWEEPSTAKES: Listing[] = [
     url: "https://www.beaches.com/shelf-to-shore-sweepstakes",
     added: "2026-11-29",
   },
-
-
-  {
-    id: 720,
-    title: "Simon Feastables \u201c$10K Dash\u201d Contest",
-    type: "sweepstakes",
-    prizes: "Judged Essay Contest (50 Words or Less): Grand: $10,000 Shopping Spree (25 Minutes at a Simon Mall) + Trip for 2 + $500 Spending Money + Feastables Package + $2,000 Tax Assistance (ARV $17,602) + 3 Runner-Ups: $1,000 Prepaid Cards Each (Total ARV $20,602); 50 US + DC, 18+ (Trip Dec 13\u201323, 2026)",
-    frequency: "Enter Once",
-    ends: "2026-12-03",
-    url: "https://feastables10kdash.splashthat.com/",
-    hot: true,
-    added: "2026-11-30",
-  },
   {
     id: 721,
     title: "Fair Lane Estate \u201c2026 Ford Mustang Dark Horse + $10,000 Cash\u201d Sweepstakes",
@@ -3147,7 +2989,6 @@ const SWEEPSTAKES: Listing[] = [
     url: "https://www.bhg.com/sweepstakes/entry?sweepId=wonderland2026-eo",
     added: "2026-12-01",
   },
-
   {
     id: 728,
     title: "The Spruce Eats “Save Your Kitchen” Sweepstakes",
@@ -3159,7 +3000,6 @@ const SWEEPSTAKES: Listing[] = [
     hot: true,
     added: "2026-12-01",
   },
-
   {
     id: 729,
     title: "Valpak “Kraken” Sweepstakes",
@@ -3170,7 +3010,6 @@ const SWEEPSTAKES: Listing[] = [
     url: "https://www.valpak.com/kraken",
     added: "2026-12-01",
   },
-
   {
     id: 730,
     title: "T-Mobile “Get $5K Give $5K” Sweepstakes",
@@ -3182,7 +3021,6 @@ const SWEEPSTAKES: Listing[] = [
     hot: true,
     added: "2026-12-01",
   },
-
   {
     id: 731,
     title: "SiriusXM Discover NHL Winter Classic Sweepstakes",
@@ -3193,7 +3031,6 @@ const SWEEPSTAKES: Listing[] = [
     url: "https://www.siriusxm.com/nhlwinterclassic2027",
     added: "2026-12-01",
   },
-
   {
     id: 732,
     title: "Pepsi “Ultimate Tailgate Kit” Sweepstakes at Hooters",
@@ -3204,7 +3041,6 @@ const SWEEPSTAKES: Listing[] = [
     url: "https://pepsipromos.com/hooters",
     added: "2026-12-01",
   },
-
   {
     id: 733,
     title: "Fasthouse “Ducati Desmo450MX Factory Edition” Giveaway",
@@ -3216,7 +3052,6 @@ const SWEEPSTAKES: Listing[] = [
     hot: true,
     added: "2026-12-01",
   },
-
   {
     id: 745,
     title: "Remitly Global Card “Going Home” Sweepstakes",
@@ -3228,7 +3063,6 @@ const SWEEPSTAKES: Listing[] = [
     hot: true,
     added: "2026-12-02",
   },
-
   {
     id: 746,
     title: "ATP “Perfect Year of Tennis” Sweepstakes",
@@ -3240,7 +3074,6 @@ const SWEEPSTAKES: Listing[] = [
     hot: true,
     added: "2026-12-02",
   },
-
   {
     id: 747,
     title: "Live Fire Republic “Holiday Giveaway”",
@@ -3251,7 +3084,6 @@ const SWEEPSTAKES: Listing[] = [
     url: "https://app.viralsweep.com/sweeps/full/a920d3-242357?framed=1",
     added: "2026-12-02",
   },
-
   {
     id: 748,
     title: "Young Sheldon “The Cat in the Hat” Sweepstakes",
@@ -3263,7 +3095,6 @@ const SWEEPSTAKES: Listing[] = [
     hot: true,
     added: "2026-12-02",
   },
-
   {
     id: 749,
     title: "Epic Breckenridge Getaway 2027 Sweepstakes",
@@ -3274,7 +3105,6 @@ const SWEEPSTAKES: Listing[] = [
     url: "https://bestofbreck.com/epic-breckenridge-getaway-2027/",
     added: "2026-12-02",
   },
-
   {
     id: 750,
     title: "Sweetwater Sound “$5K Guitar Rig” Giveaway",
@@ -3285,7 +3115,6 @@ const SWEEPSTAKES: Listing[] = [
     url: "https://www.sweetwater.com/giveaway/",
     added: "2026-12-02",
   },
-
   {
     id: 751,
     title: "Zolli Candy “Ultimate Family Getaway” Sweepstakes",
@@ -3296,7 +3125,6 @@ const SWEEPSTAKES: Listing[] = [
     url: "https://shop.zollipops.com/pages/zolli-candy-x-ava-resort-cancun-sweepstakes",
     added: "2026-12-02",
   },
-
   {
     id: 752,
     title: "CruiseClub.com “Star of the Seas” Cruise Giveaway",
@@ -3307,7 +3135,6 @@ const SWEEPSTAKES: Listing[] = [
     url: "https://cruiseclub.com/star-of-the-seas-cruise-giveaway/",
     added: "2026-12-02",
   },
-
   {
     id: 758,
     title: "Bass Pro Shops & Cabela\u2019s \u201cThe Great Outdoors 2026\u201d Giveaway",
@@ -3319,7 +3146,6 @@ const SWEEPSTAKES: Listing[] = [
     hot: true,
     added: "2026-12-03",
   },
-
   {
     id: 759,
     title: "OREO \u201c2026 Holiday\u201d Sweepstakes",
@@ -3331,7 +3157,6 @@ const SWEEPSTAKES: Listing[] = [
     hot: true,
     added: "2026-12-03",
   },
-
   {
     id: 760,
     title: "Potandon Produce \u201cGiant Hawaiian\u201d Giveaway Sweepstakes",
@@ -3342,7 +3167,6 @@ const SWEEPSTAKES: Listing[] = [
     url: "https://www.sproutstakes.com/",
     added: "2026-12-03",
   },
-
   {
     id: 761,
     title: "INSP \u201c12 Days of INSP\u201d Sweepstakes",
@@ -3353,7 +3177,6 @@ const SWEEPSTAKES: Listing[] = [
     url: "https://www.insp.com/sweepstakes/",
     added: "2026-12-03",
   },
-
   {
     id: 762,
     title: "Extended Stay America \u201c12 Days of Holiday Cheer\u201d Sweepstakes",
@@ -3364,7 +3187,6 @@ const SWEEPSTAKES: Listing[] = [
     url: "https://www.extendedstayamerica.com/cheer",
     added: "2026-12-03",
   },
-
   {
     id: 763,
     title: "Blick Art Materials \u201c12 Days of Blick\u201d Holiday Sweepstakes",
@@ -3375,7 +3197,6 @@ const SWEEPSTAKES: Listing[] = [
     url: "https://www.dickblick.com/wyng/12-days-of-blick/",
     added: "2026-12-03",
   },
-
   {
     id: 764,
     title: "Sanders Grossman Law \u201cPuerto Rico Bowl\u201d Giveaway",
@@ -3386,7 +3207,6 @@ const SWEEPSTAKES: Listing[] = [
     url: "https://sandersgrossmanlaw.com/giveaway/",
     added: "2026-12-03",
   },
-
   {
     id: 765,
     title: "Rifle Paper Co. \u201cEnter to Win $1,000\u201d Sweepstakes",
@@ -3397,21 +3217,87 @@ const SWEEPSTAKES: Listing[] = [
     url: "https://riflepaperco.com/",
     added: "2026-12-03",
   },
-
+  {
+    id: 769,
+    title: "Niche $50,000 No Essay Scholarship Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner: $50,000 Cash Scholarship (ARV $50,000); US Legal Residents, Current or Prospective College Students, 18+ (or 13+ with Parent/Guardian Consent; Void in PR + Territories; 1 Entry + 1 Optional Bonus Entry via App Login or Mail-in Postcard)",
+    frequency: "Enter Once",
+    ends: "2026-12-31",
+    url: "https://www.niche.com/colleges/scholarships/50k-no-essay-scholarship-2026",
+    hot: true,
+    added: "2026-12-04",
+  },
+  {
+    id: 770,
+    title: "Rutherford Hill \u201cNapa Above & Beyond\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner + Guest: 2-Night Rutherford, CA Trip \u2014 Round-Trip Coach Airfare, Ground Transport, 2 Hotel Nights, VIP Rutherford Hill + Chimney Rock Experiences, Dinner for 2 on 2 Days + Hot Air Balloon Experience (ARV up to $5,000; No Alcohol Included); 50 US + DC, 21+",
+    frequency: "Enter Once",
+    ends: "2026-12-31",
+    url: "https://www.rutherfordhill.com/aboveandbeyondsweeps",
+    added: "2026-12-04",
+  },
+  {
+    id: 771,
+    title: "2026 Freedom Mortgage Military Bowl Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner + Guest: 2-Night Annapolis, MD Trip Dec 27\u201328, 2026 \u2014 Round-Trip Coach Airfare, Ground Transport, 2 Hotel Nights, 2 VIP Tickets to the Dec 28 Military Bowl incl. Food/Beverage + 2 Pregame Reception Invitations (ARV up to $4,500); 50 US + DC, 18+ (Winner Must Travel Dec 27\u201328, 2026)",
+    frequency: "Enter Once",
+    ends: "2026-12-09",
+    url: "https://www.militarybowl.org/sweepstakes",
+    added: "2026-12-04",
+  },
+  {
+    id: 772,
+    title: "ReliveX \u201cChristmas On Us\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "Grand: $2,500 by Bank Transfer or Check + Up to 57 Daily Prizes: $100 Gift Card Each for Free Entries (Total ARV approx. $16,750); 50 US + DC (Excl. NY, FL, RI), 18+ (19+ AL/NE, 21+ MS; 1 Free Entry/Day, Each Counts for Remaining Daily Drawings + Grand Prize)",
+    frequency: "Enter Daily",
+    ends: "2026-12-24",
+    url: "https://relivex.com/pages/christmas-free-entry",
+    added: "2026-12-04",
+  },
+  {
+    id: 773,
+    title: "Rejuvenation \u201cHoliday Home\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner: $2,000 Rejuvenation Gift Card (ARV $2,000); 50 US + DC, 18+",
+    frequency: "Enter Once",
+    ends: "2026-12-25",
+    url: "https://www.rejuvenation.com/pages/holiday-home-sweepstakes-2026/",
+    added: "2026-12-04",
+  },
+  {
+    id: 774,
+    title: "Dickies \u201cBuilt For The Holidays\u201d Sweepstakes 2026",
+    type: "sweepstakes",
+    prizes: "1 Winner: $750 Dickies.com Gift Card + Exclusive Custom Dickies Jacket (ARV $150; Total ARV $900); 50 US + DC (Excl. RI), 21+",
+    frequency: "Enter Once",
+    ends: "2026-12-31",
+    url: "https://www.dickies.com/en-us/pages/built-for-the-holidays-sweepstakes-2026-entry-form",
+    added: "2026-12-04",
+  },
+  {
+    id: 775,
+    title: "Radio Flyer \u201c12 Days of Giveaways\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "12 Daily Winners, Dec 1\u201312: Ride-Ons, Tricycle, Bumper Car, Balance Bike, Scooter, Voya 2.0 4-Seat Stroller Wagon ($389) + More (ARV $17.99\u2013$389 Each); 50 US + DC + Canada (Excl. Quebec), 18+ (1 Entry/Day, Each Day\u2019s Entries Only for That Day\u2019s Drawing)",
+    frequency: "Enter Daily",
+    ends: "2026-12-12",
+    url: "https://www.radioflyer.com/pages/giveaway",
+    added: "2026-12-04",
+  },
 ];
-
-
 function daysLeft(dateStr: string) {
   const end = new Date(dateStr + "T23:59:59");
   const diff = end.getTime() - Date.now();
   return Math.ceil(diff / (1000 * 60 * 60 * 24));
 }
-
 function isNew(added: string) {
   const diff = Date.now() - new Date(added + "T00:00:00").getTime();
   return diff < 3 * 24 * 60 * 60 * 1000;
 }
-
 function formatDate(dateStr: string) {
   return new Date(dateStr + "T12:00:00").toLocaleDateString("en-US", {
     month: "2-digit",
@@ -3419,15 +3305,11 @@ function formatDate(dateStr: string) {
     year: "numeric",
   });
 }
-
 const FILTERS = ["All", "Instant Win Games", "Sweepstakes"] as const;
-
 export default function Home() {
   const [filter, setFilter] = useState<(typeof FILTERS)[number]>("All");
   const [search, setSearch] = useState("");
-
   const allSweeps = SWEEPSTAKES.filter((s) => daysLeft(s.ends) >= 0);
-
   const filtered = allSweeps.filter((s) => {
     const matchFilter =
       filter === "All" ||
@@ -3436,14 +3318,12 @@ export default function Home() {
     const matchSearch = s.title.toLowerCase().includes(search.toLowerCase());
     return matchFilter && matchSearch;
   });
-
   const instantWins = filtered
     .filter((s) => s.type === "instant")
     .sort((a, b) => a.ends.localeCompare(b.ends));
   const sweeps = filtered
     .filter((s) => s.type === "sweepstakes")
     .sort((a, b) => a.ends.localeCompare(b.ends));
-
   const inputStyle: React.CSSProperties = {
     padding: "10px 14px",
     borderRadius: "8px",
@@ -3455,7 +3335,6 @@ export default function Home() {
     width: "100%",
     boxSizing: "border-box",
   };
-
   function renderListing(s: Listing) {
     const left = daysLeft(s.ends);
     return (
@@ -3556,7 +3435,6 @@ export default function Home() {
       </li>
     );
   }
-
   function renderSection(title: string, items: Listing[]) {
     if (items.length === 0) return null;
     return (
@@ -3580,7 +3458,6 @@ export default function Home() {
       </section>
     );
   }
-
   return (
     <div
       style={{
@@ -3605,7 +3482,6 @@ export default function Home() {
           Updated Daily &middot; Free to Enter &middot; No Purchase Necessary
         </div>
       </header>
-
       {/* INTRO */}
       <main style={{ maxWidth: "900px", margin: "0 auto", padding: "32px 24px 48px" }}>
         <h1 style={{ fontSize: "2rem", fontWeight: 900, margin: "0 0 12px" }}>
@@ -3651,7 +3527,6 @@ export default function Home() {
           Currently <span style={{ color: "#1d4ed8" }}>{allSweeps.length}</span> active
           giveaways!
         </p>
-
         {/* SEARCH + FILTER */}
         <div style={{ display: "flex", gap: "10px", flexWrap: "wrap", marginBottom: "8px" }}>
           <input
@@ -3681,16 +3556,13 @@ export default function Home() {
             </button>
           ))}
         </div>
-
         {filtered.length === 0 && (
           <p style={{ color: "#64748b", marginTop: "32px" }}>
             No sweepstakes found. Try a different search or filter.
           </p>
         )}
-
         {renderSection("Instant Win Games", instantWins)}
         {renderSection("Sweepstakes", sweeps)}
-
         {/* TIPS & GUIDES */}
         <section style={{ marginTop: "40px" }}>
           <h2
@@ -3728,16 +3600,13 @@ export default function Home() {
             ))}
           </ul>
         </section>
-
         <p style={{ color: "#94a3b8", fontSize: "0.8rem", marginTop: "40px", lineHeight: 1.6 }}>
-          Listings last verified December 3, 2026. Always check the official rules on
+          Listings last verified December 4, 2026. Always check the official rules on
           the sponsor&apos;s page before entering. Sweepstakes Central is not affiliated
           with the sponsors listed.
         </p>
       </main>
-
       <Comments />
-
       {/* FOOTER */}
       <footer
         style={{
