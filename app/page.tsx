@@ -17,10 +17,10 @@ interface Listing {
   added: string; // YYYY-MM-DD — NEW badge shows when added within the last 3 days
 }
 
-// Listings verified December 5, 2026. Update this list regularly —
+// Listings verified December 6, 2026. Update this list regularly —
 // remove ended sweepstakes and add new ones by editing this file and redeploying.
 const SWEEPSTAKES: Listing[] = [
-// Listings verified December 5, 2026. Update this list regularly —
+// Listings verified December 6, 2026. Update this list regularly —
 // remove ended sweepstakes and add new ones by editing this file and redeploying.
   // ---- Instant Win Games ----
 
@@ -875,16 +875,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-11-30",
   },
   {
-    id: 717,
-    title: "AARP Rewards Burlington eGift Card Instant Win Game",
-    type: "instant",
-    prizes: "200 Winners: $10 Burlington eGift Cards Each (Total ARV $2,000); 50 US + DC, 18+ (Free AARP Rewards Enrollment — No Paid Membership; Free No-Points Entry Form; Limit 1 Prize/Person)",
-    frequency: "Enter Daily",
-    ends: "2026-12-05",
-    url: "https://sweeps.aarp.org/",
-    added: "2026-11-30",
-  },
-  {
     id: 718,
     title: "Sudocrem \u201cScan & Win\u201d Canada Instant Win Game",
     type: "instant",
@@ -1110,6 +1100,50 @@ const SWEEPSTAKES: Listing[] = [
     ends: "2026-12-10",
     url: "https://mybetterbatch.com/pages/national-cookie-day-giveaway",
     added: "2026-12-05",
+  },
+
+  {
+    id: 789,
+    title: "AARP Rewards Bed Bath & Beyond $10 eGift Card Instant Win Game",
+    type: "instant",
+    prizes: "200 Winners: $10 Bed Bath & Beyond eGift Card Each (Total ARV $2,000); 50 US + DC, 18+ (Free AARP Rewards Enrollment — No Paid Membership; Free No-Points Entry Form; Void PR, Guam, USVI; Limit 1 Prize/Person)",
+    frequency: "Enter Daily",
+    ends: "2026-12-12",
+    url: "https://sweeps.aarp.org/26q4instantwin/oamoe_entry?game=FCEFB51E-D896-11F1-A0B3-E0940AB52061",
+    added: "2026-12-06",
+  },
+
+  {
+    id: 790,
+    title: "Dos Equis “Holiday Gifts” Instant Win Promotion",
+    type: "instant",
+    prizes: "61 Instant Winners: $100 e-Gift Card Each from Sponsor-Designated Provider (Total ARV $6,100); 50 US + DC, 21+ (Register Once, Then Log In to Play Daily; Ends Early if All Prizes Awarded; Limit 1 Prize/Person or Household)",
+    frequency: "Enter Daily",
+    ends: "2026-12-31",
+    url: "https://www.dosequis.com/en-us/xx-sweepstakes/holidaygifts2026/?",
+    added: "2026-12-06",
+  },
+
+  {
+    id: 791,
+    title: "TGR Optics “Win Our Lens” Instant Win Sweepstakes",
+    type: "instant",
+    prizes: "Up to 4 Winners (Pre-Selected Winning Entry Numbers, Result Shown Immediately): Uprising Goggle with Two ZEISS Lenses ($205) + Poster Hand-Signed by Kai Jones ($50), ARV $255 Each (Total ARV $1,020); 50 US + DC, 18+ (Ends Early When 1,000th Eligible Entry Received; Limit 1 Entry/Person)",
+    frequency: "Enter Once",
+    ends: "2027-01-31",
+    url: "https://tgroptics.com/winourlens",
+    added: "2026-12-06",
+  },
+
+  {
+    id: 792,
+    title: "Peligroso Tequila “Scratch the Serpent” Instant Win Game",
+    type: "instant",
+    prizes: "Instant Winners: Custom Sneakers OR $150 Adventure Gift Card (Winner Counts/ARV in Official Rules on Sponsor Site); TEXAS ONLY, 21+, Texas ZIP Required at Registration",
+    frequency: "Enter Daily",
+    ends: "2027-01-31",
+    url: "https://peligrosotequilasweepstakes.com/",
+    added: "2026-12-06",
   },
 
 // ---- Sweepstakes ----
@@ -1566,16 +1600,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-10-30",
   },
 
-  {
-    id: 350,
-    title: "Pedigree \u201cPawliday\u201d Sweepstakes",
-    type: "sweepstakes",
-    prizes: "Grand: PEDIGREE Pawliday Gift Box (Camera, Dog Bandana, Bowl, Mug, Toys, Treats, Winter Hat, Custom Photo Ornament; Box ARV $217) + a Year\u2019s Supply of PEDIGREE Dog Food + a Hand-Painted Recreation of Your Pawliday Portrait + Runner-Up Pawliday Gift Boxes; 50 US + DC, 18+ (Entry by Uploading a Holiday Pet Photo; Photo Not Judged)",
-    frequency: "Enter Once",
-    ends: "2026-12-05",
-    url: "https://www.pedigree.com/pawliday",
-    added: "2026-10-30",
-  },
 
 
 
@@ -2439,17 +2463,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-11-19",
   },
 
-  {
-    id: 619,
-    title: "Wine Enthusiast × Les Dauphins “Win a Trip to Paris” Sweepstakes",
-    type: "sweepstakes",
-    prizes: "Grand: 3-Day/3-Night Trip for 2 to Paris incl. Round-Trip Economy Airfare, 3 Nights at Hotel & Spa Saint-Jacques, Eiffel Tower Summit-Access Tour & €200 Dinner Allowance (ARV $5,000); 50 US + DC, 21+",
-    frequency: "Enter Once",
-    ends: "2026-12-05",
-    url: "https://lesdauphins-winatriptoparis.com/",
-    hot: true,
-    added: "2026-11-19",
-  },
 
 
   {
@@ -3289,16 +3302,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-12-03",
   },
 
-  {
-    id: 765,
-    title: "Rifle Paper Co. \u201cEnter to Win $1,000\u201d Sweepstakes",
-    type: "sweepstakes",
-    prizes: "1 Winner: $1,000 Rifle Paper Co. Gift Card, Redeemable at riflepaperco.com (ARV $1,000); 48 Contiguous US + DC, 21+",
-    frequency: "Enter Once",
-    ends: "2026-12-05",
-    url: "https://riflepaperco.com/",
-    added: "2026-12-03",
-  },
 
   {
     id: 769,
@@ -3476,6 +3479,95 @@ const SWEEPSTAKES: Listing[] = [
     ends: "2026-12-31",
     url: "https://www.weareteachers.com/hub/holiday-giveaway/",
     added: "2026-12-05",
+  },
+
+  {
+    id: 793,
+    title: "La Terra Fina “Holiday Dip Board” Giveaway",
+    type: "sweepstakes",
+    prizes: "3 Winners: Dip Board + $50 Instacart Gift Card + 6 Assorted La Terra Fina Dips/Spreads + Branded Merchandise (ARV $120 Each, Total $360); 50 US + DC, 18+ (Newsletter Signup Required to Enter; Limit 1 Entry/Person)",
+    frequency: "Enter Once",
+    ends: "2026-12-13",
+    url: "https://laterrafina.com/blog/how-to-build-the-perfect-charcuterie-board/",
+    added: "2026-12-06",
+  },
+
+  {
+    id: 794,
+    title: "Popular Woodworking “December to Remember” Sweepstakes",
+    type: "sweepstakes",
+    prizes: "24 Winners (1 per Day): That Day's Calendar Prize (Daily Prizes/Values Shown on Entry Page); US, Canada + Mexico, 18+ (Enter on the Day That Prize Is Offered)",
+    frequency: "Enter Daily",
+    ends: "2026-12-24",
+    url: "https://woobox.com/2pca93",
+    added: "2026-12-06",
+  },
+
+  {
+    id: 795,
+    title: "MAMMA MIA! “12 Days of Christmas” Prize Draw 2026",
+    type: "sweepstakes",
+    prizes: "12 Winners: 11 Daily Winners Each Get a Themed Bundle (Sporty, Thank You for the Music, Kids, Showstopper, The Movies, Korres, Dynamo, Super Trouper Style, Bauble, Beach, or Champneys) + 1 Grand Winner Gets All 11 Bundles (ARVs Not Stated; Prizes Ship After Christmas); 18+ Where Lawful in Country of Residence, Void Where Prohibited (Ends 11:59 PM GMT Dec 12)",
+    frequency: "Enter Daily",
+    ends: "2026-12-12",
+    url: "https://mamma-mia.com/12days-prize-draw",
+    added: "2026-12-06",
+  },
+
+  {
+    id: 796,
+    title: "Valpak Concert Sweepstakes",
+    type: "sweepstakes",
+    prizes: "Grand (1): 5 Pairs of Tickets (10 Total) to 5 iHeartRadio-Designated Concert Events Nearest Winner's Residence, Subject to Availability (ARV $1,250); 50 US + DC, 18+ or Age of Majority",
+    frequency: "Enter Daily",
+    ends: "2027-01-08",
+    url: "https://valpak.com/concert",
+    added: "2026-12-06",
+  },
+
+  {
+    id: 797,
+    title: "Ghirardelli Peppermint Giveaway",
+    type: "sweepstakes",
+    prizes: "10 Winners: Peppermint Bark Bar + Peppermint Holiday Sweater + Peppermint Hot Cocoa (ARV $92.85 Each); Continental US + DC, 18+ (Entry Also Signs You Up for Ghirardelli Email/SMS Marketing; Limit 1 Entry/Person)",
+    frequency: "Enter Once",
+    ends: "2026-12-10",
+    url: "https://www.ghirardelli.com/ghirardelli-peppermint-party-pack-giveaway",
+    added: "2026-12-06",
+  },
+
+  {
+    id: 798,
+    title: "James Avery “2026 12 Days of Christmas Giveaway”",
+    type: "sweepstakes",
+    prizes: "12 Winners (1 per Daily Prize, Total ARV $15,780): Christmas Charm Bracelet ($1,948), Ornament Package + $50 Gift Card ($210), Blue Topaz Collection ($1,620), Consuela Handbag Collection ($1,041), Gold Horizon Cross Collection ($1,590), Original Lovers' Knot Collection ($1,320), Enamel Pink Charm Bracelet ($1,818), Elegant Pearl Knot Collection ($617), Gold Infinite Love Collection ($1,310), Earring Stacks Package ($1,601), Agarita Collection ($751), $1,954 James Avery Gift Card; 50 US + DC Excl. AK + RI, 18+ (19+ AL/NE, 21+ MS; Enter Daily for That Day's Prize; Limit 1 Prize/Winner)",
+    frequency: "Enter Daily",
+    ends: "2026-12-13",
+    url: "https://www.jamesavery.com/christmas-giveaway.html",
+    hot: true,
+    added: "2026-12-06",
+  },
+
+  {
+    id: 799,
+    title: "UNIQLO US “12 Days of Giveaways” Sweepstakes 2026",
+    type: "sweepstakes",
+    prizes: "12 Winners (1 per Day): Daily Prize Selected by Sponsor — UNIQLO Apparel, Accessories, Gift Cards, or Other Items (ARV Up to $600 Each); 50 US + DC, 18+, US Citizenship Required to Claim Prize (Free Email-Form Entry Available; Limit 1 Prize/Person)",
+    frequency: "Enter Daily",
+    ends: "2026-12-13",
+    url: "https://www.uniqlo.com/us/en/special-feature/12-days-of-giveaways",
+    added: "2026-12-06",
+  },
+
+  {
+    id: 800,
+    title: "Bulleit & Bites Griddle Sweepstakes",
+    type: "sweepstakes",
+    prizes: "15 Grand Winners (5 per Entry Period): Traeger Flatrock 3-Zone Griddle + Barbecue Prize Pack — Whiskey Smoker, Whiskey Cube Set, Mixing Glass, Bar Spoon, 2 Bulleit Rocks Glasses, Recipe Card (ARV $1,110.96 Each); 50 US Excl. VA, 21+ (Alcohol Not Part of Prize; Limit 1 Entry per Entry Period, Up to 3 Total)",
+    frequency: "Enter Once",
+    ends: "2027-06-30",
+    url: "https://www.spiritspromos.com/bulleit/traeger-sweepstakes/en/submission/form",
+    added: "2026-12-06",
   },
 
 ];
@@ -3810,7 +3902,7 @@ export default function Home() {
         </section>
 
         <p style={{ color: "#94a3b8", fontSize: "0.8rem", marginTop: "40px", lineHeight: 1.6 }}>
-          Listings last verified December 5, 2026. Always check the official rules on
+          Listings last verified December 6, 2026. Always check the official rules on
           the sponsor&apos;s page before entering. Sweepstakes Central is not affiliated
           with the sponsors listed.
         </p>
