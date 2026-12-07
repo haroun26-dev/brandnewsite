@@ -17,10 +17,10 @@ interface Listing {
   added: string; // YYYY-MM-DD — NEW badge shows when added within the last 3 days
 }
 
-// Listings verified December 6, 2026. Update this list regularly —
+// Listings verified December 7, 2026. Update this list regularly —
 // remove ended sweepstakes and add new ones by editing this file and redeploying.
 const SWEEPSTAKES: Listing[] = [
-// Listings verified December 6, 2026. Update this list regularly —
+// Listings verified December 7, 2026. Update this list regularly —
 // remove ended sweepstakes and add new ones by editing this file and redeploying.
   // ---- Instant Win Games ----
 
@@ -199,17 +199,6 @@ const SWEEPSTAKES: Listing[] = [
     ends: "2027-01-03",
     url: "https://www.millerlite.com/football",
     hot: true,
-    added: "2026-10-26",
-  },
-
-  {
-    id: 298,
-    title: "Miller High Life \u201cHunt\u201d Instant Win Game",
-    type: "instant",
-    prizes: "500 Winners: (200) 12-Month onX Hunt Premium Memberships (ARV $100 Each) + (100) Baseball Caps (ARV $18 Each) + (100) Winter Hats (ARV $18 Each) + (100) Decks of Cards (ARV $5 Each; Total ARV $24,100); MN, ND, WI Only, 21+ (Limit 1 Prize Per Household)",
-    frequency: "Enter Daily",
-    ends: "2026-12-06",
-    url: "https://mc.beveragepromo.com/263026",
     added: "2026-10-26",
   },
 
@@ -865,16 +854,6 @@ const SWEEPSTAKES: Listing[] = [
   },
 
   {
-    id: 716,
-    title: "AARP Rewards Panera Bread eGift Card Instant Win Game",
-    type: "instant",
-    prizes: "200 Winners: $10 Panera Bread eGift Cards Each (Total ARV $2,000); 50 US + DC, 18+ (Free AARP Rewards Enrollment — No Paid Membership; Free No-Points Entry Form; Limit 1 Prize/Person)",
-    frequency: "Enter Daily",
-    ends: "2026-12-06",
-    url: "https://sweeps.aarp.org/",
-    added: "2026-11-30",
-  },
-  {
     id: 718,
     title: "Sudocrem \u201cScan & Win\u201d Canada Instant Win Game",
     type: "instant",
@@ -1144,6 +1123,62 @@ const SWEEPSTAKES: Listing[] = [
     ends: "2027-01-31",
     url: "https://peligrosotequilasweepstakes.com/",
     added: "2026-12-06",
+  },
+
+  {
+    id: 801,
+    title: "AARP Rewards Walgreens $10 eGift Card Instant Win Game",
+    type: "instant",
+    prizes: "198 Winners: $10 Walgreens eGift Card Each (Total ARV $1,980); 50 US + DC, 18+, AARP Rewards Members (Free No-Points Entry Form)",
+    frequency: "Enter Daily",
+    ends: "2026-12-13",
+    url: "https://sweeps.aarp.org/26q4instantwin/oamoe_entry?game=E3945D36-D896-11F1-A0B3-E0940AB52061",
+    hot: true,
+    added: "2026-12-07",
+  },
+
+  {
+    id: 802,
+    title: "Altos / Jameson / Malibu “Fiestas Nuestras” Instant Win Sweepstakes",
+    type: "instant",
+    prizes: "180 Winners: Wooden Tray + Set of 3 Holiday Candles — 1 Altos, 1 Jameson, 1 Malibu (ARV $40 Each; Total ARV $7,200); 50 US + DC, 21+",
+    frequency: "Enter Daily",
+    ends: "2026-12-31",
+    url: "https://www.fiestasnuestras.com",
+    added: "2026-12-07",
+  },
+
+  {
+    id: 803,
+    title: "3 Floyds Dark Lord Day Instant Win Promotion",
+    type: "instant",
+    prizes: "400 Winners: 100 × Two Tickets to 2027 Dark Lord Festival (ARV $400 Each) + 300 × 15% Off 3 Floyds Merchandise Discount Code; CO, CT, DC, IA, IL, IN, FL, GA, KY, MA, MD, MI, MN, MO, NC, ND, NE, NJ, NV, NY, OH, OR, PA, RI, TN, VA, WA + WI Only, 21+",
+    frequency: "Enter Daily",
+    ends: "2026-12-31",
+    url: "https://airbaton.net/l/darklordday",
+    added: "2026-12-07",
+  },
+
+  {
+    id: 804,
+    title: "Miller Lite Eagles Windbreaker Instant Win Game 2026",
+    type: "instant",
+    prizes: "100 Winners: Miller Lite x Eagles Windbreaker (ARV $75 Each); Pennsylvania Only, 21+",
+    frequency: "Enter Daily",
+    ends: "2026-12-31",
+    url: "https://www.millerlite.com/FlyEagles",
+    added: "2026-12-07",
+  },
+
+  {
+    id: 805,
+    title: "Philadelphia Flyers Independence Edition Jersey Scratch Off Instant Win",
+    type: "instant",
+    prizes: "1 Winner: Philadelphia Flyers Independence Edition Jersey (ARV $289.99); PA, NJ + DE Only, 18+",
+    frequency: "Enter Once",
+    ends: "2026-12-17",
+    url: "https://web.witcontests.com/flyers/giveaway/scratchnwin/independence-edition-jersey-sc-261203",
+    added: "2026-12-07",
   },
 
 // ---- Sweepstakes ----
@@ -1479,18 +1514,6 @@ const SWEEPSTAKES: Listing[] = [
     frequency: "Enter Once",
     ends: "2027-01-31",
     url: "https://www.michelobultra.com/superioraccess/greenside26",
-    added: "2026-10-23",
-  },
-
-
-  {
-    id: 272,
-    title: "Good Sam Ultimate Ice Fishing Giveaway 2026",
-    type: "sweepstakes",
-    prizes: "(3) Grand: Ice Castle Fish House 6.5x12 V Special ($19,400 MSRP); 2-Night Stay at Trapper\u2019s Landing Lodge, Leech Lake MN ($1,799); Reed\u2019s Sporting Goods Ice Fishing Package ($1,700); US (Excl. PR) + Canada (Excl. QC), 18+",
-    frequency: "Enter Once",
-    ends: "2026-12-06",
-    url: "https://gleam.io/8JzGD/the-ultimate-ice-fishing-giveaway-2026",
     added: "2026-10-23",
   },
 
@@ -2280,18 +2303,6 @@ const SWEEPSTAKES: Listing[] = [
 
 
   {
-    id: 571,
-    title: "Frito-Lay \u201cGameday Experiences\u201d Sweepstakes",
-    type: "sweepstakes",
-    prizes: "128 Winners: 32 NFL Game Trips for 2 \u2014 Airfare, Hotel, Game Tickets, Parking + $750 Cash (ARV up to ~$5,250 Each) + 64 NFL Merchandise Prizes + 32 Autographed Memorabilia (Total ARV $184,152); 50 US + DC, 18+ (19+ AL/NE; Entry via Participating Product UPC Code or Free AMOE)",
-    frequency: "Enter Daily",
-    ends: "2026-12-06",
-    url: "https://www.tostitosgamedayexperiences.com",
-    hot: true,
-    added: "2026-11-16",
-  },
-
-  {
     id: 572,
     title: "Visit Orlando / Tripadvisor \u201cCommon Ground: Orlando Edition\u201d Sweepstakes",
     type: "sweepstakes",
@@ -2750,17 +2761,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-11-25",
   },
   {
-    id: 676,
-    title: "Tuner Cult TCG100 — 2019 Porsche GT3-RS Sweepstakes",
-    type: "sweepstakes",
-    prizes: "Grand: 2019 Porsche GT3-RS Weissach ($282,000) + $60,000 Cash OR $250,000 Cash Alternative (Total ARV $342,000); US + Canada (Excl. Quebec), 18+ (Free Mail-in AMOE, No Purchase Necessary)",
-    frequency: "Enter Once",
-    ends: "2026-12-06",
-    url: "https://tunercult.com",
-    hot: true,
-    added: "2026-11-25",
-  },
-  {
     id: 678,
     title: "Jen Hatmaker “Joy to the Girls” Giftaway",
     type: "sweepstakes",
@@ -2814,18 +2814,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-11-26",
   },
   {
-    id: 685,
-    title: "Cricket Wireless “Value Hub Holiday” Sweepstakes",
-    type: "sweepstakes",
-    prizes: "13,380 Winners: (3,000) $500 TLC Travel Credits, (10) New Phone + 1 Year Cricket Service ($1,550 Each), (100) Home Internet Gateway + 6 Months Service ($320 Each), (270) Linens & Hutch Blankets ($89 Each) + (10,000) $15 Fandango Codes (Total ARV $1,721,530); 50 US + DC, Age of Majority (No Cricket Service Required)",
-    frequency: "Enter Once",
-    ends: "2026-12-06",
-    url: "https://www.cricketsweepstakes.com/vhh",
-    hot: true,
-    added: "2026-11-26",
-  },
-
-  {
     id: 690,
     title: "DeFranco Million Sweepstakes",
     type: "sweepstakes",
@@ -2855,17 +2843,6 @@ const SWEEPSTAKES: Listing[] = [
     frequency: "Enter Once",
     ends: "2027-01-18",
     url: "https://www.jtv.com/sweepstakes",
-    hot: true,
-    added: "2026-11-27",
-  },
-  {
-    id: 694,
-    title: "Cinemark “Ebenezer One Million Pennies” Sweepstakes",
-    type: "sweepstakes",
-    prizes: "1 Winner: “One Million Pennies” Awarded as a $10,000 Check (ARV $10,000); 50 US + DC, 18+ (Free Cinemark Movie Rewards Account Required — Free Movie Fan Tier, Not Paid Movie Club; Free Mail-In AMOE Available)",
-    frequency: "Enter Once",
-    ends: "2026-12-06",
-    url: "https://www.cinemark.com/ebenezerpenniesloyaltysweepstakes",
     hot: true,
     added: "2026-11-27",
   },
@@ -3570,6 +3547,98 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-12-06",
   },
 
+  {
+    id: 806,
+    title: "Filterbuy “Burnie’s Winner Wonderland” Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner: $27,000 Check/Cash Award (ARV $27,000); USA, 21+ (Free Online Registration; Bonus Entries Available, No Purchase Necessary)",
+    frequency: "Enter Once",
+    ends: "2027-01-18",
+    url: "https://filterbuy.com/burnies-winner-wonderland/",
+    hot: true,
+    added: "2026-12-07",
+  },
+
+  {
+    id: 807,
+    title: "Penguin Random House “BRR Holiday” Sweepstakes 2026",
+    type: "sweepstakes",
+    prizes: "1 Winner: 12 New Holiday-Season Books incl. The Art of KPop Demon Hunters, Spider-Man: Brand New Day Art Book + The Midnight Library Graphic Novel (Total ARV $499); 50 US + DC, 18+",
+    frequency: "Enter Once",
+    ends: "2026-12-08",
+    url: "https://sites.prh.com/brrholidaysweeps26",
+    added: "2026-12-07",
+  },
+
+  {
+    id: 808,
+    title: "Holland America Line “Great HALiday Giveaway” 2026",
+    type: "sweepstakes",
+    prizes: "13 Winners: Grand: 10-Day Holland America Cruise for 2 in 2027, Verandah Stateroom (ARV $3,998) + 12 Daily Prize Baskets (ARV $772.49 Each; Total ARV $13,267.88); 50 US + DC, Canada excl. Quebec, UK, Australia + Netherlands, 21+",
+    frequency: "Enter Daily",
+    ends: "2026-12-15",
+    url: "https://holiday.hollandamerica.com/",
+    hot: true,
+    added: "2026-12-07",
+  },
+
+  {
+    id: 809,
+    title: "Kahlúa “Holiday Dunkin Coffee for a Year” Sweepstakes",
+    type: "sweepstakes",
+    prizes: "71 Winners: $600 in Dunkin’ Gift Cards Each — Coffee for a Year (Total ARV $42,600; Drawn by Jurisdiction); CT, FL, GA, IL, MD, MA, MN, NJ, NY, RI + DC Only, 21+",
+    frequency: "Enter Once",
+    ends: "2026-12-31",
+    url: "https://www.kahlua.com/en-us/dunkin-holiday/",
+    hot: true,
+    added: "2026-12-07",
+  },
+
+  {
+    id: 810,
+    title: "Gridwise “Holiday Driver Giveaway”",
+    type: "sweepstakes",
+    prizes: "6 Winners: Grand: $5,000 Cash + 5 Weekly $1,000 Cash Prizes (Total ARV $10,000); 50 US + DC Excl. NY + FL, 18+/Age of Majority (Free Entry Form Each Weekly Period — No Account Linking, Driving or Purchase Required)",
+    frequency: "Enter Weekly",
+    ends: "2026-12-31",
+    url: "https://gig.gridwise.io/holiday",
+    hot: true,
+    added: "2026-12-07",
+  },
+
+  {
+    id: 811,
+    title: "iHeartRadio “Win Your Trip to See Morgan Wallen — Last Time I Checked Tour 2027” Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner + Guest: Morgan Wallen 2027 Tour Trip — Round-Trip Airfare, 2 Hotel Nights, 2 Tickets, VIP Package + $200 Ground-Transport Gift Card (ARV $3,000); 50 US + DC, 18+/Age of Majority (Enter via iHeartRadio.com or a Participating Station/App Contest Tab)",
+    frequency: "Enter Daily",
+    ends: "2026-12-13",
+    url: "https://www.iheartradio.com/",
+    added: "2026-12-07",
+  },
+
+  {
+    id: 812,
+    title: "BoomBoom × Orion Sleep Holiday Giveaway",
+    type: "sweepstakes",
+    prizes: "1 Winner: $600 Orion Gift Card + 1-Year Supply of BoomBoom Products (Total ARV $939.15); 50 US + DC, 18+/Age of Majority (Web Form + Instagram Follow/Tag Required)",
+    frequency: "Enter Once",
+    ends: "2026-12-08",
+    url: "https://boomboomnaturals.com/pages/orion-sleep",
+    added: "2026-12-07",
+  },
+
+  {
+    id: 813,
+    title: "DHL InMotion “Advent Calendar” Competition",
+    type: "sweepstakes",
+    prizes: "25 Winners Across 24 Daily Drawings: Formula 1 Fan Packs, Manchester United Fan Pack/Signed Shirt, Signed AC Milan Football, €100 ESL Shop Vouchers, Formula E + Le Mans Merch (Total ARV ~€1,604); Worldwide, 16+ (Answer Daily Question; Each Drawing Open 48 Hours)",
+    frequency: "Enter Daily",
+    ends: "2026-12-25",
+    url: "https://inmotion.dhl/en/advent-calendar",
+    added: "2026-12-07",
+  },
+
 ];
 
 
@@ -3902,7 +3971,7 @@ export default function Home() {
         </section>
 
         <p style={{ color: "#94a3b8", fontSize: "0.8rem", marginTop: "40px", lineHeight: 1.6 }}>
-          Listings last verified December 6, 2026. Always check the official rules on
+          Listings last verified December 7, 2026. Always check the official rules on
           the sponsor&apos;s page before entering. Sweepstakes Central is not affiliated
           with the sponsors listed.
         </p>
