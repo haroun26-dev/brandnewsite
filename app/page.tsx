@@ -17,10 +17,10 @@ interface Listing {
   added: string; // YYYY-MM-DD — NEW badge shows when added within the last 3 days
 }
 
-// Listings verified December 7, 2026. Update this list regularly —
+// Listings verified December 8, 2026. Update this list regularly —
 // remove ended sweepstakes and add new ones by editing this file and redeploying.
 const SWEEPSTAKES: Listing[] = [
-// Listings verified December 7, 2026. Update this list regularly —
+// Listings verified December 8, 2026. Update this list regularly —
 // remove ended sweepstakes and add new ones by editing this file and redeploying.
   // ---- Instant Win Games ----
 
@@ -131,24 +131,6 @@ const SWEEPSTAKES: Listing[] = [
     url: "https://web.witcontests.com/beatbox/giveaway/spin/sip-into-the-season-260930",
     added: "2026-10-21",
   },
-
-  {
-    id: 233,
-    title: "PERFECT Sports “Masters of the Universe Power Giveaway” Instant Win Prize Wheel",
-    type: "instant",
-    prizes: "(4) Grand: He-Man Power Sword + 1-Year Supply of PERFECT Sports Products + $2,500 Cash (ARV $4,680 Each) + Up to (320) Weekly Instant-Wheel Prizes (ARV $98.50 Each; $31,520 Instant Pool); Contiguous US + DC or Canada, 18+ (No Purchase Necessary)",
-    frequency: "Enter Once",
-    ends: "2026-12-07",
-    url: "https://perfectsports.com/motu",
-    added: "2026-10-21",
-  },
-
-
-
-
-
-
-
 
   {
     id: 260,
@@ -678,20 +660,6 @@ const SWEEPSTAKES: Listing[] = [
 
 
 
-  {
-    id: 564,
-    title: "Kick \u201cSunset Reward Case\u201d GTA VI Giveaway",
-    type: "instant",
-    prizes: "10,000 Winners: Grand Theft Auto VI Ultimate Edition Game Code Each for PS5 or Xbox Series X|S (ARV $99.99 Each; Total ARV ~$999,900; Codes Issued On/After Nov 19, 2026 Launch; Winning Not Guaranteed); 18+ Worldwide (PS5 Codes Regional \u2014 62 Territories Incl. US; Xbox Codes Global; Free Kick Account; Watch 3 Hours/Day to Unlock 1 Case/Day)",
-    frequency: "Enter Daily",
-    ends: "2026-12-07",
-    url: "https://kick.com",
-    hot: true,
-    added: "2026-11-16",
-  },
-
-
-
     {
     id: 595,
     title: "Hidden Valley Ranch “Holiday Dinner” Instant Win Game",
@@ -921,17 +889,6 @@ const SWEEPSTAKES: Listing[] = [
     ends: "2027-02-28",
     url: "https://www.kinder.com/us/en/xp/game-day-sweeps/",
     hot: true,
-    added: "2026-12-02",
-  },
-
-  {
-    id: 742,
-    title: "AARP Rewards Amazon.com $100 eGift Card Instant Win Game",
-    type: "instant",
-    prizes: "15 Winners: $100 Amazon.com eGift Card Each (Total ARV $1,500); 50 US + DC, 18+ (Free AARP Rewards Enrollment — No Paid Membership; Free No-Points Entry Form; Limit 1 Prize/Person)",
-    frequency: "Enter Daily",
-    ends: "2026-12-07",
-    url: "https://sweeps.aarp.org/26q4instantwin/oamoe_entry?game=BF74FC48-D897-11F1-B81EE0940AB52061",
     added: "2026-12-02",
   },
 
@@ -1179,6 +1136,63 @@ const SWEEPSTAKES: Listing[] = [
     ends: "2026-12-17",
     url: "https://web.witcontests.com/flyers/giveaway/scratchnwin/independence-edition-jersey-sc-261203",
     added: "2026-12-07",
+  },
+
+  {
+    id: 814,
+    title: "Starbucks “for Life” Instant Win Game",
+    type: "instant",
+    prizes: "3,521,040 Instant Winners: 20,000 × $5 Starbucks eGift Cards, 10,000 Free Grande Handcrafted Beverages, 25,000 Free Bakery Items, 25,000 Free Cake Pops, 9,900 Glass Bearista Ornaments (Dec 15 Only, ARV $16.95), 80 × 50,000 Marriott Bonvoy Points, 60 × $500 Delta Gift Cards + Millions of Bonus Stars/Snack Coupons; Sweepstakes: 2 × Starbucks for Life (Daily Credit 30 Years, ARV $78,600 Each), 2 × $10,000 Delta eGift Cards, 2 × 500,000 Marriott Points, 10 × Starbucks for a Year, 100 × Starbucks for a Month (Total ARV $1,377,815); 50 US + DC, 18+, Starbucks Rewards Members (Free Alternate Method Request, Up to 2 Plays/Day)",
+    frequency: "Enter Daily",
+    ends: "2026-12-21",
+    url: "https://starbucksforlife.com/",
+    hot: true,
+    added: "2026-12-08",
+  },
+
+  {
+    id: 815,
+    title: "2026 AMC Theatres “pop’n play Holiday Experience” Instant Win Game",
+    type: "instant",
+    prizes: "60 Instant Winners: Coca-Cola Can/Polar Bear Plush + YouTooz Figures (ARV $30 Each) + 5 Sweepstakes Winners: $210 AMC Theatres Gift Card Each (Total ARV $2,850); 50 US + DC, 13+ (Free +one App; First Play via QR on Specially-Marked AMC Cup, Then 1 Play/Day in App; Free Mail-in AMOE)",
+    frequency: "Enter Daily",
+    ends: "2027-01-05",
+    url: "https://www.coca-cola.com/us/en/legal/ar-holiday-cup-sweeps",
+    added: "2026-12-08",
+  },
+
+  {
+    id: 816,
+    title: "Crumbl “12 Days of Crumbl” Instant Win Game",
+    type: "instant",
+    prizes: "Every Daily Spin Wins a Daily Wheel Prize While Supplies Last: Free 6-Pack/4-Pack/Mini Packs/Single Cookie Vouchers, Bonus Crumbs + More (Daily Prize ARV $39,513) + 12 Grand Prize Winners: Crumbl for a Year, One 12-Pack Voucher/Month for 12 Months (ARV $523.32 Each); US Excl. RI, NY, FL + DC, PR + Select Canadian Provinces, 18+ (Free Crumbl App Account; 1 Spin/Day)",
+    frequency: "Enter Daily",
+    ends: "2026-12-15",
+    url: "https://crumblcookies.ca/legal/12-days-of-crumbl",
+    added: "2026-12-08",
+  },
+
+  {
+    id: 817,
+    title: "AARP Rewards Walmart $100 eGift Card Instant Win Game",
+    type: "instant",
+    prizes: "15 Winners: $100 Walmart eGift Card Each (Total ARV $1,500); 50 US + DC, 18+, AARP Rewards Members (Free No-Points Entry Form; Limit 1 Prize/Person)",
+    frequency: "Enter Daily",
+    ends: "2026-12-14",
+    url: "https://sweeps.aarp.org/26q4instantwin/oamoe_entry?game=CA41C328-D896-11F1-A0B3-E0940AB52061",
+    hot: true,
+    added: "2026-12-08",
+  },
+
+  {
+    id: 818,
+    title: "POVNOMAD “Advent Calendar 2026” Instant Win Game",
+    type: "instant",
+    prizes: "Up to 444 Instant Winners: Travel eSIMs of 1 GB (250), 3 GB (79), 5 GB (56), 10 GB (28), 20 GB (28) + 50 GB (3, Dec 24 Only); 18+, Residents of 37 Countries Incl. USA (Free Daily Prize-Wheel Spin, No Purchase/App/Account; Email Confirmation Required)",
+    frequency: "Enter Daily",
+    ends: "2026-12-24",
+    url: "https://povnomad.com/en/advent-calendar/",
+    added: "2026-12-08",
   },
 
 // ---- Sweepstakes ----
@@ -2004,19 +2018,6 @@ const SWEEPSTAKES: Listing[] = [
   },
 
   {
-    id: 501,
-    title: "Silversea “Black Friday Getaway” Sweepstakes",
-    type: "sweepstakes",
-    prizes: "Grand: 11-Night Mediterranean Cruise for 2, Lisbon to Barcelona (Mar 24–Apr 4, 2027) Aboard Silver Ray, Veranda Suite, Meals + Beverage Package, Taxes, Fees & Gratuities (ARV $18,720); US, 18+",
-    frequency: "Enter Once",
-    ends: "2026-12-07",
-    url: "https://silverseablackfridaygetaway.com",
-    hot: true,
-    added: "2026-11-11",
-  },
-
-
-  {
     id: 503,
     title: "Hilton Grand Vacations Jackpot Sweepstakes",
     type: "sweepstakes",
@@ -2617,19 +2618,6 @@ const SWEEPSTAKES: Listing[] = [
     url: "https://www.groupon.com/sweepstakes/universal-studios-2026",
     added: "2026-11-22",
   },
-
-  {
-    id: 646,
-    title: "ExxonMobil / Mobil 1 Universal Studios Hollywood Sweepstakes",
-    type: "sweepstakes",
-    prizes: "1 Winner + 3 Guests: 3-Night Trip to Universal Studios Hollywood \u2014 Round-Trip Coach Airfare, 3 Nights Sheraton Universal (2 Rooms), Airport Transfers, Four 2-Day Park Tickets (ARV $3,000); US + DC, 21+ (Entry Enrolls in Free Mobil 1 DR1VRS Club)",
-    frequency: "Enter Once",
-    ends: "2026-12-07",
-    url: "https://loveofdriving.mobil.com/mobil-1-dr1vrs-club/engage/universalsweeps/enter-to-win",
-    added: "2026-11-22",
-  },
-
-
 
   {
     id: 654,
@@ -3639,6 +3627,96 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-12-07",
   },
 
+  {
+    id: 819,
+    title: "ZARGES “12 Days of Christmas” Giveaway",
+    type: "sweepstakes",
+    prizes: "12 Winners, One Prize Per Day Dec 1–12 (ARV $102.49–$1,000 Days 1–11) + Day 12 Grand Prize: ZARGES K470 40568 Case + Eleven Partner Prizes (ARV $2,408.82); 50 US, 21+ (No Purchase Necessary; Email Opt-in Required; New Entry Covers Days Still to Come)",
+    frequency: "Enter Once",
+    ends: "2026-12-12",
+    url: "https://zargesusa.com/giveaway#enter",
+    added: "2026-12-08",
+  },
+
+  {
+    id: 820,
+    title: "Kwik Fill “Celebrate the Season” Giveaway",
+    type: "sweepstakes",
+    prizes: "24 Winners: 20 Weekday/Weekly Packages ($190–$580 Each) + 4 Grand Packages ($1,100, $1,100, $1,300 + $2,300, Incl. $1,000–$2,000 in Kwik Fill Gift Cards) (Total ARV $12,950); NY, PA + OH Only, 18+ (No Purchase Necessary; Mail-in Entries Received by Dec 23, 2026)",
+    frequency: "Enter Daily",
+    ends: "2027-01-03",
+    url: "https://www.kwikfill.com/win",
+    hot: true,
+    added: "2026-12-08",
+  },
+
+  {
+    id: 821,
+    title: "Enfamil “A Year of Firsts” 2026 Rewards Sweepstakes",
+    type: "sweepstakes",
+    prizes: "3 Winners: Three-Month Supply of Any Enfamil Formula + KiwiCo Panda Crate Each (ARV $2,118 Each; Total ARV $6,354); 50 US + DC, 18+ (Free Enfamil Family Beginnings/Rewards Account or Email AMOE; No Purchase Necessary)",
+    frequency: "Enter Once",
+    ends: "2026-12-31",
+    url: "https://www.enfamil.com/giveaways/",
+    added: "2026-12-08",
+  },
+
+  {
+    id: 822,
+    title: "AMC “One Final Game” Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner: Sony Gaming Bundle — 65-Inch BRAVIA 3 II 4K TV, BRAVIA Theater Bar 7 + Sub 7, PlayStation 5 Pro 2TB, Wireless Headset, DualSense Edge Controller, Gaming Chair, Jumanji: The Video Game for PS5 + $250 Gaming Gift Card (ARV $3,737.96); 48 Contiguous US + DC Excl. RI, 18+ (Enter with AMC Stubs Ticket Purchase or Free by Mail, Postmarked by Jan 4, 2027)",
+    frequency: "Enter Once",
+    ends: "2027-01-03",
+    url: "https://www.amctheatres.com/one-final-game-sweepstakes",
+    hot: true,
+    added: "2026-12-08",
+  },
+
+  {
+    id: 823,
+    title: "J Skis x ExpertVoice Giveaway",
+    type: "sweepstakes",
+    prizes: "5 Winners: Limited-Edition Co-Branded Custom-Designed Pair of J Skis Each (Total ARV $3,594); ExpertVoice Members, US Excl. RI, 18+ (Follow @expertvoice on Instagram + Comment on Designated Post; No Purchase Necessary)",
+    frequency: "Enter Once",
+    ends: "2026-12-15",
+    url: "https://www.expertvoice.com/sweepstakes/_2026/j-skis/",
+    added: "2026-12-08",
+  },
+
+  {
+    id: 824,
+    title: "Fablelistik Train Dreams Edition Sweepstakes",
+    type: "sweepstakes",
+    prizes: "5 Grand-Prize Winners: Hardcover Fablelistik Edition of Train Dreams by Denis Johnson Each (ARV $65 Each; Total ARV $325); 50 US + DC, 13+ (Follow @picador + @fablelistik on Instagram + Comment on Designated Post; No Purchase Necessary)",
+    frequency: "Enter Once",
+    ends: "2026-12-17",
+    url: "https://fsgworkinprogress.com/fablelistik-train-dreams-edition-sweepstakes/",
+    added: "2026-12-08",
+  },
+
+  {
+    id: 825,
+    title: "Tyson Brand Holiday Hosting Giveaway Sweepstakes",
+    type: "sweepstakes",
+    prizes: "5 Winners: Two Bags of Tyson Holiday Nuggets, Christmas-Tree Serving Board, Holiday Nugget Ornament, Foldable Digital Meat Thermometer + Silicone/Stainless-Steel Tongs Each (ARV $92.81 Each; Total ARV $464.05); 50 US + DC, Age of Majority (No Purchase Necessary; Up to Five Entries Total)",
+    frequency: "Enter Once",
+    ends: "2026-12-13",
+    url: "https://www.tyson.com/",
+    added: "2026-12-08",
+  },
+
+  {
+    id: 826,
+    title: "Cricut “Sticker Your Season” Holiday Sweepstakes",
+    type: "sweepstakes",
+    prizes: "4 Winners: $250 Credit to cricut.com/shop Each (Total ARV up to $1,000); US Excl. Puerto Rico + Territories, 18+ (19+ AL/NE, 21+ MS; Unlimited Entries — Each Completed Qualifying Project or Free Mail-in Entry Counts Once)",
+    frequency: "Enter Daily",
+    ends: "2026-12-20",
+    url: "https://cricut.com/blog/sticker-your-season/",
+    added: "2026-12-08",
+  },
+
 ];
 
 
@@ -3971,7 +4049,7 @@ export default function Home() {
         </section>
 
         <p style={{ color: "#94a3b8", fontSize: "0.8rem", marginTop: "40px", lineHeight: 1.6 }}>
-          Listings last verified December 7, 2026. Always check the official rules on
+          Listings last verified December 8, 2026. Always check the official rules on
           the sponsor&apos;s page before entering. Sweepstakes Central is not affiliated
           with the sponsors listed.
         </p>
