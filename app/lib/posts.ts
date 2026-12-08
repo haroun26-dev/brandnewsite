@@ -13,6 +13,66 @@ export interface Post {
 
 export const POSTS: Post[] = [
   {
+    slug: "no-purchase-necessary-amoe-explained",
+    title: 'What "No Purchase Necessary" and AMOE Really Mean',
+    description:
+      "\"No purchase necessary\" and AMOE explained in plain language — why sweepstakes must offer a free way to enter, how to find it, and when a \"free\" entry isn't really free.",
+    date: "December 7, 2026",
+    readTime: "5 min read",
+    content: `If you read sweepstakes rules, you will see the same phrase again and again: "No purchase necessary to enter or win." You will also see an abbreviation that looks like alphabet soup — AMOE.
+
+These are not legal decorations. They are the reason sweepstakes can exist at all, and knowing how they work protects you from paying for entries you were entitled to make for free.
+
+## Why the free entry has to exist
+
+In the United States, a promotion that combines three things — a prize, chance, and consideration (paying or giving something of value to enter) — is generally treated as an illegal lottery unless it's run by the state. Sponsors who want to give away prizes to promote a product have to remove one of those three elements.
+
+They keep the prize. They keep the chance. So they remove the payment. That is the whole reason "no purchase necessary" exists: a legitimate sweepstakes must give you a way in that doesn't require buying anything.
+
+This is also your first scam check. If a "sweepstakes" requires you to pay an entry fee, buy a product with no free alternative, or send money to claim a prize, it is not operating the way legitimate US sweepstakes do. Walk away.
+
+## What AMOE means
+
+AMOE stands for Alternate Method of Entry. It is the free route into a promotion that is mainly advertised around a purchase.
+
+A common example: a fast-food chain gives a game piece with certain meals, and the advertising shows people buying food to play. The official rules will also describe an AMOE — often a free online entry, a code you can request, or a mail-in entry — that gives you the same chance without buying the meal.
+
+The key word is *same*. A proper AMOE enters you into the same prize pool, for the same prizes, under the same deadlines. If the free method only enters you for a lesser prize, or closes weeks earlier, that is a red flag worth reading closely before you spend anything.
+
+## Where to find the free entry
+
+Sponsors are not always eager to advertise the free route, so it can take a minute to find. Here's where to look:
+
+- **The official rules.** This is the authoritative source. Search the rules page for "no purchase," "alternate," "AMOE," or "free method." The rules must describe how to enter without buying.
+- **The entry page footer.** Many promotion sites put a small "Enter without purchase" or "Free entry" link near the bottom, below the main entry form.
+- **The FAQ page.** Promotions with a purchase route often explain the free route in their questions and answers.
+- **The "How to Enter" section.** If it only describes buying, keep scrolling — the alternate method is usually listed right after the purchase method.
+
+If you cannot find any free method after checking the rules, be cautious. Either the promotion is structured differently (for example, a skill contest, where judging replaces chance), or it may not be a legitimate sweepstakes at all.
+
+## "Free" entries that still cost you something
+
+Not every free entry is equal. Some cost you time, postage, or personal information instead of money:
+
+- **Mail-in entries** cost a stamp and an envelope, and they must usually be postmarked by a deadline earlier than the online close. If you mail one, send it early and follow the format in the rules exactly — wrong size card, missing information, or a late postmark can void the entry.
+- **Code-request entries** ask you to request a free code by email or form, then enter it. These are legit, but watch the timing: if codes take days to arrive and the promotion ends soon, request yours right away.
+- **Lead-generation entries** are "free" in dollars but ask for your phone number, email, and permission to be contacted by marketing partners. That is a real cost — expect calls, texts, and emails. Decide whether the prize is worth it before you hand over a number you actually use.
+
+None of these make a promotion a scam by themselves. They just mean "free" deserves a quick read of what you're giving in exchange.
+
+## Does buying improve your chances?
+
+In a properly run sweepstakes, no. A purchase entry and a free AMOE entry go into the same pool with the same weight. Buying more product may give you more entries if the rules allow multiple entries — but the free method usually allows entries at the same frequency, so a daily free entry matches a daily purchase entry.
+
+What buying should never do is become the price of winning. If a winner notification asks you to pay a fee, buy a product, or send gift cards to release a prize, that is the classic prize scam, no matter how official the message looks.
+
+## The bottom line
+
+"No purchase necessary" is your guarantee that a legitimate sweepstakes has a free way in, and AMOE is the name for that free route when a promotion is built around buying. Find it in the official rules before you spend anything, check that it enters you for the same prizes on the same schedule, and weigh what a "free" entry asks for in time, postage, or personal information.
+
+If there's no free way in, it's not a sweepstakes you should be entering — and that's exactly the kind of listing that doesn't belong on this site.`,
+  },
+  {
     slug: "sweepstakes-odds-simple-math",
     title: "The Truth About Sweepstakes Odds: Simple Math Every Entrant Should Know",
     description:
