@@ -17,10 +17,10 @@ interface Listing {
   added: string; // YYYY-MM-DD — NEW badge shows when added within the last 3 days
 }
 
-// Listings verified December 8, 2026. Update this list regularly —
+// Listings verified December 9, 2026. Update this list regularly —
 // remove ended sweepstakes and add new ones by editing this file and redeploying.
 const SWEEPSTAKES: Listing[] = [
-// Listings verified December 8, 2026. Update this list regularly —
+// Listings verified December 9, 2026. Update this list regularly —
 // remove ended sweepstakes and add new ones by editing this file and redeploying.
   // ---- Instant Win Games ----
 
@@ -893,18 +893,6 @@ const SWEEPSTAKES: Listing[] = [
   },
 
   {
-    id: 743,
-    title: "AARP Rewards babyGap $10 eGift Card Instant Win Game",
-    type: "instant",
-    prizes: "198 Winners: $10 babyGap eGift Card Each (Total ARV $1,980); 50 US + DC, 18+ (Free AARP Rewards Enrollment — No Paid Membership; Free No-Points Entry Form; Limit 1 Prize/Person)",
-    frequency: "Enter Daily",
-    ends: "2026-12-08",
-    url: "https://sweeps.aarp.org/26q4instantwin/oamoe_entry?game=A465462E-D897-11F1-A211-7A930AB52061",
-    added: "2026-12-02",
-  },
-
-
-  {
     id: 753,
     title: "Smoothie King \u201cHealthy Habits Holidays Giveaway Game\u201d Instant Win Game",
     type: "instant",
@@ -1195,6 +1183,29 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-12-08",
   },
 
+  {
+    id: 827,
+    title: "AARP Rewards Papa John's $10 Gift Card Instant Win Game",
+    type: "instant",
+    prizes: "200 Winners: $10 Papa John's Gift Card Each (Total ARV $2,000); 50 US + DC, 18+, AARP Rewards Members (Free No-Points Entry Form; Limit 1 Prize/Person)",
+    frequency: "Enter Daily",
+    ends: "2026-12-15",
+    url: "https://sweeps.aarp.org/26q4instantwin/oamoe_entry?game=B9A4CF60-D896-11F1-A0B3-E0940AB52061",
+    hot: true,
+    added: "2026-12-09",
+  },
+
+  {
+    id: 828,
+    title: "Foot Locker FLX Cash Wins-Days Instant Win Game",
+    type: "instant",
+    prizes: "87 Winners: 1 × $50, 1 × $20, 1 × $10 + 84 × $5 FLX Cash (Total ARV $500); 50 US + DC, 13+, FLX Rewards Members (Play with 1,000 Points or Free AMOE Form + Mail-in Postcard to Learn Outcome)",
+    frequency: "Enter Daily",
+    ends: "2026-12-11",
+    url: "https://secure.cataboom.com/direct/flx-rewards-amoe-Wins-Days",
+    added: "2026-12-09",
+  },
+
 // ---- Sweepstakes ----
 
   {
@@ -1433,17 +1444,6 @@ const SWEEPSTAKES: Listing[] = [
     ends: "2026-12-17",
     url: "https://www.realtor.com/win-100k",
     hot: true,
-    added: "2026-10-21",
-  },
-
-  {
-    id: 241,
-    title: "Travel + Leisure Vacations “Tickets For A Year” Sweepstakes",
-    type: "sweepstakes",
-    prizes: "(1) Grand: $3,000 in Ticketmaster E-Gift Cards (ARV $3,000); 50 US + DC, 21+ (Valid SSN/Tax ID)",
-    frequency: "Enter Once",
-    ends: "2026-12-08",
-    url: "https://lnpromos.com/tfay10tnl",
     added: "2026-10-21",
   },
 
@@ -3548,17 +3548,6 @@ const SWEEPSTAKES: Listing[] = [
   },
 
   {
-    id: 807,
-    title: "Penguin Random House “BRR Holiday” Sweepstakes 2026",
-    type: "sweepstakes",
-    prizes: "1 Winner: 12 New Holiday-Season Books incl. The Art of KPop Demon Hunters, Spider-Man: Brand New Day Art Book + The Midnight Library Graphic Novel (Total ARV $499); 50 US + DC, 18+",
-    frequency: "Enter Once",
-    ends: "2026-12-08",
-    url: "https://sites.prh.com/brrholidaysweeps26",
-    added: "2026-12-07",
-  },
-
-  {
     id: 808,
     title: "Holland America Line “Great HALiday Giveaway” 2026",
     type: "sweepstakes",
@@ -3602,17 +3591,6 @@ const SWEEPSTAKES: Listing[] = [
     frequency: "Enter Daily",
     ends: "2026-12-13",
     url: "https://www.iheartradio.com/",
-    added: "2026-12-07",
-  },
-
-  {
-    id: 812,
-    title: "BoomBoom × Orion Sleep Holiday Giveaway",
-    type: "sweepstakes",
-    prizes: "1 Winner: $600 Orion Gift Card + 1-Year Supply of BoomBoom Products (Total ARV $939.15); 50 US + DC, 18+/Age of Majority (Web Form + Instagram Follow/Tag Required)",
-    frequency: "Enter Once",
-    ends: "2026-12-08",
-    url: "https://boomboomnaturals.com/pages/orion-sleep",
     added: "2026-12-07",
   },
 
@@ -3715,6 +3693,121 @@ const SWEEPSTAKES: Listing[] = [
     ends: "2026-12-20",
     url: "https://cricut.com/blog/sticker-your-season/",
     added: "2026-12-08",
+  },
+
+  {
+    id: 829,
+    title: "Cash App “Bitcoin Draw” Sweepstakes",
+    type: "sweepstakes",
+    prizes: "Weekly Drawings: 1 × $5,000 in Bitcoin, 5 × $500 in Bitcoin + 250 × $20 in Bitcoin Per Week (Weekly Total ARV $12,500); US + DC Excl. NY, 18+, Eligible Cash App Account + Bitcoin Balance Required (Free AMOE Form; 1 Entry/Week)",
+    frequency: "Enter Weekly",
+    ends: "2026-12-25",
+    url: "https://docs.google.com/forms/d/e/1FAIpQLSffcYYTY0RCSNYLcX0j7AlFZksQJAjmXcP_qCBopDVYjkN-DQ/viewform",
+    hot: true,
+    added: "2026-12-09",
+  },
+
+  {
+    id: 830,
+    title: "D23 “Walt Disney 125” Sweepstakes",
+    type: "sweepstakes",
+    prizes: "3 Winners: Walt's Office Bag, Walter Elias Disney Patch Hat + Walt's Chili Magnet Each (ARV $134 Each); 50 US + DC, 18+, D23 Members (Free General Membership Qualifies; Ends 8:59 PM PT)",
+    frequency: "Enter Daily",
+    ends: "2026-12-10",
+    url: "https://d23.com/sweepstakes/",
+    added: "2026-12-09",
+  },
+
+  {
+    id: 831,
+    title: "Blue Buffalo “12 Days of Petmas” Sweepstakes",
+    type: "sweepstakes",
+    prizes: "12 Winners: 11 First Prizes — Partner Items + 30-Day Supply of Blue Buffalo Food + Treats (ARV $362.16–$556 Each) + Grand: 12-Month Supply of Food + up to 36 Bags of Treats (ARV $2,100; Total ARV $6,773.44); 50 US + DC, 18+ (Follow @BlueBuffalo + Like/Comment on Daily Instagram Post; Each Daily Giveaway Open 7 Days)",
+    frequency: "Enter Daily",
+    ends: "2026-12-19",
+    url: "https://www.bluebuffalo.com/natural-pet-food/petmas-sweeps/",
+    added: "2026-12-09",
+  },
+
+  {
+    id: 832,
+    title: "Cosmic Crisp & 2 Towns Ciderhouse Peak Season Giveaway",
+    type: "sweepstakes",
+    prizes: "3 Winners: Grand: $2,500 Cash, Blanket, Weekend Getaway Bag, Merch + Apples + 2 Winners: Blanket, Bag, Beanie/Sweater, Apples + $150 2 Towns Merch Gift Card Each (Total ARV $4,582); 50 US + DC, 21+",
+    frequency: "Enter Once",
+    ends: "2026-12-15",
+    url: "https://hub.sweeppea.com/f?tkn=bc8771fe-0990-476f-bb00-e724ad16121c",
+    added: "2026-12-09",
+  },
+
+  {
+    id: 833,
+    title: "Hellmann's “Score Big for Playoffs” Sweepstakes",
+    type: "sweepstakes",
+    prizes: "10 Winners: 5 × $10,000 Check + 5 × Hellmann's/Best Foods Tailgating Merchandise (ARV $100 Each; Total ARV $50,500); 50 US + DC, 18+ (Limit 1 Entry/Person)",
+    frequency: "Enter Once",
+    ends: "2027-03-07",
+    url: "https://www.scorebigforplayoffs.com/",
+    hot: true,
+    added: "2026-12-09",
+  },
+
+  {
+    id: 834,
+    title: "2026 TravisMathew x InterContinental Fiji Holiday Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner: 4-Night InterContinental Fiji Trip for 2 — Fiji Airways Airfare, Hotel, Golf for 2, Daily Breakfast Credit, 100 FJD Resort Credit + $2,500 TravisMathew Online Discount Code (ARV $5,815); 50 US + DC + Canada Excl. Quebec (Check Official Rules for Age/Eligibility)",
+    frequency: "Enter Once",
+    ends: "2026-12-20",
+    url: "https://travismathew.com/blogs/stories/2026-travismathew-x-intercontinental-fiji-holiday-sweepstakes",
+    hot: true,
+    added: "2026-12-09",
+  },
+
+  {
+    id: 835,
+    title: "Dr. Squatch Ultimate Doomsday Sweepstakes",
+    type: "sweepstakes",
+    prizes: "36 Winners: Grand: 5-Night NYC Trip for 2, Private Avengers: Doomsday Screening, Marvel Tour, Stunts Masterclass + $500 Dr. Squatch Gift Card (ARV $10,500), 5 × Xbox Series X (ARV $800 Each) + 30 × $100 Walmart Gift Card (Total ARV $17,500); 50 US + DC, 18+ (19+ AL/NE; Max 2 Entries/Person; Free Online Entry)",
+    frequency: "Enter Once",
+    ends: "2027-02-07",
+    url: "https://drsquatch.entertowinprizes.com/",
+    hot: true,
+    added: "2026-12-09",
+  },
+
+  {
+    id: 836,
+    title: "Mattel Creations 2026 Holiday Vault Sweepstakes",
+    type: "sweepstakes",
+    prizes: "6 Winners, One Per Package: MOTU Snake Lair Set (ARV $335), Monster High Set ($220), Hot Wheels Super Treasure Hunt Set ($350), Barbie Girl Power Set ($275), SDCC 2026 Set ($390) + Mattel x MoMA Set ($370) (Total ARV $1,940); 50 US + DC, 18+ (Free AMOE Form; Max 6 Entries)",
+    frequency: "Enter Once",
+    ends: "2026-12-13",
+    url: "https://creations.mattel.com/pages/2026-holiday-vault-sweepstakes",
+    added: "2026-12-09",
+  },
+
+  {
+    id: 837,
+    title: "Visible by Verizon Trip to the WM Phoenix Open Sweepstakes",
+    type: "sweepstakes",
+    prizes: "2 Winners: Trip for 2 to WM Phoenix Open Feb 10–15, 2027 — Airfare, 5 Hotel Nights, 2 Tournament Tickets, 2 Birds Nest Hospitality Tickets + $1,500 Check Each (ARV $8,000 Each; Total ARV $16,000); US + DC, 18+ (19+ AL/NE; Enter by Texting VISIBLE to 23955 or Email per Official Rules — No Web Form)",
+    frequency: "Enter Daily",
+    ends: "2027-01-14",
+    url: "https://www.visible.com/content/dam/value/visible/apple/visible-by-verizon-trip/Trip-Text-Mail-in-AMOE-Full-FINAL.pdf",
+    hot: true,
+    added: "2026-12-09",
+  },
+
+  {
+    id: 838,
+    title: "G Adventures Holiday Holiday Giveaway",
+    type: "sweepstakes",
+    prizes: "1 Winner: Travel Voucher up to $4,999 Toward a Single G Adventures Tour Booking for 1–2 People (Max ARV $4,999; Book by Mar 31, 2027, Travel by Jul 31, 2027); USA + Select Countries, 18+ (Newsletter Signup Part of Entry Except CA)",
+    frequency: "Enter Once",
+    ends: "2026-12-22",
+    url: "https://www.gadventures.com/holiday-giveaway",
+    added: "2026-12-09",
   },
 
 ];
@@ -4049,7 +4142,7 @@ export default function Home() {
         </section>
 
         <p style={{ color: "#94a3b8", fontSize: "0.8rem", marginTop: "40px", lineHeight: 1.6 }}>
-          Listings last verified December 8, 2026. Always check the official rules on
+          Listings last verified December 9, 2026. Always check the official rules on
           the sponsor&apos;s page before entering. Sweepstakes Central is not affiliated
           with the sponsors listed.
         </p>
