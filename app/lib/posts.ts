@@ -13,6 +13,59 @@ export interface Post {
 
 export const POSTS: Post[] = [
   {
+    slug: "i-won-20-jameson-instant-win-claim",
+    title: "I Won $20 on My Own Site: What the Jameson Claim Process Actually Looked Like",
+    description:
+      "I run this site, and on November 26, 2026 I won a $20 Jameson instant-win prize from a listing here. Here's what claiming it actually involved \u2014 the wait, the email, and the payout rules.",
+    date: "December 10, 2026",
+    readTime: "5 min read",
+    content: `I run Sweepstakes Central, so I spend a lot of time checking listings, reading official rules, and removing promotions that don't hold up. On November 26, 2026, something happened that I didn't expect: I entered a promotion from a listing on my own site and won.
+
+It was Jameson's instant-win game, and the prize was $20 cash. Not life-changing money — but it was my first sweepstakes win, and the claim process taught me more than the win itself. Here's exactly how it went, because this is the part most listings never explain.
+
+## The win was instant. The money was not.
+
+"Instant win" describes how you find out, not how fast you get paid. The result showed up right away, along with a prize claim code. After that, the waiting started: the claim form was due to arrive by email within two to four weeks.
+
+That gap is where a lot of real prizes get lost. Two to four weeks is long enough to forget about a $20 win, and a claim email from a promotion administrator looks exactly like the marketing mail most of us delete without opening. If you win anything, save the claim code somewhere private the same day — a notes app, a screenshot in a folder you'll actually check — and write down the date you won and when the claim form is supposed to arrive.
+
+Never post your claim code publicly. It's tied to your prize, and there's no reason for anyone else to have it.
+
+## Use an email address you actually monitor
+
+I enter sweepstakes with a dedicated email address, separate from my main inbox. That turned out to matter, because the claim form goes to the email you registered with — not to whichever inbox you happen to check most.
+
+If you enter with a throwaway address you never open, a winning notification can sit there until the claim deadline passes. A dedicated sweepstakes inbox only works if you check it, including the spam and junk folders. Prize emails get filtered more often than you'd think, because they contain links, codes, and words like "winner" and "claim" — the same words spam filters are trained to catch.
+
+My rule now: when a claim window opens, I check the registered inbox and its spam folder before I assume nothing arrived.
+
+## The payout method is decided before you win
+
+Here's the detail I almost missed. The $20 could only be paid one of two ways: Venmo to the phone number I registered with, or PayPal to the email I registered with. No check, no gift card, no switching to a different account at claim time.
+
+That means the contact details you enter with are part of the prize. If you register with a phone number that isn't linked to your Venmo, or an email that isn't on your PayPal account, claiming gets harder than it needs to be. Before you enter a cash promotion, it's worth a ten-second check: is this phone number on my Venmo? Is this email on my PayPal? Adding an email to PayPal takes a minute and removes a whole category of claim problems later.
+
+## Claiming took longer than winning
+
+By December 10, 2026 — two weeks after the win — I had claimed the prize. The timeline is worth noticing: win on November 26, claim form window opening roughly December 10 to 24, claim completed inside that window.
+
+Compare that with how prize scams work. A scam wants urgency: pay a fee now, buy gift cards now, act before the prize "expires" today. A legitimate claim process is almost boring by contrast. It gives you a code, tells you a form is coming by email in a stated window, and pays through the contact details you registered with. At no point did claiming require paying anything. If a "prize" asks you to pay to release it, that is not a claim process — that's the scam.
+
+## What I'd tell anyone entering instant wins
+
+- **Save the claim code privately, same day.** Note the win date and the expected claim-form window with it.
+- **Enter with contact details that can receive money.** A phone number linked to Venmo or an email linked to PayPal, if the rules pay that way.
+- **Check the registered inbox — and spam — when the window opens.** Don't assume silence means nothing came.
+- **Expect weeks, not minutes.** Instant refers to the result. Payment runs on the administrator's schedule.
+- **Never pay to claim.** Fees, gift cards, or purchases to "release" a prize are the classic warning sign.
+
+## The bottom line
+
+Twenty dollars won't change anyone's life, and I'd rather be honest about that than dress it up. But winning from a listing on my own site was a useful test of everything this site tells people to do: enter through the official promotion, keep your claim code private, watch the registered inbox, and make sure your payout details are set up before you need them.
+
+The system worked the way the rules said it would. That's exactly what a legitimate sweepstakes is supposed to do — and it's the standard every listing here has to meet.`,
+  },
+  {
     slug: "no-purchase-necessary-amoe-explained",
     title: 'What "No Purchase Necessary" and AMOE Really Mean',
     description:
