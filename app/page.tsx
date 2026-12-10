@@ -17,10 +17,10 @@ interface Listing {
   added: string; // YYYY-MM-DD — NEW badge shows when added within the last 3 days
 }
 
-// Listings verified December 9, 2026. Update this list regularly —
+// Listings verified December 10, 2026. Update this list regularly —
 // remove ended sweepstakes and add new ones by editing this file and redeploying.
 const SWEEPSTAKES: Listing[] = [
-// Listings verified December 9, 2026. Update this list regularly —
+// Listings verified December 10, 2026. Update this list regularly —
 // remove ended sweepstakes and add new ones by editing this file and redeploying.
   // ---- Instant Win Games ----
 
@@ -916,17 +916,6 @@ const SWEEPSTAKES: Listing[] = [
   },
 
   {
-    id: 755,
-    title: "Shokz \u201cWinter Holiday\u201d Instant Win Game",
-    type: "instant",
-    prizes: "1,115 Winners: 5 \u00d7 OpenRun Pro 2 Headphones (ARV $179.95 Each) + 10 \u00d7 $100 Coupons, 100 \u00d7 $10 Coupons, 1,000 \u00d7 $5 Coupons (Coupons Valid Dec 10\u201325, 2026; Restrictions Apply); 50 US + DC, 18+",
-    frequency: "Enter Once",
-    ends: "2026-12-09",
-    url: "https://shokz.com/pages/christmas-sales",
-    added: "2026-12-03",
-  },
-
-  {
     id: 756,
     title: "TapX Gear \u201c12 Days of Christmas Spin & Win\u201d Instant Win Game",
     type: "instant",
@@ -1204,6 +1193,18 @@ const SWEEPSTAKES: Listing[] = [
     ends: "2026-12-11",
     url: "https://secure.cataboom.com/direct/flx-rewards-amoe-Wins-Days",
     added: "2026-12-09",
+  },
+
+  {
+    id: 839,
+    title: "AARP Rewards Five Guys $10 eGift Card Instant Win Game",
+    type: "instant",
+    prizes: "200 Winners: $10 Five Guys eGift Card Each (Total ARV $2,000); 50 US + DC, 18+, AARP Rewards Members (Free No-Points Entry Form; Limit 1 Prize/Person)",
+    frequency: "Enter Daily",
+    ends: "2026-12-16",
+    url: "https://sweeps.aarp.org/26q4instantwin/oamoe_entry?game=A509DB04-D896-11F1-A0B3-E0940AB52061",
+    hot: true,
+    added: "2026-12-10",
   },
 
 // ---- Sweepstakes ----
@@ -2437,20 +2438,6 @@ const SWEEPSTAKES: Listing[] = [
 
 
   {
-    id: 611,
-    title: "Food Network “Enchanting Bakes and Magical Escapes” Sweepstakes",
-    type: "sweepstakes",
-    prizes: "Grand: 5-Day/4-Night Trip for 4 to Universal Orlando Resort incl. Airfare, Hotel & 4-Day Park-to-Park Tickets (ARV $5,509.72); 50 US + DC, 21+",
-    frequency: "Enter Daily",
-    ends: "2026-12-09",
-    url: "https://www.foodnetwork.com/sponsored/sweepstakes/enchanting-bakes-and-magical-escapes-sweepstakes",
-    hot: true,
-    added: "2026-11-18",
-  },
-
-
-
-  {
     id: 615,
     title: "Ramsey “Cash Giveaway” Sweepstakes",
     type: "sweepstakes",
@@ -2594,17 +2581,6 @@ const SWEEPSTAKES: Listing[] = [
     ends: "2026-12-31",
     url: "https://theview.abcaudiencegiveaways.com",
     hot: true,
-    added: "2026-11-22",
-  },
-
-  {
-    id: 644,
-    title: "Tito\u2019s Holiday Sweepstakes 2026",
-    type: "sweepstakes",
-    prizes: "400 Winners: 2 Limited-Edition Tito\u2019s Ugly Sweaters Each (ARV $33 Each; Total ARV $13,200); Legal Residents of 47 States (Excl. ME, VA, CA) + DC + PR, 21+",
-    frequency: "Enter Once",
-    ends: "2026-12-09",
-    url: "https://www.titosvodka.com/holiday",
     added: "2026-11-22",
   },
 
@@ -3292,17 +3268,6 @@ const SWEEPSTAKES: Listing[] = [
   },
 
   {
-    id: 771,
-    title: "2026 Freedom Mortgage Military Bowl Sweepstakes",
-    type: "sweepstakes",
-    prizes: "1 Winner + Guest: 2-Night Annapolis, MD Trip Dec 27\u201328, 2026 \u2014 Round-Trip Coach Airfare, Ground Transport, 2 Hotel Nights, 2 VIP Tickets to the Dec 28 Military Bowl incl. Food/Beverage + 2 Pregame Reception Invitations (ARV up to $4,500); 50 US + DC, 18+ (Winner Must Travel Dec 27\u201328, 2026)",
-    frequency: "Enter Once",
-    ends: "2026-12-09",
-    url: "https://www.militarybowl.org/sweepstakes",
-    added: "2026-12-04",
-  },
-
-  {
     id: 772,
     title: "ReliveX \u201cChristmas On Us\u201d Sweepstakes",
     type: "sweepstakes",
@@ -3810,6 +3775,133 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-12-09",
   },
 
+  {
+    id: 840,
+    title: "Buffalo Trace “Gameday Untamed” Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner: Trip for 4 to Bozeman, Montana Feb 12–15, 2027 — Airfare, 3 Nights Premium Lodging, $6,000 Food & Beverage Allowance for Private Big Game Viewing, Ground Transport, Merch + Guided Outdoor Adventure (ARV $40,000); 50 US + DC, 21+ (Limit 1 Entry/Person)",
+    frequency: "Enter Once",
+    ends: "2026-12-31",
+    url: "https://www.btbiggameuntamed.com/",
+    hot: true,
+    added: "2026-12-10",
+  },
+
+  {
+    id: 841,
+    title: "Bud Light Super Bowl LXI “Playoff Payoff” Sweepstakes",
+    type: "sweepstakes",
+    prizes: "102 Winners: 2 Super Bowl LXI Trip Packages for 2 — Game Tickets, 3 Hotel Nights + $2,000 Prepaid Card Each (ARV $10,000 Each; 1 CA, 1 Non-CA) + 100 × $25 Prepaid Digital Gift Cards (Total ARV $22,500); 50 US + DC, 21+ (5 Entry Periods)",
+    frequency: "Enter Daily",
+    ends: "2027-02-14",
+    url: "https://www.budlight.com/SuperBowlLXI",
+    hot: true,
+    added: "2026-12-10",
+  },
+
+  {
+    id: 842,
+    title: "Campbell's Chunky “NFL” Sweepstakes",
+    type: "sweepstakes",
+    prizes: "10 Winners: Autographed NFL Jerseys, Full-Size Helmets + Mini-Helmets from Mark Andrews, Aaron Jones, Dion Dawkins, Kyle Juszczyk + More (ARV $109–$299.99 Each; Total ARV $1,948.94); 50 US + DC, 18+ (Pick 1 Player's Prize; Limit 1 Entry)",
+    frequency: "Enter Once",
+    ends: "2026-12-21",
+    url: "https://www.campbells.com/chunky-giveaway/",
+    added: "2026-12-10",
+  },
+
+  {
+    id: 843,
+    title: "Peacock NBC100 Swag Bag Sweepstakes",
+    type: "sweepstakes",
+    prizes: "100 Winners: NBC100 Tote Bag, Mug, Notebook + Tumbler Each (ARV $100 Each; Total ERV $10,000); 48 Contiguous US + DC, 18+ (Free Mail-in AMOE in Official Rules; Ends Midnight PT Dec 18)",
+    frequency: "Enter Once",
+    ends: "2026-12-17",
+    url: "https://www.pckrewards.com",
+    added: "2026-12-10",
+  },
+
+  {
+    id: 844,
+    title: "AT&T “12 Days of Connection” Sweepstakes",
+    type: "sweepstakes",
+    prizes: "Up to 10,000 Prizes: Daily Travel, Tech + Entertainment Prizes Worth Nearly $7 Million Total + Finale: 5 Winners × 200,000 American Airlines AAdvantage Bonus Miles Each; 50 US + DC, 21+, Existing AT&T Customers as of Nov 29, 2026",
+    frequency: "Enter Daily",
+    ends: "2026-12-12",
+    url: "https://att.com/connectiondays",
+    hot: true,
+    added: "2026-12-10",
+  },
+
+  {
+    id: 845,
+    title: "White Claw “12 Days of CLAW-Mas” Giveaway",
+    type: "sweepstakes",
+    prizes: "303 Winners: Grand: 5-Day/4-Night Warm Weather Trip for 4 to Hawaii, Costa Rica or Bahamas + $4,000 Check (ARV up to $25,395) + 302 First Prizes incl. Pizza Oven Bundles, $100/$300 eGift Cards, Projectors + More (Total ARV $58,995); 48 Contiguous US Excl. ME + DC, 21+ (Shore Club Signup; Limit 1 Entry)",
+    frequency: "Enter Once",
+    ends: "2026-12-20",
+    url: "https://www.whiteclaw.com/shore-club-signup",
+    hot: true,
+    added: "2026-12-10",
+  },
+
+  {
+    id: 846,
+    title: "-196 Vodka Seltzer “Hatelist” Sweepstakes",
+    type: "sweepstakes",
+    prizes: "126 Winners: Grand: $15,000 Travel Voucher for Trip for 2 to Japan — Airfare + 7 Nights Lodging + 125 Drop Prizes incl. Coolers, Bucket Hats, Hoodies + Karaage Night Kits; 50 US + DC, 21+ (Instagram Comment + Registration; 1 Entry per Drop Period; Free Mail-in Option)",
+    frequency: "Enter Once",
+    ends: "2026-12-18",
+    url: "https://hatelist.minus196.com/",
+    hot: true,
+    added: "2026-12-10",
+  },
+
+  {
+    id: 847,
+    title: "Ryan Seacrest “Festive Flyaway” Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner: 5-Day/4-Night Universal Orlando Resort Trip for 4 — Airfare, Hotel, Ground Transfers + 4-Day Park-to-Park Tickets (ARV $5,509.72); US Excl. AK/HI, 18+",
+    frequency: "Enter Daily",
+    ends: "2026-12-13",
+    url: "https://onairwithryan.iheart.com/promotions/ryan-seacrests-festive-flyaway-sweepstakes-1925754/",
+    added: "2026-12-10",
+  },
+
+  {
+    id: 848,
+    title: "Real Good Foods Holiday Sweepstakes",
+    type: "sweepstakes",
+    prizes: "105 Winners: 5 × $1,000 Target Gift Card + 100 × $100 in Real Good Foods Free Product Coupons (Total ARV $15,000); 50 US + DC Excl. FL, NY, RI, 18+ (Free Registration Form — No Photo Required)",
+    frequency: "Enter Daily",
+    ends: "2026-12-21",
+    url: "https://realgoodfoods.com/pages/rgf-sweepstakes-dec-2026",
+    added: "2026-12-10",
+  },
+
+  {
+    id: 849,
+    title: "Disney+ Perks “Ice Age: Boiling Point” Premiere Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner: 3-Day/2-Night Trip for 2 to Ice Age: Boiling Point Premiere in Los Angeles or New York — Airfare, Hotel, Ground Transport, Premiere Admission + $100 Cash (ARV $2,960); 50 US + DC, 18+ (Disney+ Perks Login or Free Email AMOE per Official Rules; Ends 8:59 AM PT Dec 30)",
+    frequency: "Enter Daily",
+    ends: "2026-12-30",
+    url: "https://perks.disneyplus.com",
+    added: "2026-12-10",
+  },
+
+  {
+    id: 850,
+    title: "DIRECTV PERKS “$1 Million Holiday Drop” Sweepstakes",
+    type: "sweepstakes",
+    prizes: "20,000 Winners: DIRECTV Visa Reward Cards — 8 × $500, 200 × $250, 3,262 × $100, 8,262 × $50 + 8,268 × $25 (Total ARV $1,000,000); 50 US + DC, 18+ (19+ AL/NE, 21+ MS), Residential DIRECTV Customers as of Nov 30, 2026 (Max 10 Entries; Free Mail-in AMOE)",
+    frequency: "Enter Once",
+    ends: "2026-12-31",
+    url: "https://perks.directv.com/",
+    hot: true,
+    added: "2026-12-10",
+  },
+
 ];
 
 
@@ -4142,7 +4234,7 @@ export default function Home() {
         </section>
 
         <p style={{ color: "#94a3b8", fontSize: "0.8rem", marginTop: "40px", lineHeight: 1.6 }}>
-          Listings last verified December 9, 2026. Always check the official rules on
+          Listings last verified December 10, 2026. Always check the official rules on
           the sponsor&apos;s page before entering. Sweepstakes Central is not affiliated
           with the sponsors listed.
         </p>
