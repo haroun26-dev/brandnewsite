@@ -948,16 +948,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-12-04",
   },
 
-  {
-    id: 767,
-    title: "AARP Rewards Publix eGift Card Instant Win Game",
-    type: "instant",
-    prizes: "200 Winners: $10 Publix eGift Card Each (Total ARV $2,000); 50 US + DC, 18+ (Free AARP Rewards Enrollment \u2014 No Paid Membership; Free No-Points Entry Form; Limit 1 Prize/Person)",
-    frequency: "Enter Daily",
-    ends: "2026-12-10",
-    url: "https://sweeps.aarp.org/",
-    added: "2026-12-04",
-  },
 
   {
     id: 768,
@@ -970,16 +960,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-12-04",
   },
 
-  {
-    id: 776,
-    title: "AARP Rewards Olive Garden $10 eGift Card Instant Win Game",
-    type: "instant",
-    prizes: "199 Winners: $10 Olive Garden eGift Card Each (Total ARV $1,990); 50 US + DC, 18+ (Free AARP Rewards Enrollment \u2014 No Paid Membership; Free No-Points Entry Form; Void PR, Guam, USVI; Limit 1 Prize/Person)",
-    frequency: "Enter Daily",
-    ends: "2026-12-11",
-    url: "https://sweeps.aarp.org/26q4instantwin/oamoe_entry?game=484123F4-D897-11F1-8F11-CD370AB52061",
-    added: "2026-12-05",
-  },
 
   {
     id: 777,
@@ -1015,16 +995,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-12-05",
   },
 
-  {
-    id: 789,
-    title: "AARP Rewards Bed Bath & Beyond $10 eGift Card Instant Win Game",
-    type: "instant",
-    prizes: "200 Winners: $10 Bed Bath & Beyond eGift Card Each (Total ARV $2,000); 50 US + DC, 18+ (Free AARP Rewards Enrollment — No Paid Membership; Free No-Points Entry Form; Void PR, Guam, USVI; Limit 1 Prize/Person)",
-    frequency: "Enter Daily",
-    ends: "2026-12-12",
-    url: "https://sweeps.aarp.org/26q4instantwin/oamoe_entry?game=FCEFB51E-D896-11F1-A0B3-E0940AB52061",
-    added: "2026-12-06",
-  },
 
   {
     id: 790,
@@ -1059,17 +1029,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-12-06",
   },
 
-  {
-    id: 801,
-    title: "AARP Rewards Walgreens $10 eGift Card Instant Win Game",
-    type: "instant",
-    prizes: "198 Winners: $10 Walgreens eGift Card Each (Total ARV $1,980); 50 US + DC, 18+, AARP Rewards Members (Free No-Points Entry Form)",
-    frequency: "Enter Daily",
-    ends: "2026-12-13",
-    url: "https://sweeps.aarp.org/26q4instantwin/oamoe_entry?game=E3945D36-D896-11F1-A0B3-E0940AB52061",
-    hot: true,
-    added: "2026-12-07",
-  },
 
   {
     id: 802,
@@ -1149,17 +1108,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-12-08",
   },
 
-  {
-    id: 817,
-    title: "AARP Rewards Walmart $100 eGift Card Instant Win Game",
-    type: "instant",
-    prizes: "15 Winners: $100 Walmart eGift Card Each (Total ARV $1,500); 50 US + DC, 18+, AARP Rewards Members (Free No-Points Entry Form; Limit 1 Prize/Person)",
-    frequency: "Enter Daily",
-    ends: "2026-12-14",
-    url: "https://sweeps.aarp.org/26q4instantwin/oamoe_entry?game=CA41C328-D896-11F1-A0B3-E0940AB52061",
-    hot: true,
-    added: "2026-12-08",
-  },
 
   {
     id: 818,
@@ -1172,17 +1120,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-12-08",
   },
 
-  {
-    id: 827,
-    title: "AARP Rewards Papa John's $10 Gift Card Instant Win Game",
-    type: "instant",
-    prizes: "200 Winners: $10 Papa John's Gift Card Each (Total ARV $2,000); 50 US + DC, 18+, AARP Rewards Members (Free No-Points Entry Form; Limit 1 Prize/Person)",
-    frequency: "Enter Daily",
-    ends: "2026-12-15",
-    url: "https://sweeps.aarp.org/26q4instantwin/oamoe_entry?game=B9A4CF60-D896-11F1-A0B3-E0940AB52061",
-    hot: true,
-    added: "2026-12-09",
-  },
 
   {
     id: 828,
@@ -1195,17 +1132,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-12-09",
   },
 
-  {
-    id: 839,
-    title: "AARP Rewards Five Guys $10 eGift Card Instant Win Game",
-    type: "instant",
-    prizes: "200 Winners: $10 Five Guys eGift Card Each (Total ARV $2,000); 50 US + DC, 18+, AARP Rewards Members (Free No-Points Entry Form; Limit 1 Prize/Person)",
-    frequency: "Enter Daily",
-    ends: "2026-12-16",
-    url: "https://sweeps.aarp.org/26q4instantwin/oamoe_entry?game=A509DB04-D896-11F1-A0B3-E0940AB52061",
-    hot: true,
-    added: "2026-12-10",
-  },
 
 // ---- Sweepstakes ----
 
