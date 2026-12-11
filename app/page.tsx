@@ -1007,16 +1007,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-12-06",
   },
 
-  {
-    id: 791,
-    title: "TGR Optics “Win Our Lens” Instant Win Sweepstakes",
-    type: "instant",
-    prizes: "Up to 4 Winners (Pre-Selected Winning Entry Numbers, Result Shown Immediately): Uprising Goggle with Two ZEISS Lenses ($205) + Poster Hand-Signed by Kai Jones ($50), ARV $255 Each (Total ARV $1,020); 50 US + DC, 18+ (Ends Early When 1,000th Eligible Entry Received; Limit 1 Entry/Person)",
-    frequency: "Enter Once",
-    ends: "2027-01-31",
-    url: "https://tgroptics.com/winourlens",
-    added: "2026-12-06",
-  },
 
   {
     id: 792,
@@ -1074,17 +1064,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-12-07",
   },
 
-  {
-    id: 814,
-    title: "Starbucks “for Life” Instant Win Game",
-    type: "instant",
-    prizes: "3,521,040 Instant Winners: 20,000 × $5 Starbucks eGift Cards, 10,000 Free Grande Handcrafted Beverages, 25,000 Free Bakery Items, 25,000 Free Cake Pops, 9,900 Glass Bearista Ornaments (Dec 15 Only, ARV $16.95), 80 × 50,000 Marriott Bonvoy Points, 60 × $500 Delta Gift Cards + Millions of Bonus Stars/Snack Coupons; Sweepstakes: 2 × Starbucks for Life (Daily Credit 30 Years, ARV $78,600 Each), 2 × $10,000 Delta eGift Cards, 2 × 500,000 Marriott Points, 10 × Starbucks for a Year, 100 × Starbucks for a Month (Total ARV $1,377,815); 50 US + DC, 18+, Starbucks Rewards Members (Free Alternate Method Request, Up to 2 Plays/Day)",
-    frequency: "Enter Daily",
-    ends: "2026-12-21",
-    url: "https://starbucksforlife.com/",
-    hot: true,
-    added: "2026-12-08",
-  },
 
   {
     id: 815,
@@ -1121,16 +1100,6 @@ const SWEEPSTAKES: Listing[] = [
   },
 
 
-  {
-    id: 828,
-    title: "Foot Locker FLX Cash Wins-Days Instant Win Game",
-    type: "instant",
-    prizes: "87 Winners: 1 × $50, 1 × $20, 1 × $10 + 84 × $5 FLX Cash (Total ARV $500); 50 US + DC, 13+, FLX Rewards Members (Play with 1,000 Points or Free AMOE Form + Mail-in Postcard to Learn Outcome)",
-    frequency: "Enter Daily",
-    ends: "2026-12-11",
-    url: "https://secure.cataboom.com/direct/flx-rewards-amoe-Wins-Days",
-    added: "2026-12-09",
-  },
 
 
 // ---- Sweepstakes ----
