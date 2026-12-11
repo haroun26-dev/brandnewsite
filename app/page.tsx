@@ -17,10 +17,10 @@ interface Listing {
   added: string; // YYYY-MM-DD — NEW badge shows when added within the last 3 days
 }
 
-// Listings verified December 10, 2026. Update this list regularly —
+// Listings verified December 11, 2026. Update this list regularly —
 // remove ended sweepstakes and add new ones by editing this file and redeploying.
 const SWEEPSTAKES: Listing[] = [
-// Listings verified December 10, 2026. Update this list regularly —
+// Listings verified December 11, 2026. Update this list regularly —
 // remove ended sweepstakes and add new ones by editing this file and redeploying.
   // ---- Instant Win Games ----
 
@@ -985,18 +985,6 @@ const SWEEPSTAKES: Listing[] = [
   },
 
   {
-    id: 779,
-    title: "My Better Batch National Cookie Day Giveaway \u2014 \u201cThe Better Batch Scratch-Off\u201d Instant Win Game",
-    type: "instant",
-    prizes: "6,052 Winners, Every Card Wins: 5 \u00d7 1-Year Supply Cookie Mix, 24 Boxes Shipped Free ($239.76 Each), 740 FREE Box (Up to $9.99 Back), 840 BOGO FREE Box (Up to $9.99 Back), 1,775 \u00d7 $3 Off, 2,692 \u00d7 $1 Off (FREE/BOGO/Dollar-Off Paid as Aisle Cash-Back Rebates After Purchase + Receipt Text; US Mobile Required; Redeem by 2026-12-31); 50 US + DC Excl. NY, FL, AK, HI, 18+ (No Purchase Necessary to Play; Limit 1 Prize/Person; Ends Early if All Prizes Claimed)",
-    frequency: "Enter Once",
-    ends: "2026-12-10",
-    url: "https://mybetterbatch.com/pages/national-cookie-day-giveaway",
-    added: "2026-12-05",
-  },
-
-
-  {
     id: 790,
     title: "Dos Equis “Holiday Gifts” Instant Win Promotion",
     type: "instant",
@@ -1101,6 +1089,17 @@ const SWEEPSTAKES: Listing[] = [
 
 
 
+
+  {
+    id: 851,
+    title: "Leclerc Célébration Advent Calendar 2026 Contest (Canada)",
+    type: "instant",
+    prizes: "120 Instant Prizes (5/Day): Célébration Festive Cookie Box — 4 Cookie Packages + Christmas Ornament (CAD $37 Each) + Grand Prize: CAD $2,500 Prepaid Card (Total ARV ~CAD $6,940); Canada Only, Age of Majority (Skill-Testing Question to Claim)",
+    frequency: "Enter Daily",
+    ends: "2026-12-24",
+    url: "https://celebration.leclerc.ca/en",
+    added: "2026-12-11",
+  },
 
 // ---- Sweepstakes ----
 
@@ -3351,17 +3350,6 @@ const SWEEPSTAKES: Listing[] = [
   },
 
   {
-    id: 797,
-    title: "Ghirardelli Peppermint Giveaway",
-    type: "sweepstakes",
-    prizes: "10 Winners: Peppermint Bark Bar + Peppermint Holiday Sweater + Peppermint Hot Cocoa (ARV $92.85 Each); Continental US + DC, 18+ (Entry Also Signs You Up for Ghirardelli Email/SMS Marketing; Limit 1 Entry/Person)",
-    frequency: "Enter Once",
-    ends: "2026-12-10",
-    url: "https://www.ghirardelli.com/ghirardelli-peppermint-party-pack-giveaway",
-    added: "2026-12-06",
-  },
-
-  {
     id: 798,
     title: "James Avery “2026 12 Days of Christmas Giveaway”",
     type: "sweepstakes",
@@ -3564,17 +3552,6 @@ const SWEEPSTAKES: Listing[] = [
     ends: "2026-12-25",
     url: "https://docs.google.com/forms/d/e/1FAIpQLSffcYYTY0RCSNYLcX0j7AlFZksQJAjmXcP_qCBopDVYjkN-DQ/viewform",
     hot: true,
-    added: "2026-12-09",
-  },
-
-  {
-    id: 830,
-    title: "D23 “Walt Disney 125” Sweepstakes",
-    type: "sweepstakes",
-    prizes: "3 Winners: Walt's Office Bag, Walter Elias Disney Patch Hat + Walt's Chili Magnet Each (ARV $134 Each); 50 US + DC, 18+, D23 Members (Free General Membership Qualifies; Ends 8:59 PM PT)",
-    frequency: "Enter Daily",
-    ends: "2026-12-10",
-    url: "https://d23.com/sweepstakes/",
     added: "2026-12-09",
   },
 
@@ -3795,6 +3772,154 @@ const SWEEPSTAKES: Listing[] = [
     url: "https://perks.directv.com/",
     hot: true,
     added: "2026-12-10",
+  },
+
+  {
+    id: 852,
+    title: "Credit One Bank “Credit Comeback” Contest",
+    type: "sweepstakes",
+    prizes: "Up to 34 Winners: $3,400 Cash + $2,266.67 Tax Gross-Up Each (ARV $5,666.67 Each; Total ARV $192,666.78) — Submit ≤100-Word Essay or ≤30-Second Video on Your Credit Comeback Story; 50 US + DC, 18+, Valid US Driver's License/Government Photo ID (Limit 1 Entry/Person)",
+    frequency: "Enter Once",
+    ends: "2027-01-04",
+    url: "https://www.creditonebackscomebacks.com",
+    hot: true,
+    added: "2026-12-11",
+  },
+
+  {
+    id: 853,
+    title: "Beyond Menu “$5,000 Gift Card” Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner: $5,000 in Visa/Amex/Comparable Prepaid Gift Cards (ARV $5,000); US + DC + Puerto Rico, 18+ (Free Online AMOE: 5 Entries/Submission, Max 50 Total; Winner Submits Photo with Promotional Item + W-9)",
+    frequency: "Enter Daily",
+    ends: "2027-03-31",
+    url: "https://swpp.me/a/bmsweepstakes",
+    hot: true,
+    added: "2026-12-11",
+  },
+
+  {
+    id: 854,
+    title: "White Claw “Coachella 2028 Passes” Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner: Up to 2 GA Passes to One 2028 Coachella Weekend (Apr 7–9 or 14–16, 2028) + $3,000 Check (ARV up to $4,600); 50 US + DC, 21+ (Free Shore Club Membership Required)",
+    frequency: "Enter Daily",
+    ends: "2027-04-30",
+    url: "https://www.whiteclaw.com/sweepstakes/wccoachella28",
+    hot: true,
+    added: "2026-12-11",
+  },
+
+  {
+    id: 855,
+    title: "Pelagic “Stick Figure” Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner: $1,000 pelagicgear.com Promo Code + $2,500 Check + 2 VIP Tickets to Stick Figure at Fiddler's Green, Greenwood Village, CO on June 5, 2027 + Signed Album (Total ARV $4,580; Travel/Lodging Not Included); 50 US + DC, 18+",
+    frequency: "Enter Once",
+    ends: "2026-12-15",
+    url: "https://swpp.me/e/pelagicstickfigure",
+    added: "2026-12-11",
+  },
+
+  {
+    id: 856,
+    title: "K9 Natural “20th Anniversary Getaway” Sweepstakes",
+    type: "sweepstakes",
+    prizes: "2 Winners: Grand: Monterey, CA Pet-Friendly Getaway for 2 — 2 Nights Portola Hotel & Spa, Roundtrip Airfare, Ground Transport, $500 Visa Gift Card + 3-Day Pet Food Supply (ARV $3,100); Second: 1-Year Supply Freeze-Dried Dog Food (ARV $1,900) or Cat Food (ARV $1,100); 50 US + DC, 18+",
+    frequency: "Enter Daily",
+    ends: "2026-12-31",
+    url: "https://us.k9felinenatural.com/pages/20th-anniversary-sweepstakes",
+    added: "2026-12-11",
+  },
+
+  {
+    id: 857,
+    title: "Kameron Marlowe “Golf Flyaway” Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner: Trip for 2 to Orlando, FL (~Feb 25–27, 2027) — Roundtrip Airfare, 2 Nights Hotel, 2 Concert Tickets + Round of Golf with Kameron Marlowe (ARV $3,000); US, 18+ (Check Official Rules for State Exclusions)",
+    frequency: "Enter Once",
+    ends: "2027-01-11",
+    url: "https://forms.sonymusicfans.com/campaign/kameron-marlowe-golf-giveaway/",
+    added: "2026-12-11",
+  },
+
+  {
+    id: 858,
+    title: "Coors Light “Football” Sweepstakes",
+    type: "sweepstakes",
+    prizes: "531 Winners: Grand: VIP ESPN College GameDay Trip for 4 (2027/28 Season) — Airfare, 2 Nights Hotel, $250, Set Tour + 4 Game Tickets (ARV $8,840) + 34 Ticket Prizes, Jackets, Hats, Banners + Caps (Total ARV $32,767); US, 21+ (Check Official Rules for State Exclusions)",
+    frequency: "Enter Daily",
+    ends: "2027-01-31",
+    url: "https://www.coorslight.com/en-US/football",
+    hot: true,
+    added: "2026-12-11",
+  },
+
+  {
+    id: 859,
+    title: "Icy Hot “Winter Recovery” Sweepstakes",
+    type: "sweepstakes",
+    prizes: "2 Winners: $2,000 Spa Gift Card Each (Total ARV $4,000); 50 US + DC, 18+ (19+ AL/NE)",
+    frequency: "Enter Once",
+    ends: "2026-12-31",
+    url: "https://recoveryspacredit.com",
+    added: "2026-12-11",
+  },
+
+  {
+    id: 860,
+    title: "1st Phorm “12 Days of Christmas” Sweepstakes",
+    type: "sweepstakes",
+    prizes: "78 Winners Across 12 Daily Drawings: Gift Cards, Bundles, Theragun Mini Recovery Bundle, Hoka Athlete Bundle, Centr Bench, Concept2 BikeErg + $250 Gift Card + App Subscription (Total ARV $16,221; One Entry Carries Forward to Remaining Drawings); US, 18+",
+    frequency: "Enter Once",
+    ends: "2026-12-18",
+    url: "https://1stphorm.com/pages/sweepstakes-christmas-day-two",
+    added: "2026-12-11",
+  },
+
+  {
+    id: 861,
+    title: "Jarritos “DGK x Jarritos” Sweepstakes",
+    type: "sweepstakes",
+    prizes: "13 Winners: 3 Grand: DGK x Jarritos Jacket, Jersey, 2 Tees, Wheels, Socks, Skateboard Deck + Bottle Pack; 10 Runner-Up: Wheels + Tee (Check Official Rules for ARV); US, 18+",
+    frequency: "Enter Once",
+    ends: "2026-12-14",
+    url: "https://app.wyng.com/JarritosDGKGiveaway",
+    added: "2026-12-11",
+  },
+
+  {
+    id: 862,
+    title: "Pepsi “Take Flight” Super Bowl LXI Sweepstakes",
+    type: "sweepstakes",
+    prizes: "41 Winners: Grand: Super Bowl LXI Trip for 2 to Inglewood, CA (Feb 12–15, 2027) — 2 Game Tickets, Roundtrip Airfare, 3 Nights Hotel, Ground Transport, Gift Bags + $500 Check (ARV up to $11,400) + 30 × $200 NFLShop.com eGift Cards + 10 JetBlue Prize Packs (2 Flight Certificates Each, ARV $500/Pack); 50 US + DC, 18+ (19+ AL/NE; JetBlue TrueBlue Members Get Double Entries)",
+    frequency: "Enter Daily",
+    ends: "2027-01-10",
+    url: "https://takeflightwithpepsi.com/",
+    hot: true,
+    added: "2026-12-11",
+  },
+
+  {
+    id: 863,
+    title: "Unilever Holiday “Refresh Your Routine” Sweepstakes",
+    type: "sweepstakes",
+    prizes: "10 Winners: $500 RevTrax Universal Mobile Offer Each for Dove, Degree, Axe, TRESemmé, Nexxus, Vaseline, SheaMoisture + More Unilever Brands (Total ARV $5,000); 50 US + DC, 18+",
+    frequency: "Enter Daily",
+    ends: "2027-01-31",
+    url: "https://www.pdatapartners.com/hf/Unilever/HolidaySweeps/",
+    added: "2026-12-11",
+  },
+
+  {
+    id: 864,
+    title: "GoBowling “Free Bowling for a Year” 2027 Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner: $1,300 Check ($25/Week for 52 Weeks of Bowling; ARV $1,300); 50 US + DC, 21+",
+    frequency: "Enter Daily",
+    ends: "2027-01-03",
+    url: "https://gobowling.com/2027freebowlingforayear/",
+    added: "2026-12-11",
   },
 
 ];
@@ -4129,7 +4254,7 @@ export default function Home() {
         </section>
 
         <p style={{ color: "#94a3b8", fontSize: "0.8rem", marginTop: "40px", lineHeight: 1.6 }}>
-          Listings last verified December 10, 2026. Always check the official rules on
+          Listings last verified December 11, 2026. Always check the official rules on
           the sponsor&apos;s page before entering. Sweepstakes Central is not affiliated
           with the sponsors listed.
         </p>
