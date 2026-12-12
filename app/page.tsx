@@ -17,10 +17,10 @@ interface Listing {
   added: string; // YYYY-MM-DD — NEW badge shows when added within the last 3 days
 }
 
-// Listings verified December 11, 2026. Update this list regularly —
+// Listings verified December 12, 2026. Update this list regularly —
 // remove ended sweepstakes and add new ones by editing this file and redeploying.
 const SWEEPSTAKES: Listing[] = [
-// Listings verified December 11, 2026. Update this list regularly —
+// Listings verified December 12, 2026. Update this list regularly —
 // remove ended sweepstakes and add new ones by editing this file and redeploying.
   // ---- Instant Win Games ----
 
@@ -541,16 +541,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-11-10",
   },
 
-  {
-    id: 479,
-    title: "Steamy Kitchen “$25 Walmart Gift Card Kitchen Treats” Instant Win Game",
-    type: "instant",
-    prizes: "4 Winners: $25 Walmart Gift Cards Each (Total ARV $100); US + Canada, 18+ (Free Spin-to-Win Wheel; Daily Spin)",
-    frequency: "Enter Daily",
-    ends: "2026-12-11",
-    url: "https://steamykitchen.com/255689-25-walmart-gift-card-kitchen-treats-instant-win.html",
-    added: "2026-11-10",
-  },
 
   
 
@@ -1101,6 +1091,28 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-12-11",
   },
 
+
+  {
+    id: 865,
+    title: "Steamy Kitchen \u201c$10 PayPal Merry Meals\u201d Instant Win Game",
+    type: "instant",
+    prizes: "5 Winners: $10 PayPal Cash Each (Total ARV $50); US (Free Spin-to-Win Wheel; Daily Spin)",
+    frequency: "Enter Daily",
+    ends: "2027-03-12",
+    url: "https://steamykitchen.com/256045-10-paypal-merry-meals-instant-win.html",
+    added: "2026-12-12",
+  },
+  {
+    id: 866,
+    title: "Steamy Kitchen \u201c$10 PayPal Taste of the Holidays\u201d Instant Win Game",
+    type: "instant",
+    prizes: "5 Winners: $10 PayPal Cash Each (Total ARV $50); US (Free Spin-to-Win Wheel; Daily Spin)",
+    frequency: "Enter Daily",
+    ends: "2027-03-05",
+    url: "https://steamykitchen.com/256002-10-paypal-taste-of-the-holidays-instant-win.html",
+    added: "2026-12-12",
+  },
+
 // ---- Sweepstakes ----
 
   {
@@ -1457,17 +1469,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-10-25",
   },
 
-  {
-    id: 296,
-    title: "FedEx \u201cSuper Bowl LXI\u201d Sweepstakes",
-    type: "sweepstakes",
-    prizes: "2 Grand: 5-Day/4-Night Trip for 2 to Super Bowl LXI in LA \u2014 Airfare, 4 Hotel Nights, NFL Alumni Welcome Reception, Players Tailgate Party, 2 Lower-Level End-Zone/Corner Tickets + Gift Bag (ARV $39,500 Each) + Mid-Campaign: Trip for 2 to the 2027 NFL Draft (ARV $22,100) + 1 \u00d7 $10,000 Check, 1 \u00d7 $5,000 Check, 2 \u00d7 $2,500 Checks; 50 US + DC or Canada, Age of Majority (Free Online Registration Entry)",
-    frequency: "Enter Once",
-    ends: "2026-12-11",
-    url: "https://www.fedex.com/nflsweeps",
-    hot: true,
-    added: "2026-10-25",
-  },
 
 
 
@@ -1604,16 +1605,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-11-03",
   },
 
-  {
-    id: 388,
-    title: "Jai Alai “Days” Sweepstakes",
-    type: "sweepstakes",
-    prizes: "20 Winners: Jai Alai Prize Pack Each \u2014 Branded Holiday Sweater, Beanie, Camp Mug + Socks (ARV Up to $100 Each); 48 Contiguous US + DC, 21+ (Void AK & HI)",
-    frequency: "Enter Daily",
-    ends: "2026-12-11",
-    url: "https://www.hp2win.com/JAIALAIDAYS26",
-    added: "2026-11-03",
-  },
 
 
 
@@ -2113,17 +2104,6 @@ const SWEEPSTAKES: Listing[] = [
 
 
 
-  {
-    id: 555,
-    title: "VanLife US \u201cVL14\u201d \u2014 Restored 1977 Airstream Excella 500 + Ford F-150 + $20K Cash",
-    type: "sweepstakes",
-    prizes: "1 Winner: Fully Restored 1977 Airstream Excella 500 ($81,500) + 2022 Ford F-150 ($39,500) + $20,000 Cash (Total ARV $141,000; Winner Announced Dec 16, 2026); US + Canada, 18+ (Free Mail-in AMOE; Purchases Earn Extra Entries)",
-    frequency: "Enter Once",
-    ends: "2026-12-11",
-    url: "https://vanlife.us/pages/vintage-restored-1977-airstream",
-    hot: true,
-    added: "2026-11-15",
-  },
 
 
   {
@@ -3922,6 +3902,130 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-12-11",
   },
 
+  {
+    id: 867,
+    title: "Ritchie Bros. SMS Giveaway \u2014 Win a 2027 Ford F-150",
+    type: "sweepstakes",
+    prizes: "Grand: 2027 Ford F-150 4-Door XLT SuperCrew (ARV $58,000; Pickup As-Is at Orlando/Davenport, FL Auction Site); US, 18+ Excl. NY (Valid US Mobile; Must Stay SMS-Subscribed Through End)",
+    frequency: "Enter Once",
+    ends: "2027-02-17",
+    url: "https://cloud.e.rbauction.com/sms-contest",
+    hot: true,
+    added: "2026-12-12",
+  },
+  {
+    id: 868,
+    title: "OluKai 2026 Holiday Trip Giveaway",
+    type: "sweepstakes",
+    prizes: "Grand: 5-Day/4-Night Maui Trip for up to 8 \u2014 Grand Wailea (2 Rooms), up to 8 Round-Trip Economy Airfares + Footwear for 8 (ARV $18,000); 50 US + DC, 18+ (Free Entry Form; Mail-in AMOE Postmarked by Dec 19, 2026)",
+    frequency: "Enter Once",
+    ends: "2026-12-25",
+    url: "https://olukai.com/pages/wailea-holiday-trip-giveaway",
+    hot: true,
+    added: "2026-12-12",
+  },
+  {
+    id: 869,
+    title: "Express Wash Concepts \u201cHoliday $10K Giveaway\u201d",
+    type: "sweepstakes",
+    prizes: "Grand: $10,000 Cash by Check/ACH; IN, MI, NC, OH, PA + VA Only, 18+ (Free Online Entry, No Purchase/Membership Needed)",
+    frequency: "Enter Once",
+    ends: "2026-12-27",
+    url: "https://go.expresswashconcepts.com/10k",
+    hot: true,
+    added: "2026-12-12",
+  },
+  {
+    id: 870,
+    title: "Lidl 2026 Winter Holiday Sweepstakes",
+    type: "sweepstakes",
+    prizes: "109 Winners: Grand: Europe Trip for 2 \u2014 7 Nights 4-Star Hotel + Airfare + ~$500 Visa eGift Card (ARV $8,000) + 3 \u00d7 $5,200 in Groceries, 5 \u00d7 $1,300, 100 \u00d7 $400 (Total ARV $70,100); NY, PA, NJ, MD, VA, GA, NC, SC, DE + DC Only, 21+ (Free Lidl Plus Membership; Enter via Daily Mystery Box in App, 1 Entry Total)",
+    frequency: "Enter Once",
+    ends: "2026-12-24",
+    url: "https://www.lidl.com/c/lidl-plus-holiday-countdown/s10104757",
+    added: "2026-12-12",
+  },
+  {
+    id: 871,
+    title: "2027 Royal Rumble Flyaway Sweepstakes Presented by Cricket Wireless",
+    type: "sweepstakes",
+    prizes: "Grand: Trip for 2 to Royal Rumble in Glendale, AZ (Feb 6, 2027) \u2014 Airfare, 2 Hotel Nights, Ground Transport, 2 Tickets + $500 Prepaid Gift Card (ARV $7,500); 50 US + DC, 21+",
+    frequency: "Enter Daily",
+    ends: "2027-01-08",
+    url: "https://www.cricketsweepstakes.com/wwe",
+    added: "2026-12-12",
+  },
+  {
+    id: 872,
+    title: "Dream Vacations / CruiseOne Royal Caribbean Cruise Giveaway",
+    type: "sweepstakes",
+    prizes: "Grand: Royal Caribbean Cruise Voucher up to $5,000 Toward 1 Balcony Cabin (Book by Jul 12, 2027; Depart by Dec 31, 2027); 50 US + DC, Canada Excl. Quebec + US Territories, 18+",
+    frequency: "Enter Once",
+    ends: "2027-01-12",
+    url: "https://www.DreamVacations.com/Contest",
+    added: "2026-12-12",
+  },
+  {
+    id: 873,
+    title: "Regal \u201cFly to Family Fun\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "Grand: San Francisco Trip for 4 \u2014 Round-Trip Flights, 3-Night 4-Star Hotel with Breakfast, Bike Tour, Attraction Admission + SF Bay Cruise (ARV $4,995); 50 US + DC Excl. RI, 18+ (Free AMOE: Email Name + Phone to RCCSweepstakes@regalcinemas.com, Subject \u201cFly to Family Fun Sweepstakes\u201d)",
+    frequency: "Enter Daily",
+    ends: "2027-01-06",
+    url: "https://rewards.regmovies.com/",
+    added: "2026-12-12",
+  },
+  {
+    id: 874,
+    title: "Resolute Racing Eclipse Awards Sweepstakes 2026 (NTRA)",
+    type: "sweepstakes",
+    prizes: "Grand: Trip for 2 to the 56th Eclipse Awards at The Breakers Palm Beach \u2014 2 \u00d7 $500 Travel Vouchers, 2 Nights Hilton West Palm Beach, 2 Tickets + $250 Attire Stipend (ARV $3,800); US + DC, 21+",
+    frequency: "Enter Once",
+    ends: "2027-01-05",
+    url: "https://www.ntra.com/eclipse-awards/resolute-racing-eclipse-awards-sweepstakes-2026/",
+    added: "2026-12-12",
+  },
+  {
+    id: 875,
+    title: "LIVE with Kelly and Mark \u201cHoliday Self-Care\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "Grand: $2,000 Check + 12-Month Hand & Stone Membership, Monthly Massage/Facial (ARV $3,079; Cash Substitute if Far from a Location); 50 US + DC, 18+ (Short Statement on Holiday Relaxation Required, Not Judged)",
+    frequency: "Enter Daily",
+    ends: "2026-12-23",
+    url: "https://livewithkellyandmark.com/uncategorized/holiday-self-care-inbox/",
+    added: "2026-12-12",
+  },
+  {
+    id: 876,
+    title: "Seaglass \u201cDry January\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "3 Winners: Grand: $2,500 Visa Gift Card + 2 Runners-Up: $250 Visa Gift Card Each (Total ARV $3,000); US, 21+ (Excl. PR/Territories)",
+    frequency: "Enter Daily",
+    ends: "2027-02-28",
+    url: "https://www.seaglasswineco.com/dry-january-sweepstakes/",
+    added: "2026-12-12",
+  },
+  {
+    id: 877,
+    title: "Reckitt Grocery Gift Card Sweepstakes (Lysol / Finish / Mucinex)",
+    type: "sweepstakes",
+    prizes: "4 Winners: $2,500 Visa Gift Card Each (Total ARV $10,000); 50 US + DC, 18+ (Excl. AK, HI, FL, NY, PR)",
+    frequency: "Enter Once",
+    ends: "2027-01-20",
+    url: "https://reckitt.jebbit.com/5cf0mmdd",
+    added: "2026-12-12",
+  },
+  {
+    id: 878,
+    title: "Stella Artois \u201cHoliday Chalice\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "104 Winners (8 Per Weekly Period): Code for a Customized Stella Artois Chalice (ARV $50 Each; Total ARV $5,200); 50 US + DC, 21+",
+    frequency: "Enter Weekly",
+    ends: "2026-12-31",
+    url: "https://www.stellaartois.com/StellaHolidayChalice",
+    added: "2026-12-12",
+  },
+
 ];
 
 
@@ -4254,7 +4358,7 @@ export default function Home() {
         </section>
 
         <p style={{ color: "#94a3b8", fontSize: "0.8rem", marginTop: "40px", lineHeight: 1.6 }}>
-          Listings last verified December 11, 2026. Always check the official rules on
+          Listings last verified December 12, 2026. Always check the official rules on
           the sponsor&apos;s page before entering. Sweepstakes Central is not affiliated
           with the sponsors listed.
         </p>
