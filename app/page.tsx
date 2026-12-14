@@ -917,28 +917,8 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-12-03",
   },
 
-  {
-    id: 766,
-    title: "2026 NHL \u201cHoliday Prize Wheel\u201d Instant Win Game",
-    type: "instant",
-    prizes: "426 Winners: 400 \u00d7 $10, 16 \u00d7 $25, 8 \u00d7 $50 + 2 \u00d7 $100 NHL Shop Gift Codes (Total ARV $5,000); 50 US + DC or Canada, Age of Majority (Limit 1 Entry/Person; Canadian Winners Answer a Skill-Testing Question)",
-    frequency: "Enter Once",
-    ends: "2026-12-21",
-    url: "https://www.nhl.com/HOLIDAYPRIZE",
-    added: "2026-12-04",
-  },
 
 
-  {
-    id: 768,
-    title: "Nestl\u00e9 \u201cHoliday Advent Calendar\u201d Instant Win Contest",
-    type: "instant",
-    prizes: "480 Instant Winners: incl. 240 \u00d7 $10 Digital Prepaid Gift Cards + KITKAT, S.Pellegrino, After Eight/Turtles, Maison Perrier, Nescaf\u00e9 + Carnation Prizes (Total ARV $8,895 CAD); Canada Only, Age of Majority (1 Entry/Day, 24 Total; Skill-Testing Question for Winners)",
-    frequency: "Enter Daily",
-    ends: "2026-12-24",
-    url: "https://madewithnestle.ca/holidayadvent",
-    added: "2026-12-04",
-  },
 
 
   {
