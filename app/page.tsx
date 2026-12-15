@@ -17,10 +17,10 @@ interface Listing {
   added: string; // YYYY-MM-DD — NEW badge shows when added within the last 3 days
 }
 
-// Listings verified December 14, 2026. Update this list regularly —
+// Listings verified December 15, 2026. Update this list regularly —
 // remove ended sweepstakes and add new ones by editing this file and redeploying.
 const SWEEPSTAKES: Listing[] = [
-// Listings verified December 14, 2026. Update this list regularly —
+// Listings verified December 15, 2026. Update this list regularly —
 // remove ended sweepstakes and add new ones by editing this file and redeploying.
   // ---- Instant Win Games ----
 
@@ -1147,6 +1147,29 @@ const SWEEPSTAKES: Listing[] = [
     ends: "2026-12-24",
     url: "https://tommys-express.com/12days-of-txmas/",
     added: "2026-12-14",
+  },
+
+
+  {
+    id: 910,
+    title: "Newegg “Holiday Gift Arcade” Instant Win Game",
+    type: "instant",
+    prizes: "Up to 1,200 Winners: Newegg Promotional Gift Cards — 6 × $100, 60 × $50, 240 × $25, 300 × $10, 594 × $5 (Total ARV $15,570; Cards Expire 90 Days After Emailing); 50 US + DC, 18+ Excl. FL, NY, RI (Free Newegg Account, No Purchase Necessary; Dec 14–19 Only)",
+    frequency: "Enter Daily",
+    ends: "2026-12-19",
+    url: "https://www.newegg.com/d/gift-idea",
+    hot: true,
+    added: "2026-12-15",
+  },
+  {
+    id: 911,
+    title: "Anheuser-Busch / Philadelphia Eagles “Recycle Rewards” Instant Win",
+    type: "instant",
+    prizes: "Instant Winners: Up to 11 Replica Eagles Jerseys, 1 per Entry Window (ARV $150 Each) + Grand Drawing: 2 Tickets to a 2027 Eagles Home Game (ARV $375); 50 US + DC, 21+ Excl. FL, NY, RI (Enter Only During Eagles Home-Game Windows, incl. Dec 19 + Dec 24, 2026; No Purchase Necessary)",
+    frequency: "Enter Once",
+    ends: "2027-01-31",
+    url: "https://www.rts.com/cycle-philadelphiaeagles-recycles/",
+    added: "2026-12-15",
   },
 
 // ---- Sweepstakes ----
@@ -2293,17 +2316,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-11-18",
   },
 
-  {
-    id: 609,
-    title: "Hot Wheels “Ram Trucks” Sweepstakes",
-    type: "sweepstakes",
-    prizes: "Grand: 2026 Ram 1500 Truck (ARV up to $70,000); US, 18+",
-    frequency: "Enter Daily",
-    ends: "2026-12-14",
-    url: "https://ram.hotwheelssweepstakes.com/",
-    hot: true,
-    added: "2026-11-18",
-  },
 
 
   {
@@ -2889,16 +2901,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-12-01",
   },
 
-  {
-    id: 731,
-    title: "SiriusXM Discover NHL Winter Classic Sweepstakes",
-    type: "sweepstakes",
-    prizes: "Trip for 2 to the Discover NHL Winter Classic in Salt Lake City — Roundtrip Airfare, 2-Night Hotel + 2 Premium Tickets (Game Dec 31, 2026; ARV $3,500); 50 US + DC + PR, 21+, Current SiriusXM Subscribers Only",
-    frequency: "Enter Once",
-    ends: "2026-12-14",
-    url: "https://www.siriusxm.com/nhlwinterclassic2027",
-    added: "2026-12-01",
-  },
 
   {
     id: 732,
@@ -2911,17 +2913,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-12-01",
   },
 
-  {
-    id: 733,
-    title: "Fasthouse “Ducati Desmo450MX Factory Edition” Giveaway",
-    type: "sweepstakes",
-    prizes: "1 Ducati Desmo450MX Factory Edition Motorcycle (ARV ~$13,995); US Residents, 18+",
-    frequency: "Enter Once",
-    ends: "2026-12-14",
-    url: "https://app.viralsweep.com/sweeps/full/9cca75-242925?framed=1",
-    hot: true,
-    added: "2026-12-01",
-  },
 
   {
     id: 745,
@@ -3660,16 +3651,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-12-11",
   },
 
-  {
-    id: 861,
-    title: "Jarritos “DGK x Jarritos” Sweepstakes",
-    type: "sweepstakes",
-    prizes: "13 Winners: 3 Grand: DGK x Jarritos Jacket, Jersey, 2 Tees, Wheels, Socks, Skateboard Deck + Bottle Pack; 10 Runner-Up: Wheels + Tee (Check Official Rules for ARV); US, 18+",
-    frequency: "Enter Once",
-    ends: "2026-12-14",
-    url: "https://app.wyng.com/JarritosDGKGiveaway",
-    added: "2026-12-11",
-  },
 
   {
     id: 862,
@@ -4097,6 +4078,133 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-12-14",
   },
 
+  {
+    id: 912,
+    title: "JustMenacing “Choose Your Ride #7” Sweepstakes",
+    type: "sweepstakes",
+    prizes: "Grand: Choice of 1 of 7 Vehicles — incl. 2016 Lamborghini Huracán 610-4 (ARV $195,000), 2019 Lamborghini Urus ($150,000), 1967 Chevrolet Camaro SS ($100,000) — OR $100,000 Cash; 50 US + DC, 18+ (19+ AL/NE, 21+ MS; No Purchase Necessary, Free Mail-in AMOE + 10 Free Entries for Text-Alert Signup)",
+    frequency: "Enter Once",
+    ends: "2027-01-17",
+    url: "https://justmenacing.com/products/ol-bfcm4",
+    hot: true,
+    added: "2026-12-15",
+  },
+  {
+    id: 913,
+    title: "RestoMods RM36 “1970 Plymouth Road Runner + $50,000” Sweepstakes",
+    type: "sweepstakes",
+    prizes: "Grand: 1970 Plymouth Road Runner (ARV $100,000) + $50,000 Cash (Total ARV $150,000); 50 US + DC, 18+ (19+ AL/NE, Valid Driver’s License; No Purchase Necessary, Free Mail-in AMOE)",
+    frequency: "Enter Once",
+    ends: "2027-02-05",
+    url: "https://restomods.com/",
+    hot: true,
+    added: "2026-12-15",
+  },
+  {
+    id: 914,
+    title: "SoFi “Down with Debt” Sweepstakes",
+    type: "sweepstakes",
+    prizes: "Grand: $100,000 Cash Paid into a SoFi Checking & Savings Account (Winner Must Have/Open Account Within 60 Days of Verification); 50 US + DC, PR + Territories, 18+ (No Purchase/Loan Necessary; Free Mail-in AMOE Available)",
+    frequency: "Enter Once",
+    ends: "2027-01-18",
+    url: "https://www.sofi.com/down-with-debt-sweepstakes/",
+    hot: true,
+    added: "2026-12-15",
+  },
+  {
+    id: 915,
+    title: "SoFi “From Student Debt, To All Set” Sweepstakes",
+    type: "sweepstakes",
+    prizes: "Grand: Payment of up to $100,000 Toward Your Primary Student Loan Balance, Paid Directly to Lender/Servicer (Capped at Balance); 50 US + DC + PR, 18+ (19+ AL/NE; Must Have an Existing Student Loan; No Purchase/Loan Necessary, Free Mail-in AMOE Available)",
+    frequency: "Enter Once",
+    ends: "2027-01-15",
+    url: "https://www.sofi.com/StudentDebttoAllSet-Sweepstakes/",
+    hot: true,
+    added: "2026-12-15",
+  },
+  {
+    id: 916,
+    title: "Robby Layton RLN9 “2027 Ram Power Wagon + Forest River” Giveaway",
+    type: "sweepstakes",
+    prizes: "Grand: 2027 Ram Power Wagon 2500 + 2021 Forest River Impression Travel Trailer (Total ARV $100,000; Cash Alternative = 1/3 of ARV); US, 18+ Excl. RI (No Purchase Necessary, Free Daily Online AMOE)",
+    frequency: "Enter Daily",
+    ends: "2027-01-13",
+    url: "https://robbylayton.com/pages/amoe",
+    hot: true,
+    added: "2026-12-15",
+  },
+  {
+    id: 917,
+    title: "Corvette Grand Sport Dream Giveaway — 2017 Corvette Grand Sport Collector Edition",
+    type: "sweepstakes",
+    prizes: "Grand: 2017 Chevrolet Corvette Grand Sport Collector Edition + $24,000 Toward Federal Tax Withholding, OR $60,000 Cash Alternative (Total ARV $97,750); US + Canada Excl. Quebec, 18+ (No Donation Necessary, Free Mail-in Entry-Code Request)",
+    frequency: "Enter Once",
+    ends: "2027-01-14",
+    url: "https://www.dreamgiveaway.com/dg/draw/220?promo=PL0926C2",
+    hot: true,
+    added: "2026-12-15",
+  },
+  {
+    id: 918,
+    title: "Maverik “Raptor Rampage” Sweepstakes",
+    type: "sweepstakes",
+    prizes: "Grand: 2026 Ford Raptor + $5,000 Check + up to $1,000 Travel/Accommodations for Pickup in Salt Lake/Davis County, UT (ARV approx. $75,000); 21 States Only — AZ, AR, CA, CO, ID, IA, KS, MI, MN, MO, MT, NE, NV, NM, ND, OK, OR, SD, UT, WA, WY — 18+ (19+ NE; No Purchase Necessary, Free Mail-in AMOE)",
+    frequency: "Enter Once",
+    ends: "2026-12-29",
+    url: "https://maverik.com/sweepstakes/index.html",
+    added: "2026-12-15",
+  },
+  {
+    id: 919,
+    title: "Flip It Factory FF#13 “Ashley” — Factory Five 1965 Cobra or $40,000 Cash",
+    type: "sweepstakes",
+    prizes: "Grand: Choice of Factory Five 1965 Cobra (ARV $60,000) OR $40,000 Cash Check; 50 US + DC, 18+ (No Purchase Necessary, Free AMOE 1/Day via Online Code Request + Mail-in Card)",
+    frequency: "Enter Daily",
+    ends: "2026-12-27",
+    url: "https://flipitfactory.com/pages/current-giveaway",
+    added: "2026-12-15",
+  },
+  {
+    id: 920,
+    title: "Kentucky Dream Giveaway #004 — 2019 Ford Raptor + Two Honda Dirt Bikes",
+    type: "sweepstakes",
+    prizes: "Grand: 2019 Ford F-150 Raptor + 2016 Honda CRF250R + 2022 Honda CRF450R (Combined ARV $50,000); US + DC, 18+ Excl. NY, FL, RI (No Purchase Necessary, Free Mail-in AMOE After Portal Registration)",
+    frequency: "Enter Once",
+    ends: "2027-01-09",
+    url: "https://kentuckydream.com/pages/official-rules-for-giveaway-4",
+    added: "2026-12-15",
+  },
+  {
+    id: 921,
+    title: "Locklab “Island Vacation” Sweepstakes",
+    type: "sweepstakes",
+    prizes: "8 Winners: Seabird Key Island Vacation Trip Each (ARV $3,125 Each; Total ARV $25,000); 50 US + DC, 18+ (19+ AL/NE; No Purchase/Prescription Necessary, Free Mail-in AMOE)",
+    frequency: "Enter Once",
+    ends: "2026-12-31",
+    url: "https://www.locklab.co/sweepstakes-rules",
+    added: "2026-12-15",
+  },
+  {
+    id: 922,
+    title: "Abound Credit Union Personal Loan Sweepstakes",
+    type: "sweepstakes",
+    prizes: "25 Winners: $1,000 Cash Each (Total ARV $25,000; 5 Drawings/Month Sep 2026–Jan 2027); 50 US + DC, 18+ (No Purchase Necessary, Free Online Alternate Entry)",
+    frequency: "Enter Once",
+    ends: "2026-12-31",
+    url: "https://www.aboundcu.com/sweepstakesalternateentry",
+    added: "2026-12-15",
+  },
+  {
+    id: 923,
+    title: "Everyday Dose Holiday $10,000 Sweepstakes",
+    type: "sweepstakes",
+    prizes: "Grand: $10,000 Check (ARV $10,000; up to 15 Entries/Person); 50 US + DC, 18+ (19+ NE, 21+ MS; No Purchase Necessary, Free Mail-in AMOE Postmarked by Dec 30, 2026)",
+    frequency: "Enter Once",
+    ends: "2026-12-23",
+    url: "https://www.everydaydose.com/pages/everyday-dose-10-000-sweepstakes",
+    added: "2026-12-15",
+  },
+
 ];
 
 
@@ -4429,7 +4537,7 @@ export default function Home() {
         </section>
 
         <p style={{ color: "#94a3b8", fontSize: "0.8rem", marginTop: "40px", lineHeight: 1.6 }}>
-          Listings last verified December 14, 2026. Always check the official rules on
+          Listings last verified December 15, 2026. Always check the official rules on
           the sponsor&apos;s page before entering. Sweepstakes Central is not affiliated
           with the sponsors listed.
         </p>
