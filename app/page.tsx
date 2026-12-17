@@ -17,12 +17,23 @@ interface Listing {
   added: string; // YYYY-MM-DD — NEW badge shows when added within the last 3 days
 }
 
-// Listings verified December 16, 2026. Update this list regularly —
+// Listings verified December 17, 2026. Update this list regularly —
 // remove ended sweepstakes and add new ones by editing this file and redeploying.
 const SWEEPSTAKES: Listing[] = [
-// Listings verified December 16, 2026. Update this list regularly —
+// Listings verified December 17, 2026. Update this list regularly —
 // remove ended sweepstakes and add new ones by editing this file and redeploying.
   // ---- Instant Win Games ----
+
+  {
+    id: 939,
+    title: "Coca-Cola \u201cAMC Theatres\u201d Instant Win Game",
+    type: "instant",
+    prizes: "65 Winners: 60 Instant Plush/YouTooz Prizes (ARV $30 Each) + 5 Sweepstakes: AMC Theatres Gift Cards Totaling $1,050 Each — Movie Tickets for a Year (Total ARV $7,050); 50 US + DC, 13+",
+    frequency: "Enter Daily",
+    ends: "2027-01-05",
+    url: "https://www.coca-cola.com/us/en/offerings/coca-cola-app",
+    added: "2026-12-17",
+  },
 
   {
     id: 924,
@@ -1135,6 +1146,143 @@ const SWEEPSTAKES: Listing[] = [
   },
 
 // ---- Sweepstakes ----
+
+  {
+    id: 940,
+    title: "The V Foundation \u201cVictory Challenge\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner: 4 Tickets to Super Bowl LXI (Feb 14, 2027, SoFi Stadium) + 4 Disneyland 1-Day Park Hopper Tickets + 2 Hotel Rooms for 3 Nights + 4 ESPN Tailgate Tickets (ARV $34,200; Airfare Not Included); US, 21+",
+    frequency: "Enter Daily",
+    ends: "2027-01-14",
+    url: "https://espnsweeps.v.org/",
+    hot: true,
+    added: "2026-12-17",
+  },
+  {
+    id: 941,
+    title: "Topgolf x Pepsi \u201cTarget Challenge\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner: Super Bowl LXI Package for 2 — 2 Tickets (Feb 14, 2027, SoFi Stadium) + $5,000 for Travel/Expenses (ARV $10,000); 50 US + DC, 18+ (Void PR/USVI/Territories)",
+    frequency: "Enter Daily",
+    ends: "2026-12-31",
+    url: "https://www.topgolf.com/pepsi",
+    hot: true,
+    added: "2026-12-17",
+  },
+  {
+    id: 942,
+    title: "COSEQUIN \u201cWestminster Dog Show\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "2 Winners: 2 Tickets to 2027 Westminster Dog Show Evening Judging (Feb 1\u20132, 2027) + $2,000 Travel/Accommodations/Meals Stipend (ARV $2,400 Each; Total ARV $4,800); US, 18+",
+    frequency: "Enter Once",
+    ends: "2027-01-04",
+    url: "https://contact.mynutramaxlabs.com/champions-trust-2027",
+    added: "2026-12-17",
+  },
+  {
+    id: 943,
+    title: "Culver\u2019s \u201c12 Days of Culver\u2019s\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "60 Winners (5/Day): Culver\u2019s Holiday Sweater, Fuzzy Robe, Fry Beanie, Custard Pint Coolers, Camper Mug, Crewneck & More (Total ARV $1,542.75); Select States incl. NC, 18+ (19+ AL/NE)",
+    frequency: "Enter Daily",
+    ends: "2026-12-23",
+    url: "https://www.culvers.com/12-days-sweepstakes",
+    added: "2026-12-17",
+  },
+  {
+    id: 944,
+    title: "NBA All-Star Voting Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner: 6-Day/5-Night Trip for 2 to NBA All-Star 2027 in Phoenix, AZ (Feb 17\u201322, 2027) — Airfare, Hotel + 2 Tickets to Select All-Star Events incl. All-Star Game (ARV $12,000); 50 US + DC & Canada excl. Quebec, Age of Majority (Free NBA ID Required)",
+    frequency: "Enter Daily",
+    ends: "2027-01-19",
+    url: "https://www.nba.com/vote",
+    hot: true,
+    added: "2026-12-17",
+  },
+  {
+    id: 945,
+    title: "PorkRinds.com \u201cIt\u2019s Crunch Time 2027\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Grand Winner: 12-Month Supply of Southern Recipe Pork Rinds + Choice of Trip for 2 to Pro Football Championship in Atlanta (ARV $39,170.03) OR $10,000 Cash + Rinds (ARV $10,395.28); 45 Contiguous US + DC, 21+ (Void AK/HI/FL/NY/RI)",
+    frequency: "Enter Daily",
+    ends: "2027-02-14",
+    url: "https://www.porkrinds.com/pages/porkrindappreciationday",
+    hot: true,
+    added: "2026-12-17",
+  },
+  {
+    id: 946,
+    title: "Corona \u201cBaywatch\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "51 Winners: Corona/Baywatch Beach Bundle — Towel, Tote, Hoodie, Swimsuit, Windbreaker & More (ARV $500 Each); Grand Also Gets Cast-Signed Baywatch Poster (Total ARV $25,500); 50 US + DC, 21+",
+    frequency: "Enter Daily",
+    ends: "2027-03-15",
+    url: "https://www.coronausa.com/pages/baywatch",
+    added: "2026-12-17",
+  },
+  {
+    id: 947,
+    title: "Monica + Andy \u201c10 Doors of December\u201d Giveaway",
+    type: "sweepstakes",
+    prizes: "10 Winners (1 per Door): $500 Monica + Andy Gift Card Each (Total ARV $5,000); 50 US + DC, 18+",
+    frequency: "Enter Once",
+    ends: "2026-12-21",
+    url: "https://monicaandandy.com/pages/10-doors-of-december",
+    added: "2026-12-17",
+  },
+  {
+    id: 948,
+    title: "Marriott Bonvoy x Uber Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Grand Winner: 3,000,000 Marriott Bonvoy Points + $11,250 Check for Taxes (ARV $48,750); 50 US + DC, 18+ (Marriott Bonvoy + Uber Accounts Must Be Linked)",
+    frequency: "Enter Once",
+    ends: "2026-12-31",
+    url: "https://uber.marriott.com/en-us",
+    hot: true,
+    added: "2026-12-17",
+  },
+  {
+    id: 949,
+    title: "Ulta Beauty \u201cMagic Starts With You\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Grand Winner: 2-Night Trip for 2 to Ulta Beauty World 2027 in Anaheim, CA — Airfare, Hotel, Event Tickets, Swag Bag, $500 Mastercard Prepaid Card + $4,000 Tax Check (ARV $14,950); 50 US + DC, Age of Majority (Ulta Rewards Member)",
+    frequency: "Enter Once",
+    ends: "2026-12-26",
+    url: "https://themagicstartswithyou.com",
+    hot: true,
+    added: "2026-12-17",
+  },
+  {
+    id: 950,
+    title: "SiriusXM Fall Out Boy Contest",
+    type: "sweepstakes",
+    prizes: "1 Grand Winner: Trip for 2 to Los Angeles — Airfare, 2-Night Hotel, 2 Premium Tickets to Fall Out Boy at Dodger Stadium (Aug 21, 2027), Meet & Greet Passes + VIP Lounge Package (ARV $3,500); US/DC/PR, 21+ (SiriusXM Subscriber)",
+    frequency: "Enter Once",
+    ends: "2027-01-12",
+    url: "https://www.siriusxm.com/fobtour2027",
+    added: "2026-12-17",
+  },
+  {
+    id: 951,
+    title: "SiriusXM Ella Langley Contest",
+    type: "sweepstakes",
+    prizes: "1 Grand Winner: Trip for 2 to Nashville, TN — Airfare, 2-Night Hotel, 2 VIP Tickets to Ella Langley (May 6, 2027, Bridgestone Arena) + Signed Merch (ARV $3,500); US/DC/PR, 21+ (SiriusXM Subscriber)",
+    frequency: "Enter Once",
+    ends: "2027-01-10",
+    url: "https://www.siriusxm.com/ellatour",
+    added: "2026-12-17",
+  },
+  {
+    id: 952,
+    title: "Green Mountain Coffee Roasters \u201c12 Days of Brucemas\u201d Holiday Sweepstakes",
+    type: "sweepstakes",
+    prizes: "12 Winners (1/Day): Keurig Brewer + Green Mountain K-Cup Pods, Owala Mug, Tote & Daily Prize Bundle (Total ARV $4,592); 50 US + DC, 18+ (Enter via @greenmtncoffee Instagram)",
+    frequency: "Enter Daily",
+    ends: "2026-12-25",
+    url: "https://www.keurig.com/hub/lifestyle/12-days-of-brucemas-holiday-sweepstakes",
+    added: "2026-12-17",
+  },
 
   {
     id: 925,
@@ -2284,16 +2432,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-11-16",
   },
 
-  {
-    id: 573,
-    title: "Al Capone \u201cSeason of Giving\u201d Cash Giveaway",
-    type: "sweepstakes",
-    prizes: "8 Winners: $500 Check Each (Total ARV $4,000; 1 Per Weekly Drawing); 50 US + DC, 21+ (Tobacco Consumers Only; Excl. MA, MI, IA, VA)",
-    frequency: "Enter Daily",
-    ends: "2026-12-16",
-    url: "https://www.alcapone-us.com/sweepstakes",
-    added: "2026-11-16",
-  },
 
   {
     id: 574,
@@ -4539,7 +4677,7 @@ export default function Home() {
         </section>
 
         <p style={{ color: "#94a3b8", fontSize: "0.8rem", marginTop: "40px", lineHeight: 1.6 }}>
-          Listings last verified December 16, 2026. Always check the official rules on
+          Listings last verified December 17, 2026. Always check the official rules on
           the sponsor&apos;s page before entering. Sweepstakes Central is not affiliated
           with the sponsors listed.
         </p>
