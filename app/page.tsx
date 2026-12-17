@@ -4431,6 +4431,36 @@ export default function Home() {
           giveaways!
         </p>
 
+        {/* TOP GUIDES STRIP */}
+        <nav
+          aria-label="Start with these guides"
+          style={{
+            background: "#eff6ff",
+            border: "1px solid #bfdbfe",
+            borderRadius: "10px",
+            padding: "14px 16px",
+            margin: "0 0 20px",
+          }}
+        >
+          <div style={{ fontWeight: 800, fontSize: "0.95rem", marginBottom: "8px" }}>
+            New here? Start with these guides
+          </div>
+          <div style={{ display: "flex", gap: "8px 18px", flexWrap: "wrap", fontSize: "0.92rem" }}>
+            <a href="/blog/how-to-win-sweepstakes-tips" style={{ color: "#1d4ed8", fontWeight: 700, textDecoration: "none" }}>
+              How to Actually Win Sweepstakes
+            </a>
+            <a href="/blog/sweepstakes-scams-red-flags" style={{ color: "#1d4ed8", fontWeight: 700, textDecoration: "none" }}>
+              Sweepstakes Scams: 7 Red Flags
+            </a>
+            <a href="/blog/i-won-20-jameson-instant-win-claim" style={{ color: "#1d4ed8", fontWeight: 700, textDecoration: "none" }}>
+              I Won $20 on My Own Site
+            </a>
+            <a href="/blog" style={{ color: "#475569", fontWeight: 700, textDecoration: "none" }}>
+              All guides &rarr;
+            </a>
+          </div>
+        </nav>
+
         {/* SEARCH + FILTER */}
         <div style={{ display: "flex", gap: "10px", flexWrap: "wrap", marginBottom: "8px" }}>
           <input
