@@ -36,16 +36,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-12-18",
   },
 
-  {
-    id: 939,
-    title: "Coca-Cola \u201cAMC Theatres\u201d Instant Win Game",
-    type: "instant",
-    prizes: "65 Winners: 60 Instant Plush/YouTooz Prizes (ARV $30 Each) + 5 Sweepstakes: AMC Theatres Gift Cards Totaling $1,050 Each — Movie Tickets for a Year (Total ARV $7,050); 50 US + DC, 13+",
-    frequency: "Enter Daily",
-    ends: "2027-01-05",
-    url: "https://www.coca-cola.com/us/en/offerings/coca-cola-app",
-    added: "2026-12-17",
-  },
 
   {
     id: 924,
@@ -85,16 +75,6 @@ const SWEEPSTAKES: Listing[] = [
 
 
 
-  {
-    id: 161,
-    title: "Pine-Sol “Clean Sweep” Instant Win Game",
-    type: "instant",
-    prizes: "208 Winners: Mop and Move Slippers, Pine-Sol Blanket, Pine-Sol Sponge + Pine-Sol 20 oz Scent (ARV $80.98 Each); 50 US + DC, 18+",
-    frequency: "Enter Daily",
-    ends: "2027-09-02",
-    url: "https://www.pinesol.com",
-    added: "2026-10-16",
-  },
 
   {
     id: 169,
@@ -168,16 +148,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-10-23",
   },
 
-  {
-    id: 261,
-    title: "76 / Phillips 66 / Conoco \u201cFeedback Giveaway\u201d Instant Win Game",
-    type: "instant",
-    prizes: "100 Instant Winners: $10 Gas Gift Cards Each + 3 Monthly $100 Gift Card Drawings (Total ARV $1,300); US, Licensed Drivers of Majority Age (Entry via Customer Survey or Free Mail-in AMOE; Limit 1 Play/Day, 15 Total)",
-    frequency: "Enter Daily",
-    ends: "2026-12-31",
-    url: "https://76feedback.com",
-    added: "2026-10-23",
-  },
 
 
 
@@ -474,16 +444,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-11-08",
   },
 
-  {
-    id: 445,
-    title: "Sprite Squad \u201cObey Your Thirst\u201d Instant Win Game",
-    type: "instant",
-    prizes: "115,000 Winners: Digital Coupon for a Free 20 oz Sprite (ARV up to $3 Each; Total ARV up to $345,000); 50 US + DC, 13+ (Enter by Texting THIRST to 2653 or via Sprite Squad Sign-Up)",
-    frequency: "Enter Once",
-    ends: "2026-12-31",
-    url: "https://www.coca-cola.com/us/en/brands/sprite",
-    added: "2026-11-08",
-  },
 
   {
     id: 446,
@@ -545,16 +505,6 @@ const SWEEPSTAKES: Listing[] = [
 
 
 
-  {
-    id: 478,
-    title: "Kellogg’s Rice Krispies Treats × Solo Stove Giveaway",
-    type: "instant",
-    prizes: "110 Winners: (10) Grand: Solo Stove Summit 24 Smokeless Fire Pit + Roasting Sticks + 2 × 40-ct Rice Krispies Treats (ARV $702.96 Each) + (100) Second: Solo Stove Mesa Tabletop Fire Pit + Accessory Kit + 2 × 40-ct Rice Krispies Treats (ARV $212.96 Each; Total ARV $28,325.60); 50 US + DC, 18+ (Winning Wrapper in Specially-Marked 40-ct Boxes or Free Mail-in Game Piece)",
-    frequency: "Enter Once",
-    ends: "2027-03-01",
-    url: "https://www.kellanovaus.com/us/en/kelloggs-rkt-solo-stove-giveaway.html",
-    added: "2026-11-10",
-  },
 
 
   
@@ -751,16 +701,6 @@ const SWEEPSTAKES: Listing[] = [
 
 
 
-  {
-    id: 671,
-    title: "Cyprus Villa Retreats “Off-Season Week in a Paphos Villa” Spin-to-Win",
-    type: "instant",
-    prizes: "3 Winners: Free 7-Night Off-Season Week in a Paphos Villa — (1) Gold, (1) Platinum, (1) Titanium (Sponsor’s Choice by Availability; Stay Dates Nov 1, 2026–Mar 14, 2027, Excl. Dec 17, 2026–Jan 9, 2027; No Cash Alternative); Other Spins Reveal Booking-Only Discount Offers (No Cash Value); 18+, Worldwide (Email-Offers Opt-in Required to Spin)",
-    frequency: "Enter Once",
-    ends: "2027-01-31",
-    url: "https://www.cyprus-villa-retreats.com/spin-to-win",
-    added: "2026-11-25",
-  },
 
   {
     id: 679,
@@ -998,16 +938,6 @@ const SWEEPSTAKES: Listing[] = [
 
 
 
-  {
-    id: 815,
-    title: "2026 AMC Theatres “pop’n play Holiday Experience” Instant Win Game",
-    type: "instant",
-    prizes: "60 Instant Winners: Coca-Cola Can/Polar Bear Plush + YouTooz Figures (ARV $30 Each) + 5 Sweepstakes Winners: $210 AMC Theatres Gift Card Each (Total ARV $2,850); 50 US + DC, 13+ (Free +one App; First Play via QR on Specially-Marked AMC Cup, Then 1 Play/Day in App; Free Mail-in AMOE)",
-    frequency: "Enter Daily",
-    ends: "2027-01-05",
-    url: "https://www.coca-cola.com/us/en/legal/ar-holiday-cup-sweeps",
-    added: "2026-12-08",
-  },
 
 
 
@@ -1080,16 +1010,6 @@ const SWEEPSTAKES: Listing[] = [
     url: "https://play.azzippizza.com/advent",
     added: "2026-12-13",
   },
-  {
-    id: 881,
-    title: "LightsOnline \u201cHoliday Spin to Win\u201d Instant Win Sweepstakes",
-    type: "instant",
-    prizes: "Instant Wheel Coupons: 5%, 15% or 25% Off at LightsOnline + Drawing: $1,000, $750 and $500 LightsOnline Gift Certificates (Drawing ARV $2,250); 48 Contiguous US + DC, 18+ (One Spin/Entry Total via Spin Pop-up on Sponsor Homepage)",
-    frequency: "Enter Once",
-    ends: "2026-12-31",
-    url: "https://www.lightsonline.com",
-    added: "2026-12-13",
-  },
 
 
   {
@@ -1134,16 +1054,6 @@ const SWEEPSTAKES: Listing[] = [
     ends: "2026-12-19",
     url: "https://www.newegg.com/d/gift-idea",
     hot: true,
-    added: "2026-12-15",
-  },
-  {
-    id: 911,
-    title: "Anheuser-Busch / Philadelphia Eagles “Recycle Rewards” Instant Win",
-    type: "instant",
-    prizes: "Instant Winners: Up to 11 Replica Eagles Jerseys, 1 per Entry Window (ARV $150 Each) + Grand Drawing: 2 Tickets to a 2027 Eagles Home Game (ARV $375); 50 US + DC, 21+ Excl. FL, NY, RI (Enter Only During Eagles Home-Game Windows, incl. Dec 19 + Dec 24, 2026; No Purchase Necessary)",
-    frequency: "Enter Once",
-    ends: "2027-01-31",
-    url: "https://www.rts.com/cycle-philadelphiaeagles-recycles/",
     added: "2026-12-15",
   },
 
