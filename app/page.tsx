@@ -17,10 +17,10 @@ interface Listing {
   added: string; // YYYY-MM-DD — NEW badge shows when added within the last 3 days
 }
 
-// Listings verified December 18, 2026. Update this list regularly —
+// Listings verified December 19, 2026. Update this list regularly —
 // remove ended sweepstakes and add new ones by editing this file and redeploying.
 const SWEEPSTAKES: Listing[] = [
-// Listings verified December 18, 2026. Update this list regularly —
+// Listings verified December 19, 2026. Update this list regularly —
 // remove ended sweepstakes and add new ones by editing this file and redeploying.
   // ---- Instant Win Games ----
 
@@ -509,16 +509,6 @@ const SWEEPSTAKES: Listing[] = [
 
   
 
-  {
-    id: 494,
-    title: "Steamy Kitchen “23 Years of Recipes, Rewards & Wins” Instant Win Game",
-    type: "instant",
-    prizes: "4 Winners: $25 PayPal Cash Each (Total ARV $100); US + Canada, 18+ (Free Spin-to-Win Wheel; Daily Spin)",
-    frequency: "Enter Daily",
-    ends: "2026-12-18",
-    url: "https://steamykitchen.com/255709-23-years-of-recipes-rewards-wins-instant-wins.html",
-    added: "2026-11-11",
-  },
 
   {
     id: 495,
@@ -1060,6 +1050,165 @@ const SWEEPSTAKES: Listing[] = [
 // ---- Sweepstakes ----
 
   {
+    id: 969,
+    title: "Primals “Bora Bora” Sweepstakes",
+    type: "sweepstakes",
+    prizes: "3 Winners (1/Monthly Round): 6-Day/5-Night Trip for 2 to St. Regis Bora Bora Resort, Airfare, Transfers, Daily Breakfast + $500 (ARV $11,425 Each; Total ARV $34,275); 50 US + DC, 18+ (19+ AL/NE; Free Daily Entry = 45 Entries)",
+    frequency: "Enter Daily",
+    ends: "2027-01-14",
+    url: "https://primals.shop/pages/sweepstakes",
+    hot: true,
+    added: "2026-12-19",
+  },
+
+  {
+    id: 970,
+    title: "adidas “Anthony Edwards 3 Collectors' Experience” Sweepstakes",
+    type: "sweepstakes",
+    prizes: "5,800 Winners: 1,900 × Anthony Edwards 3 Fantastic 4 Shoes ($130) + 1,300 × Avengers Funko ($15) + 2,600 × Topps Marvel Promo Cards ($50; Total ARV $396,500); 50 US + DC, 13+ (Free Entry via Official Rules Page)",
+    frequency: "Enter Once",
+    ends: "2027-01-08",
+    url: "https://adidasxmarvel.com/official-rules",
+    hot: true,
+    added: "2026-12-19",
+  },
+
+  {
+    id: 971,
+    title: "DICK'S Credit Card “Ultimate Golf Getaway” Sweepstakes",
+    type: "sweepstakes",
+    prizes: "21 Winners: Grand: 3-Night Trip for 2 to 155th Open, St. Andrews, Scotland, July 2027 + $500 DICK'S Card + $500 Mastercard Prepaid + $5,000 Tax Check (ARV $28,532) + 5 × $500 + 15 × $100 DICK'S Gift Cards (Total ARV $32,532); 48 Contiguous US + DC, Age of Majority (Free Mail-in Entry, 2 Entries/Mailing, No Limit)",
+    frequency: "Enter Once",
+    ends: "2027-01-09",
+    url: "https://www.dickscreditcardsweeps.com/",
+    hot: true,
+    added: "2026-12-19",
+  },
+
+  {
+    id: 972,
+    title: "Jersey Mike's “Pro Bowl Vote” Sweepstakes",
+    type: "sweepstakes",
+    prizes: "Grand: Trip for 2 to Super Bowl LXI, Inglewood, CA, Feb 14, 2027, Airfare, 3-Night Hotel, Taste of the NFL Tickets, Gift Bags + $750 Check (ARV $13,450); 50 US + DC, 18+ (Vote at Pro Bowl Site, Then Click Jersey Mike's Banner)",
+    frequency: "Enter Once",
+    ends: "2026-12-25",
+    url: "https://probowl.com/vote",
+    hot: true,
+    added: "2026-12-19",
+  },
+
+  {
+    id: 973,
+    title: "Mammoth Mountain “Woolly's Holiday Giveaway 2026” Sweepstakes",
+    type: "sweepstakes",
+    prizes: "10 Daily Winners: Turtlebox Speaker ($330), melin Pack + Lift Tickets ($525), Smartwool Sets ($560), GoPro Hero13 ($500), Salomon Snowboard Kit ($1,000) + More (Total ARV $5,315); 50 US + DC Excl. FL/NY/RI, 18+",
+    frequency: "Enter Daily",
+    ends: "2026-12-25",
+    url: "https://www.mammothmountain.com/holiday-giveaway",
+    added: "2026-12-19",
+  },
+
+  {
+    id: 974,
+    title: "Xero Shoes “5x $1,000 Giveaway” Sweepstakes",
+    type: "sweepstakes",
+    prizes: "5 Winners: $1,000 XeroShoes.com e-Gift Card Each (Total ARV $5,000); US, 18+ (Max 2 Entries: Email Signup + Optional Text Signup)",
+    frequency: "Enter Once",
+    ends: "2026-12-22",
+    url: "https://xeroshoes.com/pages/giveaway",
+    added: "2026-12-19",
+  },
+
+  {
+    id: 975,
+    title: "Gear Patrol x Berghaus “$1,000 Gift Card” Sweepstakes",
+    type: "sweepstakes",
+    prizes: "Grand: $1,000 Berghaus Gift Card (ARV $1,000); US + DC, 18+",
+    frequency: "Enter Once",
+    ends: "2026-12-25",
+    url: "https://www.gearpatrol.com/outdoors/berghaus-1000-giveaway-is-your-introduction-to-britains-best-outdoor-brand/",
+    added: "2026-12-19",
+  },
+
+  {
+    id: 976,
+    title: "Avon “Your Year, Your Glow” Sweepstakes",
+    type: "sweepstakes",
+    prizes: "4 Winners: Avon Beauty Bundle, 24 Products, Skincare, Makeup, Fragrance + Jewelry (ARV $562 Each; Total ARV $2,248); 50 US + DC, 18+ (Click Sweepstakes Link on Avon Site)",
+    frequency: "Enter Once",
+    ends: "2027-01-12",
+    url: "https://www.avon.com",
+    added: "2026-12-19",
+  },
+
+  {
+    id: 977,
+    title: "Uber Eats “Luther Burden” Sweepstakes",
+    type: "sweepstakes",
+    prizes: "Grand: Chicago Meet-and-Greet for 2 with Luther Burden III + $1,000 Airfare/Lodging Card + $300 Uber Voucher + $150 Portillo's Card + Signed Sweatshirt (ARV up to $1,600); 50 US + DC, 18+ (Free AMOE Form, No Membership Required)",
+    frequency: "Enter Once",
+    ends: "2026-12-20",
+    url: "https://www.uber.com/us/en/blog/uber-eats-portillos-burden-sweepstakes/",
+    added: "2026-12-19",
+  },
+
+  {
+    id: 978,
+    title: "Pull-Ups “Ready When You Are” Potty Training Sweepstakes",
+    type: "sweepstakes",
+    prizes: "21 Winners (3/Monthly Drawing): 3-Month Supply of Pull-Ups, ~360, + Huggies Large Pack (ARV $250 Each; Total ARV $5,250); 50 US + DC, 18+, Parent/Grandparent/Guardian of Child Under 5",
+    frequency: "Enter Monthly",
+    ends: "2027-05-31",
+    url: "https://www.pull-ups.com/en-us/sweepstakes",
+    added: "2026-12-19",
+  },
+
+  {
+    id: 979,
+    title: "SiriusXM “Alex Warren 2027 Tour” Sweepstakes",
+    type: "sweepstakes",
+    prizes: "Grand: VIP Trip for 2 to Alex Warren in Orlando, FL, Apr 10, 2027, Airfare, 2-Night Hotel + Early Entry VIP Packages (ARV $3,500); US/DC/PR, 21+, Active SiriusXM Subscriber/Trial as of Dec 15, 2026",
+    frequency: "Enter Once",
+    ends: "2027-01-18",
+    url: "https://www.siriusxm.com/alexwarrentour",
+    added: "2026-12-19",
+  },
+
+  {
+    id: 980,
+    title: "USA TODAY “Gas Card” Sweepstakes",
+    type: "sweepstakes",
+    prizes: "Grand: $250 Gas Card (ARV $250); 48 Contiguous US + DC, 18+",
+    frequency: "Enter Daily",
+    ends: "2026-12-31",
+    url: "https://usatoday.gannettcontests.com/Gas-Card/",
+    added: "2026-12-19",
+  },
+
+  {
+    id: 981,
+    title: "White Claw Hard Seltzer SURGE “Rideshare” Sweepstakes",
+    type: "sweepstakes",
+    prizes: "9 Winners: Grand: $2,000 Rideshare e-Gift Card + 8 × $200 Rideshare e-Gift Cards (Total ARV $3,600); 50 US + DC, 21+ (Free Shore Club Membership Required)",
+    frequency: "Enter Daily",
+    ends: "2027-01-05",
+    url: "https://www.whiteclaw.com/sweepstakes/wcsurgeride27",
+    added: "2026-12-19",
+  },
+
+  {
+    id: 982,
+    title: "Golf Stay and Plays “Ultimate Streamsong Getaway” Sweepstakes",
+    type: "sweepstakes",
+    prizes: "Grand: 3-Day/2-Night Streamsong Golf Trip for 2, Rounds + Lodging, Cobra Driver, YETI Tumbler, Golf Pride Grips + $200 Ship Sticks Card (Value $4,000); US + DC, 18+",
+    frequency: "Enter Once",
+    ends: "2027-01-31",
+    url: "https://golfstayandplays.com/trip-ideas/",
+    added: "2026-12-19",
+  },
+
+
+  {
     id: 954,
     title: "Credit Karma \u201cSuperbloom\u201d Sweepstakes",
     type: "sweepstakes",
@@ -1406,17 +1555,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-12-16",
   },
   {
-    id: 930,
-    title: "Frontier Airlines \u201c\u2019Tis the Season to GoWild\u201d Sweepstakes",
-    type: "sweepstakes",
-    prizes: "5 Winners: 2027 GoWild Annual Pass + Travel Gift Bundle Each (Luggage, Headphones, Weekender Bag, Comfort Kit or Backpack/Camera; Total ARV $3,645); US + DC, 18+ (Frontier Miles Number Required, Free to Join)",
-    frequency: "Enter Daily",
-    ends: "2026-12-18",
-    url: "https://signup.flyfrontier.com/tis-the-season-to-gowild-sweepstakes",
-    hot: true,
-    added: "2026-12-16",
-  },
-  {
     id: 931,
     title: "My Place Hotels \u201c12 Days of Reveals\u201d Sweepstakes",
     type: "sweepstakes",
@@ -1424,16 +1562,6 @@ const SWEEPSTAKES: Listing[] = [
     frequency: "Enter Daily",
     ends: "2026-12-21",
     url: "https://myplacehotels-web.vercel.app/12-days-of-stay-rewarded-reveals",
-    added: "2026-12-16",
-  },
-  {
-    id: 932,
-    title: "Grown In Idaho \u201cSeason of Giving\u201d Sweepstakes",
-    type: "sweepstakes",
-    prizes: "1 Winner: Ultimate Fry Gift Pack \u2014 2 Air Fryers, Year\u2019s Supply of Super Crispy Fries Coupons for Winner + Friend, Holiday Gift Bundle & Spud Gear (ARV $1,109); US, 18+",
-    frequency: "Enter Once",
-    ends: "2026-12-18",
-    url: "https://woobox.com/5sicdb",
     added: "2026-12-16",
   },
   {
@@ -1705,17 +1833,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-10-21",
   },
 
-  {
-    id: 238,
-    title: "Ford “Mustang 5.0 Fever” Sweepstakes 2026",
-    type: "sweepstakes",
-    prizes: "(1) Grand: 2026 Ford Mustang GT (Max MSRP $55,000) + Up to $5,000 in Ford Racing Parts Including Installation (ARV Up to $60,000); 48 Contiguous US + DC, Licensed Drivers, 18+",
-    frequency: "Enter Once",
-    ends: "2026-12-18",
-    url: "https://www.mustang50fever.com",
-    hot: true,
-    added: "2026-10-21",
-  },
 
 
   {
@@ -2903,16 +3020,6 @@ const SWEEPSTAKES: Listing[] = [
   },
 
   {
-    id: 702,
-    title: "INSP \u201cTop 5 Trivia\u201d Sweepstakes",
-    type: "sweepstakes",
-    prizes: "5 Winners: $200 Visa Gift Cards Each (1 Per Weekly Entry Period; Total ARV $1,000); US + DC, 18+",
-    frequency: "Enter Daily",
-    ends: "2026-12-18",
-    url: "https://www.insp.com/games/trivia/gunsmoke-movie-trivia/?=homepage_hero",
-    added: "2026-11-28",
-  },
-  {
     id: 705,
     title: "Salem Media \u201cChristmas Mortgage Miracle\u201d Sweepstakes",
     type: "sweepstakes",
@@ -3628,17 +3735,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-12-10",
   },
 
-  {
-    id: 846,
-    title: "-196 Vodka Seltzer “Hatelist” Sweepstakes",
-    type: "sweepstakes",
-    prizes: "126 Winners: Grand: $15,000 Travel Voucher for Trip for 2 to Japan — Airfare + 7 Nights Lodging + 125 Drop Prizes incl. Coolers, Bucket Hats, Hoodies + Karaage Night Kits; 50 US + DC, 21+ (Instagram Comment + Registration; 1 Entry per Drop Period; Free Mail-in Option)",
-    frequency: "Enter Once",
-    ends: "2026-12-18",
-    url: "https://hatelist.minus196.com/",
-    hot: true,
-    added: "2026-12-10",
-  },
 
 
   {
@@ -3757,16 +3853,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-12-11",
   },
 
-  {
-    id: 860,
-    title: "1st Phorm “12 Days of Christmas” Sweepstakes",
-    type: "sweepstakes",
-    prizes: "78 Winners Across 12 Daily Drawings: Gift Cards, Bundles, Theragun Mini Recovery Bundle, Hoka Athlete Bundle, Centr Bench, Concept2 BikeErg + $250 Gift Card + App Subscription (Total ARV $16,221; One Entry Carries Forward to Remaining Drawings); US, 18+",
-    frequency: "Enter Once",
-    ends: "2026-12-18",
-    url: "https://1stphorm.com/pages/sweepstakes-christmas-day-two",
-    added: "2026-12-11",
-  },
 
 
   {
@@ -4022,16 +4108,6 @@ const SWEEPSTAKES: Listing[] = [
     frequency: "Enter Once",
     ends: "2026-12-31",
     url: "https://www.premierleague.com/en/news/4782431/watch-arsenal-match-with-spike-lee-in-us-sweepstake/",
-    added: "2026-12-13",
-  },
-  {
-    id: 891,
-    title: "Techniks \u201cHoliday Giveaway\u201d Sweepstakes",
-    type: "sweepstakes",
-    prizes: "Grand: $1,000 Airline Voucher + $1,000 Hotel Voucher + $500 Visa Gift Card (ARV $2,500) + 4 Smaller Prize Winners; US, 18+",
-    frequency: "Enter Once",
-    ends: "2026-12-18",
-    url: "https://www.techniksusa.com/ga2026/",
     added: "2026-12-13",
   },
   {
@@ -4684,7 +4760,7 @@ export default function Home() {
         </section>
 
         <p style={{ color: "#94a3b8", fontSize: "0.8rem", marginTop: "40px", lineHeight: 1.6 }}>
-          Listings last verified December 18, 2026. Always check the official rules on
+          Listings last verified December 19, 2026. Always check the official rules on
           the sponsor&apos;s page before entering. Sweepstakes Central is not affiliated
           with the sponsors listed.
         </p>
