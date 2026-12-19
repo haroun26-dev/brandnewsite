@@ -704,18 +704,6 @@ const SWEEPSTAKES: Listing[] = [
   },
 
   {
-    id: 687,
-    title: "Michaels “Countdown to Craftsmas” Instant Win Game",
-    type: "instant",
-    prizes: "1,237 Winners: 1,236 × $100 Michaels Gift Cards + 1 × $10,000 Cash Prize (Total ARV $133,600); 50 US + DC, 18+ (In-Store Only — Free Game Piece at Participating Stores, Limit 1 Per Person; Open the Black Friday Door to Reveal a Win)",
-    frequency: "Enter Once",
-    ends: "2026-12-24",
-    url: "https://www.michaels.com/lp/holiday-challenge-terms-conditions",
-    hot: true,
-    added: "2026-11-27",
-  },
-
-  {
     id: 699,
     title: "Steamy Kitchen \u201c$10 PayPal Season of Thanks\u201d Instant Win Game",
     type: "instant",
@@ -1011,16 +999,6 @@ const SWEEPSTAKES: Listing[] = [
     ends: "2026-12-31",
     url: "https://www.wrappedinwinssweeps.com/",
     hot: true,
-    added: "2026-12-14",
-  },
-  {
-    id: 895,
-    title: "GolfN × Vice Golf “12 Days of Vicemas” Instant Win Game",
-    type: "instant",
-    prizes: "Instant Spin Prizes: Vice Drivers ($499 Each), Iron Sets ($570.75–$770.57 Each), Dozen Golf Balls ($43.99) + Gloves ($14.99; Total Vice-Prize ARV $8,897.21) + GolfN Points/Tickets; 50 US + DC, Age of Majority (Free GolfN App Account; NY + FL May Play but Cannot Win Vice Prizes)",
-    frequency: "Enter Daily",
-    ends: "2026-12-23",
-    url: "https://account.golfn.com/assets/press-your-luck.html",
     added: "2026-12-14",
   },
   {
