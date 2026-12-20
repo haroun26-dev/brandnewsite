@@ -17,10 +17,10 @@ interface Listing {
   added: string; // YYYY-MM-DD — NEW badge shows when added within the last 3 days
 }
 
-// Listings verified December 19, 2026. Update this list regularly —
+// Listings verified December 20, 2026. Update this list regularly —
 // remove ended sweepstakes and add new ones by editing this file and redeploying.
 const SWEEPSTAKES: Listing[] = [
-// Listings verified December 19, 2026. Update this list regularly —
+// Listings verified December 20, 2026. Update this list regularly —
 // remove ended sweepstakes and add new ones by editing this file and redeploying.
   // ---- Instant Win Games ----
 
@@ -640,16 +640,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-11-20",
   },
 
-  {
-    id: 634,
-    title: "Save Snow Day \u201cDouble Play\u201d Instant Win Game and Sweepstakes",
-    type: "instant",
-    prizes: "441 Winners: (40) $25, (100) $20, (300) $10 Rewards Choice Codes (Instant ARV $6,000) + Grand: $1,000 Rewards Choice Code (Total ARV $7,000); US + DC, 18+",
-    frequency: "Enter Daily",
-    ends: "2026-12-19",
-    url: "https://win.save.com/",
-    added: "2026-11-21",
-  },
 
 
 
@@ -1013,19 +1003,165 @@ const SWEEPSTAKES: Listing[] = [
   },
 
 
-  {
-    id: 910,
-    title: "Newegg “Holiday Gift Arcade” Instant Win Game",
-    type: "instant",
-    prizes: "Up to 1,200 Winners: Newegg Promotional Gift Cards — 6 × $100, 60 × $50, 240 × $25, 300 × $10, 594 × $5 (Total ARV $15,570; Cards Expire 90 Days After Emailing); 50 US + DC, 18+ Excl. FL, NY, RI (Free Newegg Account, No Purchase Necessary; Dec 14–19 Only)",
-    frequency: "Enter Daily",
-    ends: "2026-12-19",
-    url: "https://www.newegg.com/d/gift-idea",
-    hot: true,
-    added: "2026-12-15",
-  },
 
 // ---- Sweepstakes ----
+
+  {
+    id: 989,
+    title: "Haraz Coffee House \u201cChristmas\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "10 \u00d7 Apple MacBook Neo + 10 \u00d7 Apple iPhone + Hundreds of $50 Haraz Coffee House Gift Cards (Total ARV $50,000; 1 Prize/Winner); 50 US + DC, 18+ (Free Online Entry = 5 Entries/Day, No Purchase Necessary)",
+    frequency: "Enter Daily",
+    ends: "2026-12-24",
+    url: "https://harazcoffeehouse.com/pages/sweepstakes#free-entry",
+    hot: true,
+    added: "2026-12-20",
+  },
+
+  {
+    id: 991,
+    title: "Gardenary \u201cDecember Giveaway 2026\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner: Klydell's Kitchen Garden \u2014 2 L-Shape Cedar Raised Beds + Cedar Raised Bed with Trim + Nicole Arch Trellis (ARV up to $4,974); 48 Contiguous US + DC, 18+",
+    frequency: "Enter Once",
+    ends: "2026-12-31",
+    url: "https://www.gardenary.com/giveaway",
+    hot: true,
+    added: "2026-12-20",
+  },
+
+  {
+    id: 984,
+    title: "Demain \u201cParis for Two\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner: 3 Nights at 4-Star Paris Hotel for 2 + Round-Trip Economy Airfare + L'Ovale 14K Gold Diamond Pendant Necklace (US ARV $4,400); 50 US + DC, 18+ (19+ AL/NE, 21+ MS; Also Canada/UK/France)",
+    frequency: "Enter Once",
+    ends: "2027-05-30",
+    url: "https://demaindiamonds.com",
+    hot: true,
+    added: "2026-12-20",
+  },
+
+  {
+    id: 992,
+    title: "Seranova Beauty \u201cBFCM Cruise\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "2 Winners: $2,000 Holland America Line E-Gift Card Each (Total ARV $4,000); 50 US + DC, 18+ (Free Daily Entry Form, No Purchase Necessary)",
+    frequency: "Enter Daily",
+    ends: "2026-12-31",
+    url: "https://tally.so/r/J11GYd",
+    added: "2026-12-20",
+  },
+
+  {
+    id: 986,
+    title: "LASIK Vision Institute \u201cDecember LASIK\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner: Complimentary LASIK or PRK Procedure for Both Eyes + Lifetime Assurance Plan (ARV $4,000; Medical Candidacy Determined by Doctor); 50 US + DC Excl. RI, 18+",
+    frequency: "Enter Once",
+    ends: "2026-12-31",
+    url: "https://www.lasikvisioninstitute.com/sweepstakes/",
+    added: "2026-12-20",
+  },
+
+  {
+    id: 987,
+    title: "Hill's \u201cPet of the Month\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "31 December Winners: Grand: Year of Hill's Pet Food \u2014 Booklet of 12 Coupons up to $150 Each (ARV $1,800) + 30 \u00d7 Pet Food Coupon up to $100; 50 US + DC, 18+",
+    frequency: "Enter Monthly",
+    ends: "2026-12-31",
+    url: "https://petofthemonth.hillspet.com/",
+    added: "2026-12-20",
+  },
+
+  {
+    id: 983,
+    title: "Disney+ Perks \u201cStraight from the Set\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "6 Winners: Only Murders in London Prize Pack \u2014 Autographed Episode 601 Script, Charles Hat, Oliver Scarf, Teacup Set + More (ARV $220 Each; Total ARV $1,320); 50 US + DC, 18+ (Free Mail-In AMOE Available)",
+    frequency: "Enter Daily",
+    ends: "2027-01-19",
+    url: "https://perks.disneyplus.com",
+    added: "2026-12-20",
+  },
+
+  {
+    id: 996,
+    title: "IGA \u201cHoliday Ugly Sweater\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "3 Judged Winners: $750 + $500 + $250 Visa Gift Cards (Total ARV $1,500; Upload Photo in Holiday Ugly Sweater); 50 US + DC, 18+",
+    frequency: "Enter Once",
+    ends: "2026-12-29",
+    url: "https://woobox.com/qrprds",
+    added: "2026-12-20",
+  },
+
+  {
+    id: 990,
+    title: "Portland Gear \u201cHoliday Giveaway 2026\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner: Cascade Backpack, Carry-On, Check-In, Companion, Kit, Pouch, Bag Charm, Travel Wallet, Tech Organizer, Packing Cubes + Cloudburst Sweats (ARV $1,107); 50 US + DC, 18+ (Email Entry, Stay Subscribed Through Drawing)",
+    frequency: "Enter Once",
+    ends: "2026-12-31",
+    url: "https://portlandgear.com/blogs/news/holiday-giveaway-2026",
+    added: "2026-12-20",
+  },
+
+  {
+    id: 995,
+    title: "Ardene \u201c$1,000 Holiday Gift Card\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner: $1,000 Ardene Gift Card; 50 US Excl. RI + DC, 18+ (New Ardene Rewards Members Only, Free to Join; Existing Members Not Eligible)",
+    frequency: "Enter Once",
+    ends: "2026-12-31",
+    url: "https://ardene.com/en-us/pages/contest?oc=US",
+    added: "2026-12-20",
+  },
+
+  {
+    id: 994,
+    title: "tarte \u201cDecember Shape Tape A Day\u201d Giveaway",
+    type: "sweepstakes",
+    prizes: "Up to 31 Winners: $140 tarte Electronic Gift Certificate for Shape Tape Each (Total ARV $4,340; Weekly Monday Drawings); 50 US + DC, 18+ (19+ AL/NE, 21+ MS; Text Signup Entry)",
+    frequency: "Enter Once",
+    ends: "2026-12-31",
+    url: "https://tarte.attn.tv/p/dc3/landing-page",
+    added: "2026-12-20",
+  },
+
+  {
+    id: 988,
+    title: "KNIPEX Tools \u201cAdvent Calendar\u201d Daily Giveaway",
+    type: "sweepstakes",
+    prizes: "Daily Winners: Different KNIPEX Tool Prize Behind Each Day's Advent Calendar Window Through Dec 24 (Prize Shown in That Day's Window, ARV Not Stated); US + Canada, 18+",
+    frequency: "Enter Daily",
+    ends: "2026-12-24",
+    url: "https://www.knipex-tools.com/advent-calendar",
+    added: "2026-12-20",
+  },
+
+  {
+    id: 985,
+    title: "Penguin Random House \u201cBanned Book Bundle\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner: Banned Book Bundle of 25 Kids' Titles Including Change Sings, Brown Girl Dreaming + Hair Love (ARV Not Stated); US, 18+",
+    frequency: "Enter Once",
+    ends: "2026-12-31",
+    url: "https://sites.prh.com/kids-banned-books-2026",
+    added: "2026-12-20",
+  },
+
+  {
+    id: 993,
+    title: "C-A-L Ranch \u201cCarhartt Apparel\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner: $250 in Carhartt Apparel (ARV $250); 50 US + DC, 18+",
+    frequency: "Enter Once",
+    ends: "2026-12-31",
+    url: "https://www.calranch.com/contests",
+    added: "2026-12-20",
+  },
 
   {
     id: 969,
@@ -1813,16 +1949,6 @@ const SWEEPSTAKES: Listing[] = [
 
 
 
-  {
-    id: 242,
-    title: "Celebrity Wheel of Fortune Sweepstakes",
-    type: "sweepstakes",
-    prizes: "Dream VIP Vacation or $10,000 Cash Prizes (Total ARV Up to $102,034); 50 US + DC (Excl. Territories), Age of Majority (Requires Free Wheel Watchers Club Membership)",
-    frequency: "Enter Weekly",
-    ends: "2026-12-19",
-    url: "https://www.wheeloffortune.com",
-    added: "2026-10-21",
-  },
 
 
 
@@ -2440,17 +2566,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-11-14",
   },
 
-  {
-    id: 544,
-    title: "Celebrity Wheel of Fortune Giveaway 2026",
-    type: "sweepstakes",
-    prizes: "Up to 4 \u00d7 $10,000 Cash + Up to 4 Trips for 2: Greece 13 Nights (ARV $16,498), Japan 7 Nights (ARV $12,000), Tanzania 12 Nights (ARV $21,198), Thailand 15 Nights (ARV $12,298) (Total ARV up to $102,034); 50 US + DC, Age of Majority (Free Wheel Watchers Club Membership; 1 Entry per Episode)",
-    frequency: "Enter Once",
-    ends: "2026-12-19",
-    url: "https://www.wheeloffortune.com/win/celebrity-giveaway",
-    hot: true,
-    added: "2026-11-14",
-  },
 
   {
     id: 545,
@@ -3201,17 +3316,6 @@ const SWEEPSTAKES: Listing[] = [
 
 
 
-  {
-    id: 748,
-    title: "Young Sheldon “The Cat in the Hat” Sweepstakes",
-    type: "sweepstakes",
-    prizes: "516 Winners: Grand: $5,000 Amex Gift Card + The Cat in the Hat Digital Download (ARV $5,030) + 15 Daily $500 Gift Card/Cash Prizes with Download + 500 Runner-Up Digital Downloads (Total ARV $27,980); 50 US + DC, 18+ (Daily Word of the Day Required)",
-    frequency: "Enter Daily",
-    ends: "2026-12-19",
-    url: "https://youngsheldonweeknights.com/",
-    hot: true,
-    added: "2026-12-02",
-  },
 
   {
     id: 749,
@@ -3592,16 +3696,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-12-09",
   },
 
-  {
-    id: 831,
-    title: "Blue Buffalo “12 Days of Petmas” Sweepstakes",
-    type: "sweepstakes",
-    prizes: "12 Winners: 11 First Prizes — Partner Items + 30-Day Supply of Blue Buffalo Food + Treats (ARV $362.16–$556 Each) + Grand: 12-Month Supply of Food + up to 36 Bags of Treats (ARV $2,100; Total ARV $6,773.44); 50 US + DC, 18+ (Follow @BlueBuffalo + Like/Comment on Daily Instagram Post; Each Daily Giveaway Open 7 Days)",
-    frequency: "Enter Daily",
-    ends: "2026-12-19",
-    url: "https://www.bluebuffalo.com/natural-pet-food/petmas-sweeps/",
-    added: "2026-12-09",
-  },
 
 
   {
@@ -4738,7 +4832,7 @@ export default function Home() {
         </section>
 
         <p style={{ color: "#94a3b8", fontSize: "0.8rem", marginTop: "40px", lineHeight: 1.6 }}>
-          Listings last verified December 19, 2026. Always check the official rules on
+          Listings last verified December 20, 2026. Always check the official rules on
           the sponsor&apos;s page before entering. Sweepstakes Central is not affiliated
           with the sponsors listed.
         </p>
