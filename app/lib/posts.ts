@@ -13,6 +13,77 @@ export interface Post {
 
 export const POSTS: Post[] = [
   {
+    slug: "how-to-tell-if-a-sweepstakes-is-legit",
+    title: "How to Tell If a Sweepstakes Is Legit: The 5 Checks I Run",
+    description:
+      "Before you enter any sweepstakes, run these five checks \u2014 official rules, a real sponsor, a free way in, clear eligibility, and no fee to claim a prize.",
+    date: "December 21, 2026",
+    readTime: "5 min read",
+    content: `Every week I look at far more sweepstakes than I list on this site. Most are fine. Some are not worth your time, and a few are not what they claim to be at all.
+
+You do not need special tools to tell the difference. You need about two minutes and the same five checks I run before a listing goes up here.
+
+## 1. Is there a real sponsor, named in the rules?
+
+A legitimate sweepstakes tells you who is running it. The official rules name the sponsor — a company, a brand, sometimes a promotions agency running it for that brand — with a real address.
+
+That is your first check because it is the hardest one for a scam to fake well. A copied logo is easy. A consistent sponsor name across the entry page, the official rules, and the brand's own website or social accounts takes real work.
+
+If the page only says "you've been selected" or hides behind a generic name with no company behind it, stop there. There is nobody accountable if something goes wrong.
+
+## 2. Can you read the official rules before you enter?
+
+Real sweepstakes publish official rules, and you should be able to open them before you give up any information. The rules are where the honest details live:
+
+- Who can enter — age, state or country, any exclusions
+- When it starts and ends, including the time zone
+- What the prizes actually are, and how many
+- How often you can enter
+- How winners are picked and notified
+
+If there are no rules, or the "rules" are two vague sentences, that is not a promotion I would enter. And if the headline prize does not match the prize described in the rules, believe the rules — then decide if it is still worth entering.
+
+This check also saves you from a quieter disappointment: entering a giveaway you were never eligible for. A contest open only to other countries, or only to certain states, can look perfect on the entry page. The eligibility line in the rules is what decides whether your entry counts.
+
+## 3. Is there a free way in?
+
+In the United States, a legitimate sweepstakes has a way to enter without buying anything. That is what "no purchase necessary" means, and when a promotion is built around a purchase, the free route is called the alternate method of entry, or AMOE.
+
+So check: can you enter for free, for the same prizes, on the same schedule? A free online form is best. A mail-in entry or a free code you request can also be legitimate — just weigh the stamp, the wait, and the deadline.
+
+What is not legitimate is being told you must pay an entry fee, or that buying is the only way in. That is not how real US sweepstakes work.
+
+## 4. What are you paying with, if not money?
+
+Plenty of free entries still cost something: your email, your phone number, and permission for marketing partners to contact you. That does not automatically make a sweepstakes a scam — lead generation is a real business model, and some people are fine with the trade.
+
+But read what you are agreeing to. Look for pre-checked boxes, long lists of "partners," and consent to calls and texts. If a small prize asks for a lot of personal information, the math probably is not in your favor.
+
+A good rule: the more valuable and identifiable the information, the more careful you should be. A name and email for a major brand's giveaway is normal. Your full date of birth, financial details, or anything that could be used to open accounts is not — no sweepstakes entry needs that.
+
+## 5. Does winning ever cost money?
+
+This is the check that protects you after you enter. In a legitimate sweepstakes, you never pay to claim a prize. No processing fee, no shipping charge paid by gift card, no "taxes" sent to a stranger before the prize arrives.
+
+Real winners may have to sign an affidavit, provide tax information for a large prize, and pay taxes on what they won when they file. That is normal, and it happens through paperwork — not through a payment link in a surprise message.
+
+So if a winner notification asks for money, slow down. Contact the sponsor through the address in the official rules or the brand's official site, not through the link in the message that just arrived. Scammers copy real promotions precisely because the real one looks trustworthy.
+
+## The two-minute version
+
+Before you enter, ask five questions:
+
+- **1.** Who is the sponsor, and are they named in the rules?
+- **2.** Can I read the official rules, and am I actually eligible?
+- **3.** Is there a free way to enter for the same prizes?
+- **4.** What personal information am I trading, and is it worth it?
+- **5.** Would claiming a prize ever require me to pay? (It should not.)
+
+If a sweepstakes passes all five, enter with confidence and move on. If it fails one, you have learned something in two minutes that could have cost you much more.
+
+That is the standard I use for listings here: verified against the official rules, free to enter, and clear about who can win. It will not make you win more often — nothing honest can promise that — but it keeps your time and your information going only to promotions that deserve them.`,
+  },
+  {
     slug: "i-won-20-jameson-instant-win-claim",
     title: "I Won $20 on My Own Site: What the Jameson Claim Process Actually Looked Like",
     description:
