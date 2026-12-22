@@ -17,12 +17,45 @@ interface Listing {
   added: string; // YYYY-MM-DD — NEW badge shows when added within the last 3 days
 }
 
-// Listings verified December 21, 2026. Update this list regularly —
+// Listings verified December 22, 2026. Update this list regularly —
 // remove ended sweepstakes and add new ones by editing this file and redeploying.
 const SWEEPSTAKES: Listing[] = [
-// Listings verified December 21, 2026. Update this list regularly —
+// Listings verified December 22, 2026. Update this list regularly —
 // remove ended sweepstakes and add new ones by editing this file and redeploying.
   // ---- Instant Win Games ----
+
+  {
+    id: 1009,
+    title: "CAFFPACK Rewards Instant Win Sweepstakes",
+    type: "instant",
+    prizes: "Instant-Win Crate Every Play: 10%\u201325% Off 5-Pack Codes, 50 \u00d7 FREE CaffPack 5-Pack ($35.95 Each), 10 \u00d7 Grand Theft Auto VI Digital Code ($79.99 Each) + 2 Xbox Series X Drawings ($799.99 Each); US Excl. FL/NY/DC, 18+ (Free Entry Option)",
+    frequency: "Enter Daily",
+    ends: "2027-01-10",
+    url: "https://crate.caffpack.com/",
+    added: "2026-12-22",
+  },
+
+  {
+    id: 1010,
+    title: "Glen Moray \u201cClassic Round on Us\u201d Instant Win Promotion",
+    type: "instant",
+    prizes: "100 Instant Winners: $100 Gift Card Toward a Round of Golf Each (Total ARV $10,000); 50 US + DC, 21+",
+    frequency: "Enter Daily",
+    ends: "2027-06-30",
+    url: "https://www.glenmoraygolf.com",
+    added: "2026-12-22",
+  },
+
+  {
+    id: 1011,
+    title: "Cardbit \u201cDaily Spinner\u201d Instant Win Game",
+    type: "instant",
+    prizes: "Daily Spin per Unlocked Tier (6 Tiers): Trading-Card Prizes up to $100 Max ARV per Tier (Total Card-Prize Cap $4,900) or Sparks/XP; 50 US + DC, 18+ (19 NE, 21 MS; Free Account Required)",
+    frequency: "Enter Daily",
+    ends: "2027-06-27",
+    url: "https://cardbit.com",
+    added: "2026-12-22",
+  },
 
   {
     id: 997,
@@ -1032,6 +1065,121 @@ const SWEEPSTAKES: Listing[] = [
 // ---- Sweepstakes ----
 
   {
+    id: 1012,
+    title: "Philadelphia Eagles Super Bowl LXI Trip Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner: Trip for 2 to Super Bowl LXI in Inglewood, CA on Feb 14, 2027 \u2014 Round-Trip Coach Airfare, 3 Hotel Nights, Ground Transportation + 2 Game Tickets (ARV $15,000); US + DC Excl. NY/FL/RI, 21+",
+    frequency: "Enter Once",
+    ends: "2027-01-11",
+    url: "https://forms.philadelphiaeagles.com/f/superbowllxisweepstakes",
+    hot: true,
+    added: "2026-12-22",
+  },
+
+  {
+    id: 1013,
+    title: "Always Discreet Walmart Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner: 2 Tickets to Super Bowl LXI on Feb 14, 2027 in Inglewood, CA + 3 Hotel Nights + $5,000 E-Check Toward Travel (ARV $12,950; Airfare Not Included, Free Email AMOE Available); 48 Contiguous US + DC, 18+",
+    frequency: "Enter Once",
+    ends: "2027-01-22",
+    url: "https://www.alwaysdiscreetwalmartsweepstakes.com/",
+    hot: true,
+    added: "2026-12-22",
+  },
+
+  {
+    id: 1014,
+    title: "Hormel Foods \u201cProtein Fuels America Big Game\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "Grand: Ultimate Football Watch Party \u2014 65-Inch TV, Watch-Room Makeover, Caterer, Decorations + $2,500 Cash, or $10,000 Cash Option (ARV $10,000) + 5 \u00d7 $500 and 100 \u00d7 $100 Gift Cards (Total ARV $22,500; Watch-Party Photo Required, Not Judged); 50 US + DC, 18+ (19 AL/NE)",
+    frequency: "Enter Daily",
+    ends: "2027-02-13",
+    url: "https://www.proteinfuelsamerica.com/",
+    hot: true,
+    added: "2026-12-22",
+  },
+
+  {
+    id: 1015,
+    title: "Casey\u2019s and Dr Pepper \u201cFansville Tuition\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "5 Winners: $20,000 Tuition Prize Each (Total $100,000; Free Email Entry Available, No Purchase Necessary); AR/IN/IL/IA/KS/KY/MI/MO/MN/NE/ND/OH/OK/SD/TN/TX/WI Only, 18+",
+    frequency: "Enter Daily",
+    ends: "2027-01-05",
+    url: "https://www.kdppromotions.com/caseys",
+    hot: true,
+    added: "2026-12-22",
+  },
+
+  {
+    id: 1016,
+    title: "smartwater \u201cElevation Summit\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "21 Winners: Grand: 4-Day/3-Night Trip for 2 to smartwater x Pvolve Event in Los Angeles \u2014 Airfare, Premium Hotel, 2 Event Tickets, Celebrity Meet-and-Greet, $200 Ground-Transportation Gift Card + $500 Spending-Money Check (ARV $5,000) + 20 First-Prize Event Tickets (Southern California ZIPs Only); 50 US + DC, 18+ (Free Coca-Cola Account Required)",
+    frequency: "Enter Daily",
+    ends: "2027-01-11",
+    url: "https://www.coca-cola.com/us/en/offerings/smartwater/wellness-summit-pvolve-sweepstakes",
+    hot: true,
+    added: "2026-12-22",
+  },
+
+  {
+    id: 1017,
+    title: "NOLA Culinary Delights 2027 Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner: 3 Nights at Warbler Hotel New Orleans + Meals for 2 at Eight New Orleans Restaurants + $500 Prepaid Visa Gift Card + Airport/Hotel Ground Transportation (Total ARV $4,025; Airfare Not Included, Travel Mar 7\u2013May 31, 2027); 48 Contiguous US + DC, 21+",
+    frequency: "Enter Once",
+    ends: "2027-02-24",
+    url: "https://www.neworleans.com/cd27/",
+    added: "2026-12-22",
+  },
+
+  {
+    id: 1018,
+    title: "Rold Gold \u00d7 2027 NHL Stadium Series Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner: Trip for 2 to Arlington, TX for 2027 Navy Federal Credit Union NHL Stadium Series on Feb 20, 2027 \u2014 Airfare, 2 Hotel Nights, 2 Game Tickets, Feb 19 Practice-Session Experience + $500 Check (ARV up to $3,700; Instagram Entry: Follow @rold.gold, Like + Comment); 50 US + DC, 18+ (19 AL/NE)",
+    frequency: "Enter Once",
+    ends: "2027-01-24",
+    url: "https://www.instagram.com/rold.gold/",
+    added: "2026-12-22",
+  },
+
+  {
+    id: 1019,
+    title: "SiriusXM \u201cPhoebe Bridgers The Lost Tour 2027\u201d Contest",
+    type: "sweepstakes",
+    prizes: "1 Winner: Round-Trip Coach Air for 2 to Miami, FL + 2 Hotel Nights + 2 Premium Tickets to Phoebe Bridgers Apr 24, 2027 at Kaseya Center + Autographed Vinyl (ARV $3,500); US + DC + Puerto Rico, 21+ (Current SiriusXM Subscriber on/before Dec 6, 2026 Required)",
+    frequency: "Enter Once",
+    ends: "2027-01-04",
+    url: "https://www.siriusxm.com/phoebebridgers2027",
+    added: "2026-12-22",
+  },
+
+  {
+    id: 1020,
+    title: "RYZE \u201cVIP Giveaway\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "18 Winners: Grand: Mushroom Hut Getaway for 2, 3 Nights + $2,000 Travel Allowance (ARV $3,565) + 2 \u00d7 Mini Fridge, 1-Year Supply + $500 Target Gift Card ($1,746 Each), 5 \u00d7 VIP Merch Box + 3-Month Supply, 10 \u00d7 Limited-Edition 12-Pack (Total ARV $8,382); 50 US + DC, 18+",
+    frequency: "Enter Once",
+    ends: "2027-01-03",
+    url: "https://shop.ryzesuperfoods.com/giveaway",
+    added: "2026-12-22",
+  },
+
+  {
+    id: 1021,
+    title: "Reese Specialty Foods \u201cHoliday Getaway\u201d Sweepstakes 2026",
+    type: "sweepstakes",
+    prizes: "1 Winner: Reese Specialty Foods Products, Apple MacBook Neo, Beis Carry-On Suitcase + Weekender Bag, Bagsmart Packing Cubes + Silk Eye Mask (ARV $1,098); 50 US + DC, 18+",
+    frequency: "Enter Once",
+    ends: "2027-01-05",
+    url: "https://reesespecialtyfoods.com/reese-holiday-getaway-sweepstakes/",
+    added: "2026-12-22",
+  },
+
+  {
     id: 1000,
     title: "Athletic Brewing \u201cAthletic Adventure\u201d Sweepstakes",
     type: "sweepstakes",
@@ -1663,16 +1811,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-12-17",
   },
   {
-    id: 947,
-    title: "Monica + Andy \u201c10 Doors of December\u201d Giveaway",
-    type: "sweepstakes",
-    prizes: "10 Winners (1 per Door): $500 Monica + Andy Gift Card Each (Total ARV $5,000); 50 US + DC, 18+",
-    frequency: "Enter Once",
-    ends: "2026-12-21",
-    url: "https://monicaandandy.com/pages/10-doors-of-december",
-    added: "2026-12-17",
-  },
-  {
     id: 948,
     title: "Marriott Bonvoy x Uber Sweepstakes",
     type: "sweepstakes",
@@ -1777,16 +1915,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-12-16",
   },
   {
-    id: 931,
-    title: "My Place Hotels \u201c12 Days of Reveals\u201d Sweepstakes",
-    type: "sweepstakes",
-    prizes: "12 Winners: Daily Prizes incl. Beats Solo Buds, KODAK PIXPRO Camera, One-Night Hotel Stay & Carry-On Luggage + Grand: All 11 Daily Prizes (ARV $849.32; Total ARV $1,698.64); US + DC, 18+ (19+ AL/NE, 21+ MS; Free Stay Rewarded Membership Required)",
-    frequency: "Enter Daily",
-    ends: "2026-12-21",
-    url: "https://myplacehotels-web.vercel.app/12-days-of-stay-rewarded-reveals",
-    added: "2026-12-16",
-  },
-  {
     id: 934,
     title: "Atlantic Union Bank \u201cFinancial Insomnia\u201d Sweepstakes",
     type: "sweepstakes",
@@ -1798,16 +1926,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-12-16",
   },
   {
-    id: 935,
-    title: "T-Mobile Tuesdays Week #550 Sweepstakes",
-    type: "sweepstakes",
-    prizes: "25 Winners: $200 Atom Tickets Movie Credit + $200 Visa eGift Card Each (ARV $400 Each; Total ARV $10,000); US + DC, PR & USVI, 18+",
-    frequency: "Enter Once",
-    ends: "2026-12-21",
-    url: "https://amoe.tmt.t-mobile.com/",
-    added: "2026-12-16",
-  },
-  {
     id: 936,
     title: "JSX \u201c12 Days of Winter\u201d Sweepstakes",
     type: "sweepstakes",
@@ -1816,16 +1934,6 @@ const SWEEPSTAKES: Listing[] = [
     ends: "2026-12-26",
     url: "https://app.viralsweep.com/sweeps/full/b9b139-244712",
     hot: true,
-    added: "2026-12-16",
-  },
-  {
-    id: 937,
-    title: "Blue Delta Jeans Holiday Giveaway",
-    type: "sweepstakes",
-    prizes: "6 Winners: 3 His Sets \u2014 Custom Blue Delta Jean + Waxed Canvas Duffle (ARV $800 Each) + 3 Hers Sets \u2014 Custom Jean + Waxed Canvas Tote (ARV $675 Each; Total ARV $4,425); 50 US + DC, 18+",
-    frequency: "Enter Once",
-    ends: "2026-12-21",
-    url: "https://www.bluedeltajeans.com/pages/holiday-giveaway#enter",
     added: "2026-12-16",
   },
   {
@@ -1898,17 +2006,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-10-14",
   },
 
-  {
-    id: 134,
-    title: "Professional Fighters League “Road to Dubai” Sweepstakes",
-    type: "sweepstakes",
-    prizes: "4 Grand Prizes: 5-Day/4-Night Trip for 2 to a PFL Event in Dubai (Q1 2027) — Airfare, Hotel, 2 Coca-Cola Arena Tickets + $1,000 Spending Money (ARV $7,500 Each); 50 US + DC, Age of Majority",
-    frequency: "Enter Monthly",
-    ends: "2026-12-21",
-    url: "https://pflmma.com/roadtodubai",
-    hot: true,
-    added: "2026-10-14",
-  },
 
   {
     id: 149,
@@ -2822,17 +2919,6 @@ const SWEEPSTAKES: Listing[] = [
 
 
 
-  {
-    id: 608,
-    title: "Food Network “Season of Sweetness” Sweepstakes",
-    type: "sweepstakes",
-    prizes: "Grand: $10,000 Cash Check + 4 VIP Tickets to Museum of Ice Cream (ARV $10,356); 50 US + DC, 21+",
-    frequency: "Enter Daily",
-    ends: "2026-12-21",
-    url: "https://foodnetwork.com/sweetgiveaway",
-    hot: true,
-    added: "2026-11-18",
-  },
 
 
 
@@ -3166,16 +3252,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-11-27",
   },
 
-  {
-    id: 705,
-    title: "Salem Media \u201cChristmas Mortgage Miracle\u201d Sweepstakes",
-    type: "sweepstakes",
-    prizes: "1 Winner: Check for the Lesser of $10,000 or One Year of Rent/Mortgage Payments (ARV Up to $10,000; Winner Must Show Proof of Rent/Mortgage Payments from Prior 3 Months); US + DC, 18+ (19+ AL/NE, 21+ MS)",
-    frequency: "Enter Daily",
-    ends: "2026-12-21",
-    url: "https://www.godtube.com/promotions/the-christmas-mortgage-miracle-sweepstakes.html",
-    added: "2026-11-28",
-  },
   {
     id: 706,
     title: "Candy Shop Cocoa \u201cHershey Movie\u201d Sweepstakes",
@@ -3805,32 +3881,12 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-12-10",
   },
 
-  {
-    id: 842,
-    title: "Campbell's Chunky “NFL” Sweepstakes",
-    type: "sweepstakes",
-    prizes: "10 Winners: Autographed NFL Jerseys, Full-Size Helmets + Mini-Helmets from Mark Andrews, Aaron Jones, Dion Dawkins, Kyle Juszczyk + More (ARV $109–$299.99 Each; Total ARV $1,948.94); 50 US + DC, 18+ (Pick 1 Player's Prize; Limit 1 Entry)",
-    frequency: "Enter Once",
-    ends: "2026-12-21",
-    url: "https://www.campbells.com/chunky-giveaway/",
-    added: "2026-12-10",
-  },
 
 
 
 
 
 
-  {
-    id: 848,
-    title: "Real Good Foods Holiday Sweepstakes",
-    type: "sweepstakes",
-    prizes: "105 Winners: 5 × $1,000 Target Gift Card + 100 × $100 in Real Good Foods Free Product Coupons (Total ARV $15,000); 50 US + DC Excl. FL, NY, RI, 18+ (Free Registration Form — No Photo Required)",
-    frequency: "Enter Daily",
-    ends: "2026-12-21",
-    url: "https://realgoodfoods.com/pages/rgf-sweepstakes-dec-2026",
-    added: "2026-12-10",
-  },
 
   {
     id: 849,
@@ -4844,7 +4900,7 @@ export default function Home() {
         </section>
 
         <p style={{ color: "#94a3b8", fontSize: "0.8rem", marginTop: "40px", lineHeight: 1.6 }}>
-          Listings last verified December 21, 2026. Always check the official rules on
+          Listings last verified December 22, 2026. Always check the official rules on
           the sponsor&apos;s page before entering. Sweepstakes Central is not affiliated
           with the sponsors listed.
         </p>
