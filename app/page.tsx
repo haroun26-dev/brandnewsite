@@ -17,12 +17,47 @@ interface Listing {
   added: string; // YYYY-MM-DD — NEW badge shows when added within the last 3 days
 }
 
-// Listings verified December 22, 2026. Update this list regularly —
+// Listings verified December 23, 2026. Update this list regularly —
 // remove ended sweepstakes and add new ones by editing this file and redeploying.
 const SWEEPSTAKES: Listing[] = [
-// Listings verified December 22, 2026. Update this list regularly —
+// Listings verified December 23, 2026. Update this list regularly —
 // remove ended sweepstakes and add new ones by editing this file and redeploying.
   // ---- Instant Win Games ----
+
+  {
+    id: 1022,
+    title: "Coca-Cola 2026 Holiday Instant Win Game and Sweepstakes",
+    type: "instant",
+    prizes: "82,094 Instant Prizes: 70,000 \u00d7 Free 20 oz Coke Coupon, 10,000 \u00d7 Two AMC Black Tickets ($21), 1,840 \u00d7 $20 Disney Store Gift Card, 75 \u00d7 $25 and 7 \u00d7 $100 Coke Store Prepaid Cards, Mugs/Ornaments/Cards + Grand: 5-Day/4-Night Fairbanks, Alaska Trip for 2 \u2014 Flights, Hotel, Rental Car, Northern Lights/Chena Hot Springs + Snowmobile Tours (ARV $4,650); 50 US + DC, 13+ (Free Coca-Cola Account Required)",
+    frequency: "Enter Daily",
+    ends: "2027-01-03",
+    url: "https://www.coca-cola.com/us/en/offerings/holiday-sweeps",
+    hot: true,
+    added: "2026-12-23",
+  },
+
+  {
+    id: 1023,
+    title: "Wonka Golden Ticket Sweepstakes",
+    type: "instant",
+    prizes: "Daily Instant Win: 4 \u00d7 Golden Ticket Experience Trip + 1,440 \u00d7 Wonka Factory Bundle Tote (ARV $55 Each) + Final Drawing: 1 More Trip \u2014 4 Days/3 Nights Las Vegas for Winner + up to 3 Guests, Airfare, 2 Hotel Rooms, 4 VIP Netflix House Tickets + $1,000 Check (ARV $9,000 Each; Total ARV $124,200; Claim Instant Wins in Same Session or Forfeited); 50 US + DC, 21+",
+    frequency: "Enter Daily",
+    ends: "2027-07-31",
+    url: "https://www.wonka.com/us/en/xp/golden-ticket/",
+    hot: true,
+    added: "2026-12-23",
+  },
+
+  {
+    id: 1024,
+    title: "Burger King \u201cSnoopy\u2019s Holiday Hangout\u201d Instant Win Game",
+    type: "instant",
+    prizes: "Daily Instant Deals: Free Whopper Jr., Hershey\u2019s Sundae Pie, Soft Serve, Cheeseburger, Drink or 4-Pc Nuggets, or 10\u201350 Royal Perks Crowns (Food Prizes Need $3 Pre-Tax Purchase at Redemption; Deals Expire Day After Loading); 48 Contiguous US + DC, 18+ (19 AL/NE; Free Royal Perks Membership Required)",
+    frequency: "Enter Daily",
+    ends: "2026-12-31",
+    url: "https://www.bk.com/campaigns/holidayhangout",
+    added: "2026-12-23",
+  },
 
   {
     id: 1009,
@@ -1065,6 +1100,153 @@ const SWEEPSTAKES: Listing[] = [
 // ---- Sweepstakes ----
 
   {
+    id: 1025,
+    title: "Topgolf Pepsi Target Challenge Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner: 2 Tickets to Super Bowl LXI on Feb 14, 2027 at SoFi Stadium + $5,000 Prepaid Card Toward Travel (Total ARV $10,000; Winner Arranges Own Travel; Free Online Entry, Up to 50 Entries Total); 50 US + DC, 18+",
+    frequency: "Enter Once",
+    ends: "2026-12-31",
+    url: "https://www.topgolf.com/pepsi",
+    hot: true,
+    added: "2026-12-23",
+  },
+
+  {
+    id: 1026,
+    title: "Jackpot Party \u201cShopping Spree\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "22 Winners (1 per Day): $2,000 Shopping-Spree Credit Each for Light & Wonder Boutique Catalogue (Total ARV $44,000; No Cash Value, Unused Credit Forfeited; Free Online Form, Up to 50 Entries/Day); 50 US + DC, 21+",
+    frequency: "Enter Daily",
+    ends: "2027-01-07",
+    url: "https://www.surveymonkey.com/r/JPSCxShoppingSpreeDec",
+    hot: true,
+    added: "2026-12-23",
+  },
+
+  {
+    id: 1027,
+    title: "Eddie Bauer Adventure Club \u201cRed Rocks and Roam\u201d Giveaway",
+    type: "sweepstakes",
+    prizes: "Grand: 7-Night Vacation for 4 at Club Wyndham Moab, UT + $2,000 Airline Credit + $1,000 Prepaid Mastercard + $1,000 Eddie Bauer Gift Card (ARV up to $9,000) + 12 Monthly $750 and 52 Weekly $250 Prepaid Cards (Total ARV $25,945; One Registration = 50 Entries, Free AMOE Available); 50 US + DC + Puerto Rico, 28+",
+    frequency: "Enter Once",
+    ends: "2027-01-12",
+    url: "https://getaways.eddiebaueradventureclub.com/redrockandroam",
+    hot: true,
+    added: "2026-12-23",
+  },
+
+  {
+    id: 1028,
+    title: "Coca-Cola 2027 DAYTONA 500 Flyaway Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner: 3-Day/2-Night Trip for 2 to DAYTONA 500 on Feb 21, 2027 \u2014 Airfare, Hotel, 2 Race Tickets, VIP Raceday Experience + Driver Meet-and-Greet, $500 Prepaid Card + $350 Transportation Gift Card (ARV $4,730); 50 US + DC, 18+ (Free Coca-Cola Account Required)",
+    frequency: "Enter Daily",
+    ends: "2026-12-31",
+    url: "https://coca-cola.com/us/en/offerings/partners/nascar",
+    hot: true,
+    added: "2026-12-23",
+  },
+
+  {
+    id: 1029,
+    title: "Regal Rewards \u201cFear of Superstitions Werwulf\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner: Trip for 2 to New Orleans \u2014 Flights, 3-Night 4-Star Hotel with Breakfast, Private Swamp Boat Tour, Horseback Trail Ride, After Dark Tour, Dinner + $250 Spending Money (ARV $4,975; Free Email Entry Available, See Official Rules); 50 US + DC Excl. RI, 18+ (19 AL/NE, 21 MS)",
+    frequency: "Enter Daily",
+    ends: "2027-01-07",
+    url: "https://rewards.regmovies.com/",
+    added: "2026-12-23",
+  },
+
+  {
+    id: 1030,
+    title: "Chillhouse \u201cThe Chill Jackpot\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "Final Entry Period: 5 Holiday Chill Grand Prizes \u2014 NYC Trip for 2 with Flights, Hotel, Chillhouse Soho Spa Service + Dinner (ARV $3,900 Each) + $500 Gift Cards (Receipt Upload or Free Mail-In Entry, 1 Entry per Entry Period); 50 US + DC, 18+",
+    frequency: "Enter Monthly",
+    ends: "2027-01-21",
+    url: "https://www.chillhouse.com/win",
+    added: "2026-12-23",
+  },
+
+  {
+    id: 1031,
+    title: "Palisades Tahoe Holiday Giveaway 2026",
+    type: "sweepstakes",
+    prizes: "10 Daily Winners (Total ARV $3,687): GoPro Mission 1 ($600), GoPro MAX2 ($500), Smith Goggles + 2 Lift Tickets ($465), Turtlebox Gen 2 Speaker ($430), North Face, AG1/Smartwool, Supergoop, Chomps, Kiehl\u2019s Yoga and Paramount+ Packages (Entries Do Not Carry Over \u2014 Enter Each Day); US + DC Excl. FL/NY/RI, 18+",
+    frequency: "Enter Daily",
+    ends: "2026-12-25",
+    url: "https://www.palisadestahoe.com/holiday-giveaway",
+    added: "2026-12-23",
+  },
+
+  {
+    id: 1032,
+    title: "Prudential \u201cRock the Championship\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "Grand: 2 Tickets to College Football Playoff National Championship in Las Vegas on Jan 25, 2027 + $1,000 Travel Check (ARV $3,200) + 20 Instant-Win Prudential Prize Packs (ARV $200 Each; One Entry = Drawing Entry + Instant Play); 50 US + DC, 18+",
+    frequency: "Enter Once",
+    ends: "2027-01-02",
+    url: "https://www.rockthechampionship.com/",
+    added: "2026-12-23",
+  },
+
+  {
+    id: 1033,
+    title: "BHG \u201cWinner Wonderland\u201d Giveaway 2026",
+    type: "sweepstakes",
+    prizes: "31 Daily Winners, 1 Prize per Day: Remaining Prizes Include Ninja CREAMi ($383.99), Apple AirPods Pro ($249), Beis Carry-On Set ($376), Shark Air Styler ($399.99) and $250 Amazon Gift Card on Dec 31; 50 US + DC, 18+",
+    frequency: "Enter Daily",
+    ends: "2026-12-31",
+    url: "https://www.bhg.com/sweepstakes/entry?sweepId=wonderland2026-eo",
+    added: "2026-12-23",
+  },
+
+  {
+    id: 1034,
+    title: "USCCA December 2026 Daily Giveaway",
+    type: "sweepstakes",
+    prizes: "Daily Drawings: At Least 1 Prize per Day, MSRP $500\u2013$1,900 Each (No Firearms/Ammo; Free AMOE Entry Form Linked \u2014 No Membership or Purchase Required); US + DC Excl. NY, 21+",
+    frequency: "Enter Daily",
+    ends: "2027-01-01",
+    url: "https://www.deltadefense.com/offers/no-purchase-necessary-giveaway-entry?tID=5cf58f09b8bf2&fID=623e04a9d1f8a",
+    added: "2026-12-23",
+  },
+
+  {
+    id: 1035,
+    title: "InstaSteam Cruise Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner: 7-Night Cruise for 2, Standard Interior Cabin, Cruise Fare + Mandatory Taxes/Port Fees Included (ARV $1,000; Airfare to Port, Gratuities and Excursions Not Included; Free Entry Is Mail-In Only per Official Rules, Max 20 Entries); 50 US + DC, 18+",
+    frequency: "Enter Once",
+    ends: "2027-01-31",
+    url: "https://www.instasteampod.com/lowes/",
+    added: "2026-12-23",
+  },
+
+  {
+    id: 1036,
+    title: "Michelob Ultra Slopeside 26-27 Sweepstakes",
+    type: "sweepstakes",
+    prizes: "Period 2 (Dec 1\u2013Feb 28): 10 Winners, Pair of Skis + Ski Suit Each (ARV $674 Each; Earlier Grand-Prize Period Ended Nov 30, Travel/Lodging Not Included); 50 US + DC, 21+",
+    frequency: "Enter Once",
+    ends: "2027-02-28",
+    url: "https://www.michelobultra.com/superioraccess/slopeside26",
+    added: "2026-12-23",
+  },
+
+  {
+    id: 1037,
+    title: "Focus Features 2026 \u201cIn Focus\u201d Prize Pack Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner: Prize Pack \u2014 Werwulf Hat + Blanket, Obsession 4K DVD + Signed Vinyl, Sense and Sensibility Candle/Book/Scarf, Uprising Hoodie, Girls Like Girls Bracelets + Necklace, Elsinore Crewneck (ERV $514; Redeem by Jan 6, 2027 or Forfeited); 48 Continental US + DC, 18+",
+    frequency: "Enter Once",
+    ends: "2026-12-31",
+    url: "https://www.focusfeatures.com/sweepstakes/2026-in-focus-prize-pack-sweepstakes",
+    added: "2026-12-23",
+  },
+
+  {
     id: 1012,
     title: "Philadelphia Eagles Super Bowl LXI Trip Sweepstakes",
     type: "sweepstakes",
@@ -1498,16 +1680,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-12-19",
   },
 
-  {
-    id: 974,
-    title: "Xero Shoes “5x $1,000 Giveaway” Sweepstakes",
-    type: "sweepstakes",
-    prizes: "5 Winners: $1,000 XeroShoes.com e-Gift Card Each (Total ARV $5,000); US, 18+ (Max 2 Entries: Email Signup + Optional Text Signup)",
-    frequency: "Enter Once",
-    ends: "2026-12-22",
-    url: "https://xeroshoes.com/pages/giveaway",
-    added: "2026-12-19",
-  },
 
   {
     id: 975,
@@ -1662,17 +1834,6 @@ const SWEEPSTAKES: Listing[] = [
     frequency: "Enter Weekly",
     ends: "2027-01-17",
     url: "https://tglgolf.com/engage/clear-shot-sweeps",
-    added: "2026-12-18",
-  },
-  {
-    id: 961,
-    title: "Ariat Insider \u201c12 Days of Ariat\u201d Sweepstakes",
-    type: "sweepstakes",
-    prizes: "12 Winners (1/Day): Grand Polaris Sportsman 600 Premium ATV (ARV $10,200) + Daily Prizes incl. Ariat Boots, $500 Shopping Spree, March Madness Tickets & YETI Gear; 50 US + DC, 18+ (Free Ariat Insider Account)",
-    frequency: "Enter Daily",
-    ends: "2026-12-22",
-    url: "https://www.ariat.com/12-days-of-ariat",
-    hot: true,
     added: "2026-12-18",
   },
   {
@@ -2903,16 +3064,6 @@ const SWEEPSTAKES: Listing[] = [
   },
 
 
-  {
-    id: 591,
-    title: "Eggland’s Best “Egg-citing Hallmark Holiday” Sweepstakes",
-    type: "sweepstakes",
-    prizes: "Grand: $5,000 Check + Holiday Package (ARV $5,113.74); 7x Weekly $250 Gift Card Package (ARV $363.74); 50 US + DC, 18+",
-    frequency: "Enter Daily",
-    ends: "2026-12-22",
-    url: "https://www.ebfamilysweeps.com/",
-    added: "2026-11-17",
-  },
 
   
 
@@ -3846,16 +3997,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-12-09",
   },
 
-  {
-    id: 838,
-    title: "G Adventures Holiday Holiday Giveaway",
-    type: "sweepstakes",
-    prizes: "1 Winner: Travel Voucher up to $4,999 Toward a Single G Adventures Tour Booking for 1–2 People (Max ARV $4,999; Book by Mar 31, 2027, Travel by Jul 31, 2027); USA + Select Countries, 18+ (Newsletter Signup Part of Entry Except CA)",
-    frequency: "Enter Once",
-    ends: "2026-12-22",
-    url: "https://www.gadventures.com/holiday-giveaway",
-    added: "2026-12-09",
-  },
 
   {
     id: 840,
@@ -4900,7 +5041,7 @@ export default function Home() {
         </section>
 
         <p style={{ color: "#94a3b8", fontSize: "0.8rem", marginTop: "40px", lineHeight: 1.6 }}>
-          Listings last verified December 22, 2026. Always check the official rules on
+          Listings last verified December 23, 2026. Always check the official rules on
           the sponsor&apos;s page before entering. Sweepstakes Central is not affiliated
           with the sponsors listed.
         </p>
