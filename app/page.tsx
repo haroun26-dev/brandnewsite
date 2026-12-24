@@ -17,12 +17,24 @@ interface Listing {
   added: string; // YYYY-MM-DD — NEW badge shows when added within the last 3 days
 }
 
-// Listings verified December 23, 2026. Update this list regularly —
+// Listings verified December 24, 2026. Update this list regularly —
 // remove ended sweepstakes and add new ones by editing this file and redeploying.
 const SWEEPSTAKES: Listing[] = [
-// Listings verified December 23, 2026. Update this list regularly —
+// Listings verified December 24, 2026. Update this list regularly —
 // remove ended sweepstakes and add new ones by editing this file and redeploying.
   // ---- Instant Win Games ----
+
+  {
+    id: 1038,
+    title: "Miller Lite Football 2026 Instant Win Game + Sweepstakes",
+    type: "instant",
+    prizes: "1,000 Instant Winners: $25 Venmo Payment Each + National Grand: Trip for 2 to a 2027/28 Regular-Season NFL Game \u2014 Airfare, 2 Hotel Nights, 2 Tickets + $250 Spending Money (ARV $3,067; Keyword Ticket Drawings Closed Nov 1 \u2014 Leave Keyword Blank for National Prizes); 50 US + DC Excl. ME, 21+",
+    frequency: "Enter Daily",
+    ends: "2027-01-03",
+    url: "https://www.millerlitefootball.com/",
+    hot: true,
+    added: "2026-12-24",
+  },
 
   {
     id: 1022,
@@ -408,18 +420,6 @@ const SWEEPSTAKES: Listing[] = [
   },
 
   {
-    id: 390,
-    title: "Wonka \u201cGolden Ticket\u201d Instant Win Game",
-    type: "instant",
-    prizes: "1 Golden Ticket Experience: 4-Day/3-Night Las Vegas Trip for Winner + Up to 3 Guests \u2014 Airfare, 2 Double Rooms, Ground Transport, 4 VIP Netflix House Tickets + $1,000 Check (ARV $9,000) + 1,440 Instant: Wonka Factory Bundle Tote Bags (ARV $55 Each; Total ARV $124,200); 50 US + DC, 21+",
-    frequency: "Enter Daily",
-    ends: "2027-07-31",
-    url: "https://www.wonka.com/us/en/xp/golden-ticket/",
-    hot: true,
-    added: "2026-11-04",
-  },
-
-  {
     id: 391,
     title: "Starbucks \u201cUncap, Scan & Win 2026\u201d Instant Win Game",
     type: "instant",
@@ -695,21 +695,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-11-15",
   },
 
-
-
-
-    {
-    id: 595,
-    title: "Hidden Valley Ranch “Holiday Dinner” Instant Win Game",
-    type: "instant",
-    prizes: "40 Winners: $500 Tango Digital Reward Each, Redeemable for a Grocery Retailer Gift Card (Total ARV $20,000); 50 US + DC, 18+ (1 Play/Day; 1 Prize/Person)",
-    frequency: "Enter Daily",
-    ends: "2026-12-23",
-    url: "https://www.hiddenvalley.com/holiday-dinner-game/",
-    hot: true,
-    added: "2026-11-18",
-  },
-
   {
     id: 596,
     title: "Kinder Joy “Find the Golden Toy” Instant Win Game",
@@ -827,17 +812,6 @@ const SWEEPSTAKES: Listing[] = [
     ends: "2027-03-31",
     url: "https://www.nutellaplaybook.com/",
     hot: true,
-    added: "2026-12-01",
-  },
-
-  {
-    id: 737,
-    title: "Burger King “Snoopy’s Holiday Hangout” Instant Win Game",
-    type: "instant",
-    prizes: "Daily Play: Free Food Item — Whopper Jr., Hershey’s Sundae Pie, Soft Serve, Cheeseburger, Any-Size Drink or 4-Pc Chicken Nuggets (with $3 Purchase) or 10–50 Royal Perks Crowns; 48 Contiguous US + DC, 18+ (19+ AL/NE), Royal Perks Members",
-    frequency: "Enter Daily",
-    ends: "2026-12-31",
-    url: "https://www.bk.com",
     added: "2026-12-01",
   },
 
@@ -1098,6 +1072,142 @@ const SWEEPSTAKES: Listing[] = [
 
 
 // ---- Sweepstakes ----
+
+  {
+    id: 1039,
+    title: "Hodge Twins #34 Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner: 2026 Ford Bronco ($69,749) + $10,000 Cash + One-Way Trip to Arkansas or Nevada to Pick Up Prize (Total ARV $81,749; Free Mail-In AMOE: 4x6 Postcard = 5,000 Entries, Limit 8 Postcards Postmarked by Jan 29 \u2014 See Official Rules); 48 Contiguous US Excl. NY/FL/AK/HI/DC, Age of Majority",
+    frequency: "Enter Once",
+    ends: "2027-01-29",
+    url: "https://www.officialhodgetwins.com",
+    hot: true,
+    added: "2026-12-24",
+  },
+
+  {
+    id: 1040,
+    title: "NBA Super Fan Challenge 2026 Sweepstakes",
+    type: "sweepstakes",
+    prizes: "5 Winners: 6-Day/5-Night Trip for 2 to NBA All-Star 2027 in Phoenix \u2014 Airfare, Hotel + Tickets to Select Events incl. All-Star Game (ARV $10,000 Each; Complete 3 Weekly NBA App Activities for 1 Entry/Week, Max 5 Entries incl. Optional Video Bonus; Free NBA ID Required); 50 US + DC + Canada Excl. Quebec, Age of Majority",
+    frequency: "Enter Weekly",
+    ends: "2027-01-17",
+    url: "https://www.nba.com/id",
+    hot: true,
+    added: "2026-12-24",
+  },
+
+  {
+    id: 1041,
+    title: "Best Buy Gamers Ultimate PlayStation Setup Sweepstakes",
+    type: "sweepstakes",
+    prizes: "100 Winners: Grand: PS5 Slim 1TB + Wolverine DualSense Controller, 27-in PlayStation QHD Monitor, PULSE Elevate Speakers + PULSE Elite Headset (ARV $1,454.95) + 24 \u00d7 PS5 Slim 1TB ($649.99 Each) + 75 \u00d7 Wolverine DualSense Controller ($84.99 Each; Total ARV $23,428.96; Free My Best Buy Account or Mail-In AMOE); 50 US + DC + Puerto Rico, 18+",
+    frequency: "Enter Daily",
+    ends: "2027-01-14",
+    url: "https://www.bestbuy.com/site/sweepstakes/playstation-sweepstakes/pcmcat1792422515711.c",
+    hot: true,
+    added: "2026-12-24",
+  },
+
+  {
+    id: 1042,
+    title: "DUA Brand Christmas & New Year Grand Giveaways",
+    type: "sweepstakes",
+    prizes: "161 Winners: 26 \u00d7 5g 24K Gold Bullion Bar (2/Day Through Dec 30) + 3 \u00d7 1-Ounce 24K Gold Bar (Entries Dec 31\u2013Jan 2) + 132 DUA Gift Cards Worth $12,000 Total ($500\u00d74, $250\u00d78, $100\u00d740, $50\u00d780; Register Free for 5 Entries + 1 Daily Login Entry, Gold Values Not Stated in Rules); US, 18+",
+    frequency: "Enter Daily",
+    ends: "2027-01-04",
+    url: "https://theduabrand.com/pages/how-to-enter-christmas-new-year-grand-giveaways",
+    hot: true,
+    added: "2026-12-24",
+  },
+
+  {
+    id: 1043,
+    title: "Lotto.com Hawaii Trip Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner: 6-Night Ocean View Stay for 2 at Four Seasons Resort Oahu at Ko Olina (ARV Approx. $10,000; Up to 50 Entries/Day Combined \u2014 Free Entry Form Linked on Official Page, No Ticket Purchase Needed; Travel Within 6 Months of Notification); Eligible States Only (Void NY), 21+ (Free Lotto.com Account Required)",
+    frequency: "Enter Daily",
+    ends: "2027-01-25",
+    url: "https://support.lotto.com/hc/en-us/articles/45806454167191-What-is-the-current-Lotto-com-Sweepstakes",
+    added: "2026-12-24",
+  },
+
+  {
+    id: 1044,
+    title: "Quick Hit Slots Gift Card Giveaway",
+    type: "sweepstakes",
+    prizes: "17 Daily Winners: $2,000 Digital Visa Gift Card Each (Total $34,000; One Winner per Daily Period Through Jan 7 at 2:59 AM CT; Free Daily In-Game Entry at Level 2+ or Free Online Registration Form in Official Rules); 50 US + DC, 21+ (Quick Hit Slots Player ID Required)",
+    frequency: "Enter Daily",
+    ends: "2027-01-07",
+    url: "https://quickhitslots.zendesk.com/hc/en-us/articles/44250402590743-Quick-Hit-Gift-Card-Sweepstakes-Official-Rules-December-2026-to-January-2027",
+    added: "2026-12-24",
+  },
+
+  {
+    id: 1045,
+    title: "Topgolf Block Party Challenge Presented by Cash App Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner: $5,000 to Winner's Cash App Account or by Check if Unable to Receive via Cash App (ARV $5,000; Free Online Entry Form \u2014 No Topgolf Visit or Purchase Needed, Max 50 Entries per Person Total); 50 US + DC, 18+",
+    frequency: "Enter Once",
+    ends: "2026-12-31",
+    url: "https://topgolf.com/us/promo/block-party-challenge-presented-by-cash-app/enter/",
+    added: "2026-12-24",
+  },
+
+  {
+    id: 1046,
+    title: "TCL CES 2027 TV Giveaway",
+    type: "sweepstakes",
+    prizes: "2 Winners: 65-in TCL QM8M TV (MSRP $2,999.99) + 65-in TCL QM6M TV (MSRP $1,299.99; Enter by Email Signup on Official CES Page by Jan 5 at 5:59 PM PT or Free Mail-In AMOE, Limit 1 Entry/Person); 50 US + DC, 18+",
+    frequency: "Enter Once",
+    ends: "2027-01-05",
+    url: "https://us.tcl.com/pages/ces",
+    added: "2026-12-24",
+  },
+
+  {
+    id: 1047,
+    title: "Logitech G Snap & Grab Open World Sweepstakes",
+    type: "sweepstakes",
+    prizes: "21 Winners: Grand: Custom PS5 + ASTRO A50 X Headset (ARV $1,049.98) + 20 \u00d7 ASTRO A20 X Headset ($179.99 Each; Total ARV $4,649.78; Post Photo of What You're Playing on Your Gaming Setup with #SnapAndGrab + #Sweepstakes Tagging @LogitechG, or Email Entry \u2014 See Official Rules); 50 US + DC, 18+",
+    frequency: "Enter Daily",
+    ends: "2027-01-10",
+    url: "https://gleam.io/t5hIu/snap-and-grab-open-world",
+    added: "2026-12-24",
+  },
+
+  {
+    id: 1048,
+    title: "Winloot $10,000 Cash Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner: $10,000 Cash by Check (Enter up to 3 Times/Day; Must Activate Confirmation Email to Be Eligible); US incl. DC + Canada/Australia/New Zealand/South Africa, 18+",
+    frequency: "Enter Daily",
+    ends: "2027-01-06",
+    url: "https://www.winlootsweepstakes.com/sweeps/$10kcash-sweeps-wlsweeps",
+    added: "2026-12-24",
+  },
+
+  {
+    id: 1049,
+    title: "Trolli 2026 Sour Sandworm Crawlers Sweepstakes",
+    type: "sweepstakes",
+    prizes: "2,200 Winners: Limited-Edition Bag of Trolli Sour Sandworm Crawlers Each (ARV $2.25 Each; Total ARV $4,950; Limit 1 Entry/Person, Type Form Manually \u2014 Autofill/Automated Entries Disqualified); 50 US + DC, 18+",
+    frequency: "Enter Once",
+    ends: "2026-12-31",
+    url: "https://airbaton.net/l/trollisweepstakes",
+    added: "2026-12-24",
+  },
+
+  {
+    id: 1050,
+    title: "Universal Pictures Focker In-Law Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner: $150 Sur La Table Gift Card + $200 Visa Gift Card for Groceries (ARV $350; Limit 1 Entry/Day, up to 31 Total); 50 US + DC, 18+",
+    frequency: "Enter Daily",
+    ends: "2027-01-22",
+    url: "https://cloud.email.universalpicturesathome.com/fockerinlaw_upheportal_sweeps_form",
+    added: "2026-12-24",
+  },
 
   {
     id: 1025,
@@ -1909,17 +2019,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-12-17",
   },
   {
-    id: 941,
-    title: "Topgolf x Pepsi \u201cTarget Challenge\u201d Sweepstakes",
-    type: "sweepstakes",
-    prizes: "1 Winner: Super Bowl LXI Package for 2 — 2 Tickets (Feb 14, 2027, SoFi Stadium) + $5,000 for Travel/Expenses (ARV $10,000); 50 US + DC, 18+ (Void PR/USVI/Territories)",
-    frequency: "Enter Daily",
-    ends: "2026-12-31",
-    url: "https://www.topgolf.com/pepsi",
-    hot: true,
-    added: "2026-12-17",
-  },
-  {
     id: 942,
     title: "COSEQUIN \u201cWestminster Dog Show\u201d Sweepstakes",
     type: "sweepstakes",
@@ -1927,16 +2026,6 @@ const SWEEPSTAKES: Listing[] = [
     frequency: "Enter Once",
     ends: "2027-01-04",
     url: "https://contact.mynutramaxlabs.com/champions-trust-2027",
-    added: "2026-12-17",
-  },
-  {
-    id: 943,
-    title: "Culver\u2019s \u201c12 Days of Culver\u2019s\u201d Sweepstakes",
-    type: "sweepstakes",
-    prizes: "60 Winners (5/Day): Culver\u2019s Holiday Sweater, Fuzzy Robe, Fry Beanie, Custard Pint Coolers, Camper Mug, Crewneck & More (Total ARV $1,542.75); Select States incl. NC, 18+ (19+ AL/NE)",
-    frequency: "Enter Daily",
-    ends: "2026-12-23",
-    url: "https://www.culvers.com/12-days-sweepstakes",
     added: "2026-12-17",
   },
   {
@@ -3065,30 +3154,6 @@ const SWEEPSTAKES: Listing[] = [
 
 
 
-  
-
-
-
-
-
-
-
-
-
-  {
-    id: 617,
-    title: "Jordan's Furniture “Winter Wishes” Sweepstakes",
-    type: "sweepstakes",
-    prizes: "Grand: $10,000 Jordan's Furniture Gift Card (ARV $10,000); CT, MA, ME, NH, NJ, NY, RI, VT, 18+ (Must Live Within a Jordan's Delivery Radius)",
-    frequency: "Enter Once",
-    ends: "2027-01-01",
-    url: "https://www.jordanssweeps.com",
-    hot: true,
-    added: "2026-11-19",
-  },
-
-
-
   {
     id: 622,
     title: "Hawaiian Bros “Trip to Hawaii” Sweepstakes",
@@ -3469,16 +3534,6 @@ const SWEEPSTAKES: Listing[] = [
     hot: true,
     added: "2026-11-29",
   },
-  {
-    id: 715,
-    title: "Beaches Resorts \u201cShelf to Shore\u201d Sweepstakes",
-    type: "sweepstakes",
-    prizes: "Grand: 4-Day/3-Night All-Inclusive Vacation for 2 Adults + 2 Children (15 and under) at Beaches Negril or Beaches Turks and Caicos \u2014 Airfare NOT Included (ARV $4,782); US + DC + Canada, 18+",
-    frequency: "Enter Once",
-    ends: "2026-12-25",
-    url: "https://www.beaches.com/shelf-to-shore-sweepstakes",
-    added: "2026-11-29",
-  },
 
 
   {
@@ -3524,16 +3579,6 @@ const SWEEPSTAKES: Listing[] = [
     url: "https://championwindow.com/contest",
     hot: true,
     added: "2026-11-30",
-  },
-  {
-    id: 726,
-    title: "BHG “Winner Wonderland” Giveaway 2026",
-    type: "sweepstakes",
-    prizes: "31 Daily Prizes (1/Day, Dec 1–31): PlayStation 5 Digital ($599), Robot Vacuum & Mop ($649.98), Oura Ring ($499), KitchenAid Mixer ($499), Apple Watch ($449), Kindle Paperwhite, Ninja CREAMi + More (Total ARV ~$7,900); 50 US + DC, 18+",
-    frequency: "Enter Daily",
-    ends: "2026-12-31",
-    url: "https://www.bhg.com/sweepstakes/entry?sweepId=wonderland2026-eo",
-    added: "2026-12-01",
   },
 
   {
@@ -3794,17 +3839,6 @@ const SWEEPSTAKES: Listing[] = [
     frequency: "Enter Once",
     ends: "2026-12-28",
     url: "https://app.viralsweep.com/sweeps/full/1d8b8e-241098?framed=1",
-    added: "2026-12-05",
-  },
-
-  {
-    id: 787,
-    title: "Michelob Ultra \u201cSlopeside 26\u201327\u201d Sweepstakes",
-    type: "sweepstakes",
-    prizes: "Entry Period 2 (Dec 1\u2013Feb 28; Period 1 Grand/First Prizes Closed Nov 30): 10 Winners: Pair of Skis + Ski Suit (ARV $674 Each); 50 US + DC, 21+ (Guests 21+); 1 Entry per Entry Period",
-    frequency: "Enter Once",
-    ends: "2027-02-28",
-    url: "https://www.michelobultra.com/superioraccess/slopeside26",
     added: "2026-12-05",
   },
 
@@ -4254,16 +4288,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-12-12",
   },
   {
-    id: 875,
-    title: "LIVE with Kelly and Mark \u201cHoliday Self-Care\u201d Sweepstakes",
-    type: "sweepstakes",
-    prizes: "Grand: $2,000 Check + 12-Month Hand & Stone Membership, Monthly Massage/Facial (ARV $3,079; Cash Substitute if Far from a Location); 50 US + DC, 18+ (Short Statement on Holiday Relaxation Required, Not Judged)",
-    frequency: "Enter Daily",
-    ends: "2026-12-23",
-    url: "https://livewithkellyandmark.com/uncategorized/holiday-self-care-inbox/",
-    added: "2026-12-12",
-  },
-  {
     id: 876,
     title: "Seaglass \u201cDry January\u201d Sweepstakes",
     type: "sweepstakes",
@@ -4668,16 +4692,6 @@ const SWEEPSTAKES: Listing[] = [
     url: "https://www.aboundcu.com/sweepstakesalternateentry",
     added: "2026-12-15",
   },
-  {
-    id: 923,
-    title: "Everyday Dose Holiday $10,000 Sweepstakes",
-    type: "sweepstakes",
-    prizes: "Grand: $10,000 Check (ARV $10,000; up to 15 Entries/Person); 50 US + DC, 18+ (19+ NE, 21+ MS; No Purchase Necessary, Free Mail-in AMOE Postmarked by Dec 30, 2026)",
-    frequency: "Enter Once",
-    ends: "2026-12-23",
-    url: "https://www.everydaydose.com/pages/everyday-dose-10-000-sweepstakes",
-    added: "2026-12-15",
-  },
 
 ];
 
@@ -5041,7 +5055,7 @@ export default function Home() {
         </section>
 
         <p style={{ color: "#94a3b8", fontSize: "0.8rem", marginTop: "40px", lineHeight: 1.6 }}>
-          Listings last verified December 23, 2026. Always check the official rules on
+          Listings last verified December 24, 2026. Always check the official rules on
           the sponsor&apos;s page before entering. Sweepstakes Central is not affiliated
           with the sponsors listed.
         </p>
