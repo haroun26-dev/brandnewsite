@@ -17,10 +17,10 @@ interface Listing {
   added: string; // YYYY-MM-DD — NEW badge shows when added within the last 3 days
 }
 
-// Listings verified December 25, 2026. Update this list regularly —
+// Listings verified December 26, 2026. Update this list regularly —
 // remove ended sweepstakes and add new ones by editing this file and redeploying.
 const SWEEPSTAKES: Listing[] = [
-// Listings verified December 25, 2026. Update this list regularly —
+// Listings verified December 26, 2026. Update this list regularly —
 // remove ended sweepstakes and add new ones by editing this file and redeploying.
   // ---- Instant Win Games ----
 
@@ -595,25 +595,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-11-10",
   },
 
-
-
-
-
-
-  
-
-
-  {
-    id: 495,
-    title: "Steamy Kitchen “$10 Amazon Gift Card Everyday Treats” Instant Win Game",
-    type: "instant",
-    prizes: "5 Winners: $10 Amazon Gift Cards Each (Total ARV $50); US + Canada, 18+ (Free Spin-to-Win Wheel; Daily Spin)",
-    frequency: "Enter Daily",
-    ends: "2026-12-25",
-    url: "https://steamykitchen.com/255727-10-amazon-gift-card-everyday-treats-instant-win-4.html",
-    added: "2026-11-11",
-  },
-
   {
     id: 509,
     title: "Steamy Kitchen “Cooking Essentials $10 Amazon Gift Card” Instant Win Game",
@@ -865,33 +846,6 @@ const SWEEPSTAKES: Listing[] = [
   },
 
   {
-    id: 754,
-    title: "Game Show Network \u201c25 Days of Christmas\u201d Instant Win Game",
-    type: "instant",
-    prizes: "250 Winners: 25 \u00d7 $100 Gift Cards, 25 \u00d7 $50 Gift Cards, 100 \u00d7 $25 Gift Cards + 100 \u00d7 Prevagen Extra Strength Capsules (ARV $59.95 Each) (Total ARV $12,245); 50 US + DC, Age of Majority (Limit 1 Prize/Person)",
-    frequency: "Enter Daily",
-    ends: "2026-12-25",
-    url: "https://www.gameshownetwork.com/25daysofchristmas",
-    added: "2026-12-03",
-  },
-
-
-
-
-
-  {
-    id: 777,
-    title: "LD \u201cEvery Day Counts\u201d Sweepstakes and Instant Win Game",
-    type: "instant",
-    prizes: "3,950 Instant Winners: 565 \u00d7 $50 Amazon E-Gift Cards + 565 \u00d7 $50 Starbucks E-Gift Cards + 565 \u00d7 $50 Walmart E-Gift Cards + 2,255 \u00d7 100 LD Reward Points (ARV $0.4488 Each) + 1 Grand Prize $10,000 Check; US + DC Excl. MA, MI, NY, NJ, VA, 21+ (LD Account; Free AMOE Link on Entry Page; Max 25 Plays)",
-    frequency: "Enter Daily",
-    ends: "2026-12-25",
-    url: "https://rewards.ldcigarettes.com/enter-and-win/every-day-counts",
-    hot: true,
-    added: "2026-12-05",
-  },
-
-  {
     id: 778,
     title: "Raising Cane\u2019s Caniac Elf on the Shelf Holiday Instant Win Game",
     type: "instant",
@@ -993,16 +947,6 @@ const SWEEPSTAKES: Listing[] = [
     hot: true,
     added: "2026-12-13",
   },
-  {
-    id: 880,
-    title: "Azzip Pizza \u201cAdvent Calendar\u201d Instant Win Game",
-    type: "instant",
-    prizes: "478 Prizes (Total ARV $2,694.50): Free Mozzarella Bites, Free Little Zip, $25 Azzip eGift Cards (Dec 11), $50 eGift Cards (Dec 20), $20 Promo Codes (Dec 23); IN + KY Only, 18+ (Free Creator Rewards Account; Prizes Are Day-of Only)",
-    frequency: "Enter Daily",
-    ends: "2026-12-25",
-    url: "https://play.azzippizza.com/advent",
-    added: "2026-12-13",
-  },
 
 
   {
@@ -1020,6 +964,189 @@ const SWEEPSTAKES: Listing[] = [
 
 
 // ---- Sweepstakes ----
+
+  {
+    id: 1065,
+    title: "Reel Chance Lake & Bay Boca Grande 21 + Chevy Silverado 2500 Giveaway",
+    type: "sweepstakes",
+    prizes: "1 Winner: 2024 Lake & Bay Boca Grande 21 Boat with Mercury 400R + Trailer ($110,000), 2024 Chevy Silverado 2500HD LTZ Crew Cab 4WD ($52,500) + Modifications ($17,500; Total ARV $180,000) or $100,000 Cash Alternative Paid Monthly Over 24 Months (Purchase Entries $1 = 1 Entry \u2014 Free Mail-In Postcard AMOE in Official Rules, Postmarked by Feb 10, 2027); US + Canada, 18+ / Age of Majority",
+    frequency: "Enter Once",
+    ends: "2027-02-10",
+    url: "https://reelchance.us/pages/lake-bay-chevy",
+    hot: true,
+    added: "2026-12-26",
+  },
+
+  {
+    id: 1066,
+    title: "TaxSlayer \u201cSlay Your Refund\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "15 Winners (1 per Entry Period): $3,804 Check Each (Total ARV $57,060; Limit 1 Entry per Person for Entire Period, Non-Winning Entries Carry Forward; No Purchase, Tax Filing or Account Needed, Mail-In AMOE Available); 50 US + DC, 18+",
+    frequency: "Enter Once",
+    ends: "2027-04-15",
+    url: "https://www.taxslayer.com/sweepstakes",
+    hot: true,
+    added: "2026-12-26",
+  },
+
+  {
+    id: 1067,
+    title: "College Avenue Student Loans $10K Scholarship Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner: $10,000 Cash by Check (Limit 1 Entry per Person for Entire Period; No Purchase, Payment or Financial Disclosure Necessary); 50 US + DC, 16+ and Enrolled in High School/Post-Secondary School or Parent/Legal Guardian of an Enrolled Student (Valid SSN Required)",
+    frequency: "Enter Once",
+    ends: "2027-05-31",
+    url: "https://www.collegeave.com/promotions/10k-sweepstakes",
+    hot: true,
+    added: "2026-12-26",
+  },
+
+  {
+    id: 1068,
+    title: "National Park Foundation \u201cShare the Experience\u201d Contest",
+    type: "sweepstakes",
+    prizes: "Judged Photo Contest, 17 Winners: Grand $10,000 Cash + 2-Night Historic Hotels of America Stay + 1-Year National Parks Pass and More; 4 Second $2,000 Cash + 2-Night Hotel + 1-Year Pass and More; 12 Third 1-Year National Parks Pass (Up to 50 Photo Submissions per Entrant, Photos Must Be Taken on Federal Lands/Waters); US, 18+",
+    frequency: "Enter Once",
+    ends: "2026-12-31",
+    url: "https://www.sharetheexperience.org/",
+    hot: true,
+    added: "2026-12-26",
+  },
+
+  {
+    id: 1069,
+    title: "White Claw \u201cBring Flavor Home for the Holidays\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "5 Winners: $1,500 Electronic Gift Card for Food Delivery/Service Fees Each, Alcohol Excluded (Total ARV $7,500; Free White Claw Shore Club Membership Required, Limit 1 Prize per Household); 50 US + DC, 21+",
+    frequency: "Enter Daily",
+    ends: "2026-12-31",
+    url: "https://www.whiteclaw.com/sweepstakes/wcholiday26",
+    hot: true,
+    added: "2026-12-26",
+  },
+
+  {
+    id: 1070,
+    title: "Dr Pepper Kroger Holiday Giveaway",
+    type: "sweepstakes",
+    prizes: "Up to 14 Winners: $2,300 Kroger Gift Card Each (Total ARV $32,200; Limit 1 Entry per Person per Day, No Purchase Necessary); AZ, CA, CO, GA, IL, IN, KY, MI, OH, TX and WI Only, 18+",
+    frequency: "Enter Daily",
+    ends: "2026-12-31",
+    url: "https://www.drpeppersweeps.com/holiday",
+    hot: true,
+    added: "2026-12-26",
+  },
+
+  {
+    id: 1071,
+    title: "Regal Rewards \u201cAction Adventure New York\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner: Trip for 2 to New York City \u2014 Roundtrip Flights, 3 Nights 4-Star Hotel with Daily Breakfast, Private 2-Hour Superhero-Inspired Stunts/Martial-Arts Masterclass, Aircraft and Space Museum + Skyscraper Experience Tickets, Fusion-Restaurant Dinner $100/Person (ARV $4,995; Up to 10 Entries/Day Combined \u2014 Free Email Entry in Official Rules, No Ticket Purchase Needed); 50 US + DC Excl. RI, 18+ (19 AL/NE, 21 MS)",
+    frequency: "Enter Daily",
+    ends: "2027-01-18",
+    url: "https://www.regmovies.com/promotions/action-adventure-new-york-sweepstakes-rules",
+    hot: true,
+    added: "2026-12-26",
+  },
+
+  {
+    id: 1072,
+    title: "Yuengling \u201cBring The Tailgate\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "Grand: $2,000 Game Day Your Way Visa Gift Card + Remaining January Prize Pack: Yuengling Kan Jam, Grill, Kanga Cooler, Beanie + 4 Coolies (ARV $168; Earlier Period Packs Already Drawn; Limit 1 Entry Total for Entire Period); AL, AR, CT, DE, FL, GA, IL, IN, IA, KS, KY, LA, MD, MA, MI, MO, NJ, NY, NC, OH, OK, PA, RI, SC, TN, TX, VA, WV, WI, MS + DC Only, 21+",
+    frequency: "Enter Once",
+    ends: "2027-02-15",
+    url: "https://www.yuengling.com/2026-tailgate-sweeps/",
+    added: "2026-12-26",
+  },
+
+  {
+    id: 1073,
+    title: "UEFA \u201cCreate The Perfect Match\u201d Game",
+    type: "sweepstakes",
+    prizes: "Remaining Drawings: 2 Tickets to a 2026/27 UEFA Champions League League Phase/Knockout Play-Off Match Chosen by PepsiCo, Return Economy Flights for Winner + Guest + 1 Hotel Night (ARV Not Stated; Match the Pairs to Enter, Limit 1 Entry Total, Free MyUEFA Account Required); Worldwide Excl. Russia, 18+",
+    frequency: "Enter Once",
+    ends: "2027-01-31",
+    url: "https://www.uefa.com/uefachampionsleague/campaign/pepsilays-theperfectmatch/",
+    added: "2026-12-26",
+  },
+
+  {
+    id: 1074,
+    title: "Bakers Narrows Lodge \u201cDeep Freeze Giveaway\u201d",
+    type: "sweepstakes",
+    prizes: "1 Winner: Deep Freeze Fishing Package for 4 in Manitoba \u2014 4 Nights Deluxe Private Log Cottage, One 8-Hour Guided Ice-Fishing Day on Lake Athapapuskow with Gear + Hot Breakfast Daily (ARV USD $1,630; Travel to Flin Flon, Fishing Licences and Other Meals Not Included, Trip Feb\u2013Mar 2027, Passport Required); 50 US + DC + Canada Excl. Quebec, 18+ / Age of Majority",
+    frequency: "Enter Once",
+    ends: "2027-01-04",
+    url: "https://bakersnarrowslodge.com/giveaway/",
+    added: "2026-12-26",
+  },
+
+  {
+    id: 1075,
+    title: "2026 Outback Steakhouse Spokesbooth Giveaway",
+    type: "sweepstakes",
+    prizes: "3 Winners: Grand $1,000 Outback Gift Cards (2 \u00d7 $500), First $500 Gift Card, Second $250 Gift Card (Limit 1 Entry per Person/Email, No Purchase or Video Required \u2014 Video Optional); US, 18+ (19 AL/NE)",
+    frequency: "Enter Once",
+    ends: "2026-12-28",
+    url: "https://www.outback.com/best-steaks-ever",
+    added: "2026-12-26",
+  },
+
+  {
+    id: 1076,
+    title: "Anglotopia \u201cThe Great British Book Giveaway\u201d",
+    type: "sweepstakes",
+    prizes: "1 Winner: Library of 25 British History/Culture Books (ARV About $700, No Cash Alternative; Bonus Entries Available; Entry Signs You Up for Anglotopia Daily Emails and Subscription Must Be Confirmed or Entry Does Not Count); US, 18+",
+    frequency: "Enter Once",
+    ends: "2027-02-15",
+    url: "https://anglotopia.net/anglophilia/anglophile-alert/great-british-book-giveaway-win-25-books/",
+    added: "2026-12-26",
+  },
+
+  {
+    id: 1077,
+    title: "INSP \u201cStash of Cash\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner: $500 Visa Gift Card (Limit 1 Entry per Person per Day, Online Entry Only); 50 US + DC, 18+, Physically Located in US at Entry",
+    frequency: "Enter Daily",
+    ends: "2027-02-01",
+    url: "https://www.insp.com/sweepstakes",
+    added: "2026-12-26",
+  },
+
+  {
+    id: 1078,
+    title: "Cisco \u201c12 Days of Learning\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "12 Winners: Voucher for One Cisco Associate-Level Certification Exam, 100% of Exam Fee (ARV Up to $300 Each, Up to $3,600 Total; Voucher Valid Until Jan 31, 2028); 18+, Excl. Quebec and Cuba/Iran/Syria/North Korea/Myanmar/Sudan",
+    frequency: "Enter Once",
+    ends: "2027-02-01",
+    url: "https://learnwith.cisco.com/12-days-of-learning-giveaway.html",
+    added: "2026-12-26",
+  },
+
+  {
+    id: 1079,
+    title: "Let's Get Posh \u201cI'm Dreaming of a Pink Christmas\u201d Giveaway",
+    type: "sweepstakes",
+    prizes: "1 Winner: Le Creuset Shell Pink Christmas Collection + $100 Williams Sonoma Gift Card (ARV $480 Total); US",
+    frequency: "Enter Daily",
+    ends: "2027-01-25",
+    url: "https://letsgetposh.com/giveaway/im-dreaming-of-a-pink-christmas-win-a-le-creuset-christmas-collection-100-gift-card/",
+    added: "2026-12-26",
+  },
+
+  {
+    id: 1080,
+    title: "Lake Louisa Holiday Sweepstakes 2026",
+    type: "sweepstakes",
+    prizes: "1 Winner: Two-Night Stay in CareFree Luxury Tent at Lake Louisa State Park, Clermont, FL (ARV $298, Lodging Only \u2014 Travel, Food and Park Admission Not Included; Reserve by Mar 1, 2027, Stay by Jan 5, 2028, Blackout Dates Apply; Limit 1 Free Entry per Person/Email per Day); 50 US + DC, 18+",
+    frequency: "Enter Daily",
+    ends: "2026-12-31",
+    url: "https://lakelouisastatepark.com/holiday-sweepstakes/",
+    added: "2026-12-26",
+  },
 
   {
     id: 1052,
@@ -1371,17 +1498,6 @@ const SWEEPSTAKES: Listing[] = [
     frequency: "Enter Monthly",
     ends: "2027-01-21",
     url: "https://www.chillhouse.com/win",
-    added: "2026-12-23",
-  },
-
-  {
-    id: 1031,
-    title: "Palisades Tahoe Holiday Giveaway 2026",
-    type: "sweepstakes",
-    prizes: "10 Daily Winners (Total ARV $3,687): GoPro Mission 1 ($600), GoPro MAX2 ($500), Smith Goggles + 2 Lift Tickets ($465), Turtlebox Gen 2 Speaker ($430), North Face, AG1/Smartwool, Supergoop, Chomps, Kiehl\u2019s Yoga and Paramount+ Packages (Entries Do Not Carry Over \u2014 Enter Each Day); US + DC Excl. FL/NY/RI, 18+",
-    frequency: "Enter Daily",
-    ends: "2026-12-25",
-    url: "https://www.palisadestahoe.com/holiday-giveaway",
     added: "2026-12-23",
   },
 
@@ -1840,41 +1956,6 @@ const SWEEPSTAKES: Listing[] = [
   },
 
   {
-    id: 972,
-    title: "Jersey Mike's “Pro Bowl Vote” Sweepstakes",
-    type: "sweepstakes",
-    prizes: "Grand: Trip for 2 to Super Bowl LXI, Inglewood, CA, Feb 14, 2027, Airfare, 3-Night Hotel, Taste of the NFL Tickets, Gift Bags + $750 Check (ARV $13,450); 50 US + DC, 18+ (Vote at Pro Bowl Site, Then Click Jersey Mike's Banner)",
-    frequency: "Enter Once",
-    ends: "2026-12-25",
-    url: "https://probowl.com/vote",
-    hot: true,
-    added: "2026-12-19",
-  },
-
-  {
-    id: 973,
-    title: "Mammoth Mountain “Woolly's Holiday Giveaway 2026” Sweepstakes",
-    type: "sweepstakes",
-    prizes: "10 Daily Winners: Turtlebox Speaker ($330), melin Pack + Lift Tickets ($525), Smartwool Sets ($560), GoPro Hero13 ($500), Salomon Snowboard Kit ($1,000) + More (Total ARV $5,315); 50 US + DC Excl. FL/NY/RI, 18+",
-    frequency: "Enter Daily",
-    ends: "2026-12-25",
-    url: "https://www.mammothmountain.com/holiday-giveaway",
-    added: "2026-12-19",
-  },
-
-
-  {
-    id: 975,
-    title: "Gear Patrol x Berghaus “$1,000 Gift Card” Sweepstakes",
-    type: "sweepstakes",
-    prizes: "Grand: $1,000 Berghaus Gift Card (ARV $1,000); US + DC, 18+",
-    frequency: "Enter Once",
-    ends: "2026-12-25",
-    url: "https://www.gearpatrol.com/outdoors/berghaus-1000-giveaway-is-your-introduction-to-britains-best-outdoor-brand/",
-    added: "2026-12-19",
-  },
-
-  {
     id: 976,
     title: "Avon “Your Year, Your Glow” Sweepstakes",
     type: "sweepstakes",
@@ -2174,16 +2255,6 @@ const SWEEPSTAKES: Listing[] = [
     url: "https://www.siriusxm.com/ellatour",
     added: "2026-12-17",
   },
-  {
-    id: 952,
-    title: "Green Mountain Coffee Roasters \u201c12 Days of Brucemas\u201d Holiday Sweepstakes",
-    type: "sweepstakes",
-    prizes: "12 Winners (1/Day): Keurig Brewer + Green Mountain K-Cup Pods, Owala Mug, Tote & Daily Prize Bundle (Total ARV $4,592); 50 US + DC, 18+ (Enter via @greenmtncoffee Instagram)",
-    frequency: "Enter Daily",
-    ends: "2026-12-25",
-    url: "https://www.keurig.com/hub/lifestyle/12-days-of-brucemas-holiday-sweepstakes",
-    added: "2026-12-17",
-  },
 
   {
     id: 925,
@@ -2467,19 +2538,6 @@ const SWEEPSTAKES: Listing[] = [
     ends: "2027-01-07",
     url: "https://redlinesociety.com/giveaways/rs61-twin-turbo-f150",
     hot: true,
-    added: "2026-10-22",
-  },
-
-
-
-  {
-    id: 257,
-    title: "Hallmark Channel \u201cVery Merry Giveaway\u201d Sweepstakes",
-    type: "sweepstakes",
-    prizes: "Grand: 8-Day/7-Night Collette Christmas Markets of Austria & Germany Tour for 2 + $1,000 Check (ARV $10,398) + 103 Daily Prizes (Holiday Prize Packs, Cricut Machines, Biltmore Getaways, Gift Cards, Prepaid Cards; ARV $19,764.34; Total ARV $30,162.34); 50 US + DC + PR, 21+",
-    frequency: "Enter Daily",
-    ends: "2026-12-25",
-    url: "https://verymerrygiveaway.hallmarkchannel.com",
     added: "2026-10-22",
   },
 
@@ -3470,16 +3528,6 @@ const SWEEPSTAKES: Listing[] = [
     url: "https://www.searsprotect.com/holiday-sweepstakes",
     added: "2026-11-27",
   },
-  {
-    id: 696,
-    title: "Beaches Resorts “Elf On The Shelf” Sweepstakes",
-    type: "sweepstakes",
-    prizes: "1 Winner: 4-Day/3-Night All-Inclusive Family Vacation for 2 Adults + 2 Children (15 & Under) at Beaches Negril or Beaches Turks and Caicos (ARV $4,782; Airfare Not Included); US + Canada, 18+",
-    frequency: "Enter Once",
-    ends: "2026-12-25",
-    url: "https://www.beaches.com/shelf-to-shore-sweepstakes",
-    added: "2026-11-27",
-  },
 
   {
     id: 706,
@@ -3754,17 +3802,6 @@ const SWEEPSTAKES: Listing[] = [
   },
 
   {
-    id: 773,
-    title: "Rejuvenation \u201cHoliday Home\u201d Sweepstakes",
-    type: "sweepstakes",
-    prizes: "1 Winner: $2,000 Rejuvenation Gift Card (ARV $2,000); 50 US + DC, 18+",
-    frequency: "Enter Once",
-    ends: "2026-12-25",
-    url: "https://www.rejuvenation.com/pages/holiday-home-sweepstakes-2026/",
-    added: "2026-12-04",
-  },
-
-  {
     id: 774,
     title: "Dickies \u201cBuilt For The Holidays\u201d Sweepstakes 2026",
     type: "sweepstakes",
@@ -3919,18 +3956,6 @@ const SWEEPSTAKES: Listing[] = [
 
 
   {
-    id: 813,
-    title: "DHL InMotion “Advent Calendar” Competition",
-    type: "sweepstakes",
-    prizes: "25 Winners Across 24 Daily Drawings: Formula 1 Fan Packs, Manchester United Fan Pack/Signed Shirt, Signed AC Milan Football, €100 ESL Shop Vouchers, Formula E + Le Mans Merch (Total ARV ~€1,604); Worldwide, 16+ (Answer Daily Question; Each Drawing Open 48 Hours)",
-    frequency: "Enter Daily",
-    ends: "2026-12-25",
-    url: "https://inmotion.dhl/en/advent-calendar",
-    added: "2026-12-07",
-  },
-
-
-  {
     id: 820,
     title: "Kwik Fill “Celebrate the Season” Giveaway",
     type: "sweepstakes",
@@ -3963,22 +3988,6 @@ const SWEEPSTAKES: Listing[] = [
     url: "https://www.amctheatres.com/one-final-game-sweepstakes",
     hot: true,
     added: "2026-12-08",
-  },
-
-
-
-
-
-  {
-    id: 829,
-    title: "Cash App “Bitcoin Draw” Sweepstakes",
-    type: "sweepstakes",
-    prizes: "Weekly Drawings: 1 × $5,000 in Bitcoin, 5 × $500 in Bitcoin + 250 × $20 in Bitcoin Per Week (Weekly Total ARV $12,500); US + DC Excl. NY, 18+, Eligible Cash App Account + Bitcoin Balance Required (Free AMOE Form; 1 Entry/Week)",
-    frequency: "Enter Weekly",
-    ends: "2026-12-25",
-    url: "https://docs.google.com/forms/d/e/1FAIpQLSffcYYTY0RCSNYLcX0j7AlFZksQJAjmXcP_qCBopDVYjkN-DQ/viewform",
-    hot: true,
-    added: "2026-12-09",
   },
 
 
@@ -4202,17 +4211,6 @@ const SWEEPSTAKES: Listing[] = [
     frequency: "Enter Once",
     ends: "2027-02-17",
     url: "https://cloud.e.rbauction.com/sms-contest",
-    hot: true,
-    added: "2026-12-12",
-  },
-  {
-    id: 868,
-    title: "OluKai 2026 Holiday Trip Giveaway",
-    type: "sweepstakes",
-    prizes: "Grand: 5-Day/4-Night Maui Trip for up to 8 \u2014 Grand Wailea (2 Rooms), up to 8 Round-Trip Economy Airfares + Footwear for 8 (ARV $18,000); 50 US + DC, 18+ (Free Entry Form; Mail-in AMOE Postmarked by Dec 19, 2026)",
-    frequency: "Enter Once",
-    ends: "2026-12-25",
-    url: "https://olukai.com/pages/wailea-holiday-trip-giveaway",
     hot: true,
     added: "2026-12-12",
   },
@@ -5023,7 +5021,7 @@ export default function Home() {
         </section>
 
         <p style={{ color: "#94a3b8", fontSize: "0.8rem", marginTop: "40px", lineHeight: 1.6 }}>
-          Listings last verified December 25, 2026. Always check the official rules on
+          Listings last verified December 26, 2026. Always check the official rules on
           the sponsor&apos;s page before entering. Sweepstakes Central is not affiliated
           with the sponsors listed.
         </p>
