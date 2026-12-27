@@ -17,10 +17,10 @@ interface Listing {
   added: string; // YYYY-MM-DD — NEW badge shows when added within the last 3 days
 }
 
-// Listings verified December 26, 2026. Update this list regularly —
+// Listings verified December 27, 2026. Update this list regularly —
 // remove ended sweepstakes and add new ones by editing this file and redeploying.
 const SWEEPSTAKES: Listing[] = [
-// Listings verified December 26, 2026. Update this list regularly —
+// Listings verified December 27, 2026. Update this list regularly —
 // remove ended sweepstakes and add new ones by editing this file and redeploying.
   // ---- Instant Win Games ----
 
@@ -833,17 +833,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-12-02",
   },
 
-  {
-    id: 753,
-    title: "Smoothie King \u201cHealthy Habits Holidays Giveaway Game\u201d Instant Win Game",
-    type: "instant",
-    prizes: "Grand: $25,000 Cash + Instant Reveal Prizes incl. 100,000 \u00d7 $2 Healthy Rewards, 75,000 Free Flat Breads ($5.99 Each), 50,000 Free 20 oz Holiday Smoothies ($6.89 Each), $2 Smoothie Bowl Rewards + Golden Tickets (Total ARV $1,493,250 per Official Rules); 50 US + DC, 18+ (Free Healthy Rewards Membership; Free AMOE Form + Mail-in Postcard)",
-    frequency: "Enter Daily",
-    ends: "2026-12-26",
-    url: "https://games.partech.com/direct/healthy-habit-holiday-amoe-step-1",
-    hot: true,
-    added: "2026-12-03",
-  },
 
   {
     id: 778,
@@ -964,6 +953,177 @@ const SWEEPSTAKES: Listing[] = [
 
 
 // ---- Sweepstakes ----
+
+  {
+    id: 1081,
+    title: "SITKA x Scout Campers Giveaway",
+    type: "sweepstakes",
+    prizes: "1 Winner: Scout Camper SITKA Edition ($55,000; Used Photoshoot Unit, Truck Not Included), $2,500 SITKA Gift Card, Gozney Tread Peak Bundle ($1,239), MKC Culinary Set ($1,325), $1,000 Method Wheels Gift Card + Dometic CFX5 75DZ Cooler ($1,350; Total ARV $62,414; Limit 1 Entry per Person); US Excl. RI/FL/NY, 18+",
+    frequency: "Enter Once",
+    ends: "2027-02-07",
+    url: "https://www.sitkagear.com/scout",
+    hot: true,
+    added: "2026-12-27",
+  },
+
+  {
+    id: 1082,
+    title: "Wild Bear Nature Center 2027 Toyota Land Cruiser Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner: Adventure-Ready Premium Package 2027 Toyota Land Cruiser (Approx. $75,000) or $50,000 Cash (Subject to $210,000 Minimum Donation Proceeds, Otherwise Reduced Cash Prize per Rules; Donation Entries or Free Mail-In AMOE); 18+ / Age of Majority, Excl. WA",
+    frequency: "Enter Once",
+    ends: "2027-02-25",
+    url: "https://www.tapkat.org/wild-bear-nature-center/r9j679",
+    hot: true,
+    added: "2026-12-27",
+  },
+
+  {
+    id: 1083,
+    title: "Big Bag Outdoors BB7 2026 Phoenix 920 Bass Boat Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner: 2026 Phoenix 920 Elite X Bass Boat (ARV $60,000) or $50,000 Cash/Check Option (Purchase, Email Signup or Mail-In Entries \u2014 Mail-In Worth 50 Entries, Postmarked by Jan 14, 2027; Limit 250,000 Entries per Person); USA + Canada, 18+ / Age of Majority",
+    frequency: "Enter Once",
+    ends: "2027-02-14",
+    url: "https://www.bigbagoutdoors.com",
+    hot: true,
+    added: "2026-12-27",
+  },
+
+  {
+    id: 1084,
+    title: "Dirt Dudes Project Ghost Giveaway",
+    type: "sweepstakes",
+    prizes: "1 Winner: 2026 Polaris Xpedition (ARV $30,000) + 2026 EQ Outdoors Trailer (ARV $10,000; Max Total ARV $40,000; 1 Entry per $5 Purchase or Free Mail-In Postcard, Max 1,000 Entries per Person, Mail Received by Mar 8, 2027); 48 Contiguous US + DC, 18+ / Age of Majority",
+    frequency: "Enter Once",
+    ends: "2027-02-28",
+    url: "https://dirtdudesutv.com/pages/giveaway",
+    hot: true,
+    added: "2026-12-27",
+  },
+
+  {
+    id: 1085,
+    title: "Microsoft Rewards Super Bowl LXI Getaway Sweepstakes",
+    type: "sweepstakes",
+    prizes: "2 Winners: 2 Tickets to Super Bowl LXI (Feb 14, 2027, SoFi Stadium) + $5,000 Prepaid Card Each (ARV $15,900 Each, $31,800 Total; Travel/Lodging Not Included Beyond Card; Redeem Rewards Points or Free Mail-In Card for 25 Entries; Free Microsoft Rewards Membership Required); 50 US + DC + Puerto Rico, Age of Majority",
+    frequency: "Enter Once",
+    ends: "2026-12-31",
+    url: "https://www.microsoft.com/rewards",
+    hot: true,
+    added: "2026-12-27",
+  },
+
+  {
+    id: 1086,
+    title: "Kraft \u201cSingle Greatest Cheeseburger Call\u201d Sweepstakes 2026",
+    type: "sweepstakes",
+    prizes: "Grand: 4-Day/3-Night Trip for 2 to Super Bowl LXI (Feb 14, 2027, Inglewood, CA) \u2014 Airfare, 3 Hotel Nights, 2 Tickets + $1,000 Check (ARV $11,150); First: Lifetime Kraft Singles as $3,000 Check; Second: $150 NFLShop.com E-Gift Card (Limit 1 Entry per Week, Max 16; Free TasteVIP Account + Weekly Question Required); 50 US + DC, 18+",
+    frequency: "Enter Weekly",
+    ends: "2026-12-31",
+    url: "https://thesinglegreatestcall.com",
+    hot: true,
+    added: "2026-12-27",
+  },
+
+  {
+    id: 1087,
+    title: "French Bee Airlines \u201c10 Amour Years\u201d Dream Trip Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner: Choice of Paris or Tahiti Trip for 2 \u2014 Round-Trip Premium Cabin Tickets (ARV up to $5,000), 4 Nights 4-Star Hotel (ARV up to $2,300) + Ground Transport (ARV up to $500; Total ARV up to $7,800; Limit 1 Entry Total, Mobile Verification Required, Valid US Passport Required to Win); 50 US + DC, 18+ (19+ AL/NE, 21+ MS)",
+    frequency: "Enter Once",
+    ends: "2027-01-07",
+    url: "https://frenchbee10amouryears.brandmoverscf.com",
+    added: "2026-12-27",
+  },
+
+  {
+    id: 1088,
+    title: "Visit Myrtle Beach \u201cMake Your Myrtle Moment\u201d NC State Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner: 5-Day/4-Night Oceanfront Myrtle Beach Stay for 2, 2 Tickets to Two Attractions/Theaters, $100 Food Credit + 4 Tickets to NC State Men\u2019s Basketball Non-Conference Game (ARV $3,500\u2013$4,000; Transportation Not Included; Limit 1 Entry per Person/Email); 50 US + DC, 25+",
+    frequency: "Enter Once",
+    ends: "2027-02-27",
+    url: "https://www.visitmyrtlebeach.com/plan/contests/ncstate-wolfpack",
+    added: "2026-12-27",
+  },
+
+  {
+    id: 1089,
+    title: "Kretschmar and Jewel \u201cFree Groceries for a Year\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "2 Winners: $6,000 in Jewel Gift Cards Each (Total Value $12,000; Limit 1 Entry per Person per Day); IL/IN/IA/WI Only, 18+",
+    frequency: "Enter Daily",
+    ends: "2027-01-19",
+    url: "https://www.atjewelosco.com/kretschmar",
+    added: "2026-12-27",
+  },
+
+  {
+    id: 1090,
+    title: "Korbel Rodeo Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner: 4 Tickets to a Houston Rodeo Show in March 2027 with Sponsor-Selected Airfare, Lodging + Local Transportation (ARV $3,000; Limit 1 Entry per Person per Day); 50 US + DC Excl. MD, 21+",
+    frequency: "Enter Daily",
+    ends: "2027-01-31",
+    url: "https://freixenetmionettosweeps.com/rodeo",
+    added: "2026-12-27",
+  },
+
+  {
+    id: 1091,
+    title: "Modelo \u201cHere for the Holidays\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "20 Winners: $500 Sponsor-Specified Gift Card Each (Total ARV $10,000; Limit 1 Entry per Person per Day); 21+ in AK/AL/AZ/CA/CO/GA/HI/ID/LA/MT/NV/NM/NC/OR/SC/TN/TX/UT/WA/WY Only",
+    frequency: "Enter Daily",
+    ends: "2027-03-31",
+    url: "https://cbisweeps.com/herefortheholidays",
+    added: "2026-12-27",
+  },
+
+  {
+    id: 1092,
+    title: "NASCAR Fan Rewards 2027 DAYTONA 500 Race Weekend Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner: 4-Day/3-Night Trip for 2 to 2027 DAYTONA 500 Race Weekend (Feb 19\u201322, 2027) \u2014 Airfare, Hotel + Harley J\u2019s Access (ARV $4,032.78; Enter with Fan Rewards Points or Free Mail-In, 3 Entries per Mailed Entry); 50 US + DC + Canada Excl. Quebec, 18+ / Age of Majority",
+    frequency: "Enter Once",
+    ends: "2026-12-31",
+    url: "https://rewards.nascar.com",
+    added: "2026-12-27",
+  },
+
+  {
+    id: 1093,
+    title: "NYX Professional Makeup \u201cHoliday\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "10 Winners: NYX Holiday Kit \u2014 Advent Calendar, Eyeliner Trio, Blush/Highlighter Duo + Brow Kit (ARV $176 Each, Total $1,760; Registered nyxcosmetics.com Account Required); 50 US + DC Excl. Puerto Rico, 18+ / Age of Majority",
+    frequency: "Enter Once",
+    ends: "2026-12-31",
+    url: "https://www.nyxcosmetics.com/holiday-kit-sweepstakes.html",
+    added: "2026-12-27",
+  },
+
+  {
+    id: 1094,
+    title: "Eddie Bauer 2026 Winter Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner: $1,500 Digital eddiebauer.com Gift Card (ARV $1,500; Up to 3 Entries via Email/SMS/Order Methods; Not Open to Current Eddie Bauer Email Subscribers per Rules); 50 US + DC Excl. RI/Territories, 18+",
+    frequency: "Enter Once",
+    ends: "2027-01-10",
+    url: "https://www.eddiebauer.com/pages/2026-winter-sweepstakes",
+    added: "2026-12-27",
+  },
+
+  {
+    id: 1095,
+    title: "Yamaha Home Audio Holiday 2026 Sweepstakes",
+    type: "sweepstakes",
+    prizes: "5 Winners: Yamaha R200ABL Hi-Fi Stereo Receiver (ARV $299.95 Each, Total $1,499.75; Free Yamaha Music ID Membership, Valid Gov ID + US Tax ID Required); 50 US + DC, 18+",
+    frequency: "Enter Once",
+    ends: "2026-12-31",
+    url: "https://usa.yamaha.com/audio/home-audio/explore/audioholics-sweepstakes/index.html",
+    added: "2026-12-27",
+  },
 
   {
     id: 1065,
@@ -1774,16 +1934,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-12-21",
   },
 
-  {
-    id: 1008,
-    title: "Kraft \u201cBlue Box Pictures Cheese Powder\u201d Giveaway",
-    type: "sweepstakes",
-    prizes: "500 Winners: 1 Box Kraft Mac & Cheese + 1 Packet Kraft Mac & Cheese Cheese Powder (ARV $5 Each); 50 US + DC, 18+",
-    frequency: "Enter Once",
-    ends: "2026-12-26",
-    url: "https://www.kraftheinz.com/kraft-mac-and-cheese/cheesepowdersweepstakes",
-    added: "2026-12-21",
-  },
 
   {
     id: 991,
@@ -2225,17 +2375,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-12-17",
   },
   {
-    id: 949,
-    title: "Ulta Beauty \u201cMagic Starts With You\u201d Sweepstakes",
-    type: "sweepstakes",
-    prizes: "1 Grand Winner: 2-Night Trip for 2 to Ulta Beauty World 2027 in Anaheim, CA — Airfare, Hotel, Event Tickets, Swag Bag, $500 Mastercard Prepaid Card + $4,000 Tax Check (ARV $14,950); 50 US + DC, Age of Majority (Ulta Rewards Member)",
-    frequency: "Enter Once",
-    ends: "2026-12-26",
-    url: "https://themagicstartswithyou.com",
-    hot: true,
-    added: "2026-12-17",
-  },
-  {
     id: 950,
     title: "SiriusXM Fall Out Boy Contest",
     type: "sweepstakes",
@@ -2315,28 +2454,6 @@ const SWEEPSTAKES: Listing[] = [
     frequency: "Enter Once",
     ends: "2027-01-31",
     url: "https://aubhelpsyousleep.com/",
-    hot: true,
-    added: "2026-12-16",
-  },
-  {
-    id: 936,
-    title: "JSX \u201c12 Days of Winter\u201d Sweepstakes",
-    type: "sweepstakes",
-    prizes: "12 Winners: Daily Prizes up to Roundtrip JSX Flights to Cabo for 2 + 6 Nights at Nobu Hotel Los Cabos ($5,000; Total ARV $19,547.94); US, 21+ (Void FL, NY, RI)",
-    frequency: "Enter Daily",
-    ends: "2026-12-26",
-    url: "https://app.viralsweep.com/sweeps/full/b9b139-244712",
-    hot: true,
-    added: "2026-12-16",
-  },
-  {
-    id: 938,
-    title: "Soda City Sells \u201c$10,000 for a Subscriber\u201d Cash Giveaway",
-    type: "sweepstakes",
-    prizes: "1 Winner: $10,000 Cash (ARV $10,000); US, 18+",
-    frequency: "Enter Once",
-    ends: "2026-12-26",
-    url: "https://sweepwidget.com/c/104207-dp2u8gix",
     hot: true,
     added: "2026-12-16",
   },
@@ -5021,7 +5138,7 @@ export default function Home() {
         </section>
 
         <p style={{ color: "#94a3b8", fontSize: "0.8rem", marginTop: "40px", lineHeight: 1.6 }}>
-          Listings last verified December 26, 2026. Always check the official rules on
+          Listings last verified December 27, 2026. Always check the official rules on
           the sponsor&apos;s page before entering. Sweepstakes Central is not affiliated
           with the sponsors listed.
         </p>
