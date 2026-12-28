@@ -17,10 +17,10 @@ interface Listing {
   added: string; // YYYY-MM-DD — NEW badge shows when added within the last 3 days
 }
 
-// Listings verified December 27, 2026. Update this list regularly —
+// Listings verified December 28, 2026. Update this list regularly —
 // remove ended sweepstakes and add new ones by editing this file and redeploying.
 const SWEEPSTAKES: Listing[] = [
-// Listings verified December 27, 2026. Update this list regularly —
+// Listings verified December 28, 2026. Update this list regularly —
 // remove ended sweepstakes and add new ones by editing this file and redeploying.
   // ---- Instant Win Games ----
 
@@ -439,17 +439,6 @@ const SWEEPSTAKES: Listing[] = [
     frequency: "Enter Daily",
     ends: "2027-01-01",
     url: "https://poppishirleyvibes.com",
-    added: "2026-11-04",
-  },
-
-  {
-    id: 393,
-    title: "Frito-Lay \u201cHappy Holi-Lays\u201d Instant Win Game",
-    type: "instant",
-    prizes: "1,297 Instant Prizes: 439 Glass Chip Bowls ($30), 439 Wood Chip Bowls ($80), 171 Sweaters ($75), 170 Charcuterie Sets ($100), 48 Lay\u2019s \u00d7 Le Creuset Casseroles ($355), 15 Multicookers ($350), 15 Tile Word Game Sets ($226; Total ARV $103,795; Limit 3 Prizes/Person); 50 US + DC, 18+ (19+ AL, NE; Scan Participating Lay\u2019s Bag or Free Daily Code, No Purchase Needed)",
-    frequency: "Enter Daily",
-    ends: "2026-12-27",
-    url: "https://happyholi-lays.com",
     added: "2026-11-04",
   },
 
@@ -953,6 +942,181 @@ const SWEEPSTAKES: Listing[] = [
 
 
 // ---- Sweepstakes ----
+
+  {
+    id: 1096,
+    title: "Robinhood \u201cMillion Dollar Drop\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "Grand: $1,000,000, 10 Winners: $100,000 Each, 10,000 Winners: $100 Each ($3,000,000 Total Pool; Free AMOE Essay = 100 Entries per Unique Original Non-AI Essay, 500\u20135,000 Characters, Repeat with New Essays up to 100,000 Entries per Entry Period); 50 US + DC + AS/GU/MP/PR/VI, 18+",
+    frequency: "Enter Daily",
+    ends: "2027-01-18",
+    url: "https://milliondollardrop.com",
+    hot: true,
+    added: "2026-12-28",
+  },
+
+  {
+    id: 1097,
+    title: "Klapped Kustoms \u201cKK07\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner: 2024 GMC 3500 (ARV $65,000) + $10,000 Cash Check (Total ARV $75,000; Free AMOE Once per Calendar Day, 100 Entries per Submission, 6,000-Entry Cap per Person); 48 Contiguous US + DC, 18+ (19 AL/NE, 21 MS), Canada Excl. Quebec Also Eligible per Rules",
+    frequency: "Enter Daily",
+    ends: "2027-01-08",
+    url: "https://klappedkustoms.com/pages/amoe",
+    hot: true,
+    added: "2026-12-28",
+  },
+
+  {
+    id: 1098,
+    title: "EV Auto Tesla Model 3 Giveaway Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner: 2022 Tesla Model 3 (ARV $35,000) or Cash Alternative Equal to One-Third of ARV, Plus up to $1,000 Delivery/Travel (Free Entry Once per 24 Hours); US Excl. RI, MN, FL and NY, 18+ / Age of Majority",
+    frequency: "Enter Daily",
+    ends: "2027-02-15",
+    url: "https://www.evmerch.com/pages/fmoe",
+    hot: true,
+    added: "2026-12-28",
+  },
+
+  {
+    id: 1099,
+    title: "Pork Rind Appreciation Day \u201cIt\u2019s Crunch Time 2027\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Grand: 12-Month Supply of Southern Recipe Small Batch Pork Rinds (ARV $395.28) + Choice of Championship-Game Trip for 2 to Atlanta Feb 13, 2028 \u2014 Airfare, 3 Nights Hotel, Ground Transport (Total ARV $39,170.03) or $10,000 Cash (Total ARV $10,395.28; 1 Initial + Social Entries + 1 Bonus per 24 Hours, Max 68); 45 Contiguous US States + DC Excl. FL, NY and RI, 21+",
+    frequency: "Enter Daily",
+    ends: "2027-02-14",
+    url: "https://www.porkrinds.com/pages/porkrindappreciationday",
+    hot: true,
+    added: "2026-12-28",
+  },
+
+  {
+    id: 1100,
+    title: "BikersWin \u201cWin a Motorcycle\u201d Sweepstakes 2027",
+    type: "sweepstakes",
+    prizes: "1 Winner: New Motorcycle of Winner\u2019s Choice up to $20,000 (ARV Max $20,000, No Cash Alternative; Motorcycle License/Endorsement + Insurance Required to Take Delivery; Limit 1 Entry per Person for Entire Period); 50 US + DC, 18+ (19 AL/NE, 21 MS)",
+    frequency: "Enter Once",
+    ends: "2027-12-10",
+    url: "https://bikerswin.com",
+    hot: true,
+    added: "2026-12-28",
+  },
+
+  {
+    id: 1101,
+    title: "Ronbow Holiday Sweepstakes",
+    type: "sweepstakes",
+    prizes: "3 Winners: $10,000 Ronbow Store Credit Each (Total ARV $30,000; Limit 1 Entry per Person/Email for Entire Period, Ends Feb 28, 2027 or Third Drawing if Earlier); Alameda, Contra Costa, Marin, Monterey, Napa, San Benito, San Francisco, San Mateo, Santa Clara, Santa Cruz, Solano and Sonoma Counties, CA Only, 18+, Must Not Have Paid Ronbow for Products/Services",
+    frequency: "Enter Once",
+    ends: "2027-02-28",
+    url: "https://ronbow.com/holiday900",
+    hot: true,
+    added: "2026-12-28",
+  },
+
+  {
+    id: 1102,
+    title: "Bandero Tequila New England \u201cBandero $10k Giveaway\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner: $10,000 Cash (Limit 1 Entry per Person/Email); CT, ME, MA, NH, RI and VT Only, 21+",
+    frequency: "Enter Once",
+    ends: "2027-02-14",
+    url: "https://www.bandero.com/bandero-ne-sweepstakes",
+    hot: true,
+    added: "2026-12-28",
+  },
+
+  {
+    id: 1103,
+    title: "Aidan & Steve 12 Day Giveaway 2026/27",
+    type: "sweepstakes",
+    prizes: "$10,000 Prize Pool, Daily Drawings: PS5 Pro/GTA VI, Cash, Meta Ray-Ban Glasses, AirPods Pro, Nintendo Switch 2, iPad mini, MacBook Air, iPhone Duo and More + $1,500 Cash Grand Prize Drawn Jan 8, 2027 (Limit 1 Entry per Person, Counts for Remaining Daily Draws; Email + Mobile + Marketing-Text Consent Required); 18+ Where Permitted",
+    frequency: "Enter Once",
+    ends: "2027-01-07",
+    url: "https://the12daygiveaway.com",
+    hot: true,
+    added: "2026-12-28",
+  },
+
+  {
+    id: 1104,
+    title: "Titan Nutrition x Stamina Fitness \u201cNever Miss a Workout Again\u201d Giveaway",
+    type: "sweepstakes",
+    prizes: "1 Winner: Stamina X Air Bike, X Fortress Power Tower, Two 50 lb Versa-Bell Adjustable Dumbbells, 36 lb Adjustable Kettlebell, Flat Bench, EVORoller Foam Roller + 1 Year of Titan Supplements and Shaker (ARV $6,035.39; Limit 1 Free Entry per Person); US Excl. NY, FL and RI, 18+",
+    frequency: "Enter Once",
+    ends: "2027-01-31",
+    url: "https://titannutrition.net/pages/stamina-giveaway",
+    added: "2026-12-28",
+  },
+
+  {
+    id: 1105,
+    title: "Collectr x TAG Holiday Giveaway",
+    type: "sweepstakes",
+    prizes: "1 Winner: 2026 Pokemon 30th Celebration Mew G/RGB Rare English Card, TAG 10 GEM MINT Score 971 (ARV $6,000; Limit 1 Entry per Person, Follow Both Instagram Accounts + Tag 3 Users + Submit Form); 50 US + DC Excl. NY and FL, Canada Excl. Quebec, 18+ / Age of Majority",
+    frequency: "Enter Once",
+    ends: "2026-12-31",
+    url: "https://taggrading.com/enter",
+    added: "2026-12-28",
+  },
+
+  {
+    id: 1106,
+    title: "Bloom \u201cTreat Yourself\u201d Sweepstakes 2026",
+    type: "sweepstakes",
+    prizes: "1 Winner: $5,000 in Visa Gift Cards (ARV $5,000; Single Online Entry, Multiple Emails/Identities Barred); 50 US Excl. RI + DC, 18+",
+    frequency: "Enter Once",
+    ends: "2026-12-31",
+    url: "https://bloomnu.com/pages/treat-yourself-sweepstakes",
+    added: "2026-12-28",
+  },
+
+  {
+    id: 1107,
+    title: "House of Known Golden Ticket Sweepstakes",
+    type: "sweepstakes",
+    prizes: "5 Grand: 2 Hilary Duff Tour Tickets, Round-Trip Airfare, 1-Night Hotel, Ground Transportation/$100 Rideshare Voucher + Meet & Greet in US Concert City of Choice (ARV $1,450 Each), 12 Runner-Up: Home Fragrance Starter Kit (ARV $57.96 Each; Total ARV $7,945.52; Limit 1 Entry per Entrant); 50 US + DC, 18+",
+    frequency: "Enter Once",
+    ends: "2027-01-25",
+    url: "https://houseofknown.com/pages/golden-ticket",
+    added: "2026-12-28",
+  },
+
+  {
+    id: 1108,
+    title: "2027 AQS Quilters Grand Giveaway \u2014 Daytona Beach",
+    type: "sweepstakes",
+    prizes: "1 Winner: AQS Eastern Caribbean Quilt Cruise Double-Occupancy Inside Cabin ($2,104) + WonderFil Thread Bundles + Quilters Select Bundle ($1,200) + Panasonic Cordless Iron ($94.95) (Total ARV $4,932.55; Limit 1 Entry per Household/Email); Contiguous US, 18+",
+    frequency: "Enter Once",
+    ends: "2027-02-13",
+    url: "https://www.americanquilter.com/giveaway/2027-aqs-quilters-grand-giveaway-daytona-beach/",
+    added: "2026-12-28",
+  },
+
+  {
+    id: 1109,
+    title: "Coral Gardeners \u201cTicket to Tahiti\u201d Golden Ticket Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner: Round-Trip Flights for 2 to Tahiti, Transfers to Mo\u2019orea, 7-Night Mo\u2019orea Stay in 2027 + 2 Coral-Gardening Tours/Workshops (ARV up to $10,000; One Free Entry, up to 5 Entries Total with Optional Coral Adoption); US Excl. FL, NY and RI, 18+",
+    frequency: "Enter Once",
+    ends: "2026-12-31",
+    url: "https://coralgardeners.org/pages/giveaway",
+    hot: true,
+    added: "2026-12-28",
+  },
+
+  {
+    id: 1110,
+    title: "Colgate \u201cOptic Obsessed Holiday Beauty Box\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "250 Winners: Colgate Optic Obsessed Holiday Beauty Box \u2014 Optic White Pro Series Toothpaste and Toothbrush, EltaMD UV Daily Tinted Trial, EltaMD UV Skin Recovery Green Tint, PCA SKIN Triple Exfoliation Peel Pads (ARV $155 Each, Total ARV $38,750; Limit 1 Entry per Person/Email); 48 Contiguous US + DC, 18+",
+    frequency: "Enter Once",
+    ends: "2027-01-06",
+    url: "https://www.colgateopticobsessed.com/",
+    added: "2026-12-28",
+  },
+
 
   {
     id: 1081,
@@ -1879,18 +2043,6 @@ const SWEEPSTAKES: Listing[] = [
   },
 
   {
-    id: 1003,
-    title: "K-LOVE \u201cChristmas Music Weekends\u201d Sweepstakes",
-    type: "sweepstakes",
-    prizes: "5 Winners (1 per Weekend Period; Final Period Dec 26\u201327): $5,000 Digital Visa Gift Card Each (Total ARV $25,000; Enter Hourly Christmas Code Heard on K-LOVE); 50 US + DC Excl. NY, 18+",
-    frequency: "Enter Weekly",
-    ends: "2026-12-27",
-    url: "https://www.klove.com/experiences/christmas-music-weekends",
-    hot: true,
-    added: "2026-12-21",
-  },
-
-  {
     id: 1004,
     title: "Kosmos \u201cStargazing Escape\u201d Sweepstakes",
     type: "sweepstakes",
@@ -1898,17 +2050,6 @@ const SWEEPSTAKES: Listing[] = [
     frequency: "Enter Once",
     ends: "2027-02-28",
     url: "https://kosmosresort.com/",
-    added: "2026-12-21",
-  },
-
-  {
-    id: 1005,
-    title: "Cariloha \u201cSanta Suite\u201d Giveaway",
-    type: "sweepstakes",
-    prizes: "1 Winner: Cariloha Classic Bedding Suite, Queen or King (ARV up to $4,000); US + DC Excl. RI, 18+",
-    frequency: "Enter Daily",
-    ends: "2026-12-27",
-    url: "https://cariloha.com/pages/santa-suite-giveaway",
     added: "2026-12-21",
   },
 
@@ -3500,17 +3641,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-11-23",
   },
 
-  {
-    id: 659,
-    title: "iHeartRadio “ALTer EGO” Flyaway Sweepstakes",
-    type: "sweepstakes",
-    prizes: "1 Winner: Trip for 4 to the 2027 iHeartRadio ALTer EGO Concert in Los Angeles — Round-Trip Airfare for 4, 2 Hotel Nights (2 Rooms), Ground Transport + 4 Concert Tickets (ARV $4,960); 50 US + DC, 18+ (Enter via iHeartRadio App or Participating Station Website)",
-    frequency: "Enter Daily",
-    ends: "2026-12-27",
-    url: "https://news.iheart.com/promotions/win-a-trip-to-our-2027-1934709/",
-    added: "2026-11-23",
-  },
-
 
 
   {
@@ -3589,17 +3719,6 @@ const SWEEPSTAKES: Listing[] = [
     frequency: "Enter Once",
     ends: "2027-01-31",
     url: "https://www.supercuts.com/holiday",
-    added: "2026-11-26",
-  },
-  {
-    id: 684,
-    title: "Regent Seven Seas Cruises & NBCU Today Show “Holiday House” Sweepstakes",
-    type: "sweepstakes",
-    prizes: "1 Winner + Guest: 10-Night Caribbean & Panama Cruise for 2 Aboard Seven Seas Prestige — Deluxe Veranda Suite, All-Inclusive, Sailing Nov 27–Dec 7, 2027 from Miami (ARV $20,698; Airfare Not Included); 50 US + DC, 18+",
-    frequency: "Enter Once",
-    ends: "2026-12-27",
-    url: "https://www.rssc.com/Holiday",
-    hot: true,
     added: "2026-11-26",
   },
   {
@@ -4332,17 +4451,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-12-12",
   },
   {
-    id: 869,
-    title: "Express Wash Concepts \u201cHoliday $10K Giveaway\u201d",
-    type: "sweepstakes",
-    prizes: "Grand: $10,000 Cash by Check/ACH; IN, MI, NC, OH, PA + VA Only, 18+ (Free Online Entry, No Purchase/Membership Needed)",
-    frequency: "Enter Once",
-    ends: "2026-12-27",
-    url: "https://go.expresswashconcepts.com/10k",
-    hot: true,
-    added: "2026-12-12",
-  },
-  {
     id: 871,
     title: "2027 Royal Rumble Flyaway Sweepstakes Presented by Cricket Wireless",
     type: "sweepstakes",
@@ -4733,16 +4841,6 @@ const SWEEPSTAKES: Listing[] = [
     frequency: "Enter Once",
     ends: "2026-12-29",
     url: "https://maverik.com/sweepstakes/index.html",
-    added: "2026-12-15",
-  },
-  {
-    id: 919,
-    title: "Flip It Factory FF#13 “Ashley” — Factory Five 1965 Cobra or $40,000 Cash",
-    type: "sweepstakes",
-    prizes: "Grand: Choice of Factory Five 1965 Cobra (ARV $60,000) OR $40,000 Cash Check; 50 US + DC, 18+ (No Purchase Necessary, Free AMOE 1/Day via Online Code Request + Mail-in Card)",
-    frequency: "Enter Daily",
-    ends: "2026-12-27",
-    url: "https://flipitfactory.com/pages/current-giveaway",
     added: "2026-12-15",
   },
   {
@@ -5138,7 +5236,7 @@ export default function Home() {
         </section>
 
         <p style={{ color: "#94a3b8", fontSize: "0.8rem", marginTop: "40px", lineHeight: 1.6 }}>
-          Listings last verified December 27, 2026. Always check the official rules on
+          Listings last verified December 28, 2026. Always check the official rules on
           the sponsor&apos;s page before entering. Sweepstakes Central is not affiliated
           with the sponsors listed.
         </p>
