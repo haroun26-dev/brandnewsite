@@ -17,10 +17,10 @@ interface Listing {
   added: string; // YYYY-MM-DD — NEW badge shows when added within the last 3 days
 }
 
-// Listings verified December 28, 2026. Update this list regularly —
+// Listings verified December 29, 2026. Update this list regularly —
 // remove ended sweepstakes and add new ones by editing this file and redeploying.
 const SWEEPSTAKES: Listing[] = [
-// Listings verified December 28, 2026. Update this list regularly —
+// Listings verified December 29, 2026. Update this list regularly —
 // remove ended sweepstakes and add new ones by editing this file and redeploying.
   // ---- Instant Win Games ----
 
@@ -944,6 +944,167 @@ const SWEEPSTAKES: Listing[] = [
 // ---- Sweepstakes ----
 
   {
+    id: 1111,
+    title: "The Humiovi \u201c$5,000 Holiday Giveaway\u201d",
+    type: "sweepstakes",
+    prizes: "30 Winners: Sterling Silver Jewelry Prizes (Total ARV $5,000; No Purchase Necessary \u2014 Enter via Follow + Like + Comment on Instagram/TikTok/Facebook, Plus Free Website Bonus Entry); US, 18+ (19 AL/NE, 21 MS)",
+    frequency: "Enter Once",
+    ends: "2027-01-01",
+    url: "https://humiovisedona.com/giveaway",
+    hot: true,
+    added: "2026-12-29",
+  },
+
+  {
+    id: 1112,
+    title: "The Points Guy \u201c1 Million Chase Ultimate Rewards Points\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner: 1,000,000 Chase Ultimate Rewards Points (ARV $15,000) + One-on-One Trip-Planning Session with Brian Kelly (ARV $1,000; Free Prizeo Entry = 2,500 Entries per Submission, Max 5,000 per Person, No Donation Necessary; Alternative Prize if No Eligible Chase Account); 50 US + DC, 18+",
+    frequency: "Enter Once",
+    ends: "2027-01-23",
+    url: "https://www.prizeo.com/campaigns/the-points-guy/tpg-1millionchase-2026",
+    hot: true,
+    added: "2026-12-29",
+  },
+
+  {
+    id: 1113,
+    title: "Charitybuzz \u201cWhat Would You Do With $10K?\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner: $10,000 Cash by Electronic Transfer (ARV $10,000; Free Prizeo Entry = 2,500 Entries per Submission, Max 5,000 per Person, No Donation Necessary); 13+ Worldwide Excl. Cuba, Iran, Iraq, North Korea, Myanmar, Sudan, Syria and Quebec (Under 18 Needs Parent/Guardian Permission)",
+    frequency: "Enter Once",
+    ends: "2027-01-25",
+    url: "https://www.prizeo.com/campaigns/charitybuzz/eif-10k-cash-2026",
+    hot: true,
+    added: "2026-12-29",
+  },
+
+  {
+    id: 1114,
+    title: "Alltroo \u201cRally for a Getaway to Universal Orlando Resort\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner: Universal Orlando Trip for 4 \u2014 6 Nights at Loews Portofino Bay Hotel, 4 \u00d7 5-Day Park-to-Park Tickets incl. Epic Universe + Volcano Bay Day, 4 \u00d7 2-Park Express Unlimited Passes, $500 Universal Gift Card + up to $2,000 Airfare Voucher (Total ARV $11,500; Free Mail-In Entry for 2,500 Entries, Must Be Received by Jan 29, 2027, No Donation Necessary); US + Canada, Age of Majority",
+    frequency: "Enter Once",
+    ends: "2027-01-22",
+    url: "https://alltroo.com/rally/getaway-53/",
+    hot: true,
+    added: "2026-12-29",
+  },
+
+  {
+    id: 1115,
+    title: "Road Ranger \u201cBig Game Ultimate Fan\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner: 2 Super Bowl LXI Tickets ($12,000), 3 Hotel Nights ($1,800), Pregame Experience ($1,000) + $5,000 Cash (Total ARV $19,800; Enter in Person via QR Code at Participating Illinois Road Ranger Locations or Rewards App, Limit 1 per Day); US, 21+ with Valid Photo ID",
+    frequency: "Enter Daily",
+    ends: "2027-01-13",
+    url: "https://roadrangerusa.com/sweepstakes",
+    hot: true,
+    added: "2026-12-29",
+  },
+
+  {
+    id: 1116,
+    title: "Wise Snacks \u201cBig Game Giveaway\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "10 Winners: PS5 Slim 1TB Console, EA Sports Madden NFL 27 for PS5, Turtle Beach Atlas 200 Headset + Insignia 55-Inch F50 4K Fire TV (ARV $1,129.96 Each, Total ARV $11,299.60; Limit 1 Entry per Person/Email); 48 Contiguous US + DC, 18+ (19 AL/NE, 21 MS)",
+    frequency: "Enter Once",
+    ends: "2027-02-14",
+    url: "https://www.wisegameday.com",
+    hot: true,
+    added: "2026-12-29",
+  },
+
+  {
+    id: 1117,
+    title: "American Campus \u201c$5,000 Austin Basketball Giveaway\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner: $5,000 Cash by Check (Limit 1 Entry per Person, Online/Text/Mail-In); 50 US + DC Excl. FL, NY and RI, 18+, Must Be Enrolled at UT Austin for 2026-2027 Academic Year",
+    frequency: "Enter Once",
+    ends: "2027-03-03",
+    url: "https://www.americancampus.com/ATX-Basketball-Giveaway-Entry",
+    added: "2026-12-29",
+  },
+
+  {
+    id: 1118,
+    title: "Crayola \u201cCreativity Launches the Future\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "10 Grand Winners: $500 in Crayola Art Supplies + Kennedy Space Center Visitor Complex Admission/VIP Experience Trip June 21-23, 2027 \u2014 Airfare, Ground Transport, Hotel + Meals near Merritt Island, FL (Total Value TBD in Rules; Limit 1 Entry per Person); US Excl. NY and FL, 18+, Must Be Elementary/Middle School Educator to Win",
+    frequency: "Enter Once",
+    ends: "2027-01-18",
+    url: "https://www.crayola.com/CreativityLaunchestheFuture",
+    added: "2026-12-29",
+  },
+
+  {
+    id: 1119,
+    title: "Cheez-It \u201cCouch Committee Free Cheez-It for a Year\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "18 Weekly Winners: 1 Year of Cheez-It Crackers \u2014 24 \u00d7 12.4 oz Boxes via 2 Online Codes (ARV $120 Each, Total ARV $2,160; Vote on Weekly Debate Topic, Limit 1 Entry per Weekly Period, No Period Starting Dec 24); 50 US + DC, 18+",
+    frequency: "Enter Weekly",
+    ends: "2027-01-27",
+    url: "https://www.cheezit.com/couchcommittee",
+    added: "2026-12-29",
+  },
+
+  {
+    id: 1120,
+    title: "Melissa\u2019s Produce \u201cWin a Year of Melissa\u2019s Coffee\u201d Giveaway",
+    type: "sweepstakes",
+    prizes: "1 Winner: 2-Pack of Melissa\u2019s Coffee (Two 10 oz Whole-Bean Bags) Delivered Monthly for 12 Months + Free Coffee Tasting Guide for Entrants (Marketing Email Consent Required); US, 18+",
+    frequency: "Enter Once",
+    ends: "2027-01-08",
+    url: "https://lp.constantcontactpages.com/sl/KhCwsga/wincoffee",
+    added: "2026-12-29",
+  },
+
+  {
+    id: 1121,
+    title: "Jam City \u201cWelcome to Hogwarts! Harry Potter: Hogwarts Mystery\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "Grand: Hogwarts House Mascot Soft Toys, Large Hedwig Soft Toy, Mini Hogwarts Trunk, Triwizard Light-Up Cup + 100 In-Game Energy (MSRP $170), 27 Runner-Up: 100 In-Game Energy Each (MSRP $8; Limit 1 Entry per Person); US Excl. RI + Canada Excl. Quebec, Age of Majority",
+    frequency: "Enter Once",
+    ends: "2027-01-01",
+    url: "https://jamcity.com/sweepstakes/harry-potter-hogwarts-mystery-welcome-to-hogwarts-sweepstakes/",
+    added: "2026-12-29",
+  },
+
+  {
+    id: 1122,
+    title: "Fetch Play \u201cFive Million Points\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "500 Winners: 10,000 Fetch Points Each (Total Value approx. $5,000; Enter via Fetch Play Game Task in Fetch App or Free Mail-In Postcard, Limit 3 Entries Total per Person, Max 2 via Task); US, 18+",
+    frequency: "Enter Once",
+    ends: "2027-01-04",
+    url: "https://help.fetch.com/hc/en-us/articles/58397699164819-FETCH-PLAY-FIVE-MILLION-POINTS-SWEEPSTAKES-Sweepstakes",
+    added: "2026-12-29",
+  },
+
+  {
+    id: 1123,
+    title: "BEHR \u201cRate & Win\u201d Sweepstakes 2026",
+    type: "sweepstakes",
+    prizes: "1 Winner: $1,000 The Home Depot eGift Card (ARV $1,000; Enter by Rating/Reviewing a BEHR Product or Free Alternate Entry Form, Limit 1 Entry per Person/Email); 50 US + DC, 18+",
+    frequency: "Enter Once",
+    ends: "2026-12-31",
+    url: "https://spr.ly/6002RcD54",
+    added: "2026-12-29",
+  },
+
+  {
+    id: 1124,
+    title: "Madison Creek Outfitters & Hari Mari \u201cHoliday Adventure Giveaway\u201d",
+    type: "sweepstakes",
+    prizes: "1 Winner: $1,000 Madison Creek Outfitters Gift Certificate + $1,000 Hari Mari Gift Certificate (Total ARV $2,000; Limit 1 Entry per Person/Email, Marketing Emails from Both Brands); US, 18+",
+    frequency: "Enter Once",
+    ends: "2027-01-15",
+    url: "https://madisoncreekoutfitters.com/pages/hari-mari-giveaway",
+    added: "2026-12-29",
+  },
+
+
+  {
     id: 1096,
     title: "Robinhood \u201cMillion Dollar Drop\u201d Sweepstakes",
     type: "sweepstakes",
@@ -1407,17 +1568,6 @@ const SWEEPSTAKES: Listing[] = [
   },
 
   {
-    id: 1075,
-    title: "2026 Outback Steakhouse Spokesbooth Giveaway",
-    type: "sweepstakes",
-    prizes: "3 Winners: Grand $1,000 Outback Gift Cards (2 \u00d7 $500), First $500 Gift Card, Second $250 Gift Card (Limit 1 Entry per Person/Email, No Purchase or Video Required \u2014 Video Optional); US, 18+ (19 AL/NE)",
-    frequency: "Enter Once",
-    ends: "2026-12-28",
-    url: "https://www.outback.com/best-steaks-ever",
-    added: "2026-12-26",
-  },
-
-  {
     id: 1076,
     title: "Anglotopia \u201cThe Great British Book Giveaway\u201d",
     type: "sweepstakes",
@@ -1594,17 +1744,6 @@ const SWEEPSTAKES: Listing[] = [
     frequency: "Enter Weekly",
     ends: "2027-01-10",
     url: "https://teamcoalition.org/sweepstakes/nfl/houston-texans-registration",
-    added: "2026-12-25",
-  },
-
-  {
-    id: 1063,
-    title: "Simon Teen \u201c25 Reads of December 2026\u201d Sweepstakes",
-    type: "sweepstakes",
-    prizes: "1 Winner: All 25 Reads of December YA Books + Books Are My Happy Place Reading Journal + Bookworm Pen Set (ARV $519.25; Limit 1 Entry per Person, Valid Email Required); 50 US + DC, 13+",
-    frequency: "Enter Once",
-    ends: "2026-12-28",
-    url: "https://simonteen.com/2026/12/22/25-reads-of-december-2026-sweepstakes/",
     added: "2026-12-25",
   },
 
@@ -4107,17 +4246,6 @@ const SWEEPSTAKES: Listing[] = [
   },
 
   {
-    id: 786,
-    title: "DUDE Wipes \u201cCleveland Browns Field Seat\u201d Sweepstakes",
-    type: "sweepstakes",
-    prizes: "5 Winners (1 per Game): 2 Field-Level Tickets in Front of Dawg Pound to a 2026 Cleveland Browns Home Game, Club Access + Complimentary Food/Beverage (ARV $2,000 per Game; Transport Not Included); 50 US, 21+",
-    frequency: "Enter Once",
-    ends: "2026-12-28",
-    url: "https://app.viralsweep.com/sweeps/full/1d8b8e-241098?framed=1",
-    added: "2026-12-05",
-  },
-
-  {
     id: 788,
     title: "We Are Teachers \u201cVery Merry Holiday Giveaway\u201d 2026",
     type: "sweepstakes",
@@ -5236,7 +5364,7 @@ export default function Home() {
         </section>
 
         <p style={{ color: "#94a3b8", fontSize: "0.8rem", marginTop: "40px", lineHeight: 1.6 }}>
-          Listings last verified December 28, 2026. Always check the official rules on
+          Listings last verified December 29, 2026. Always check the official rules on
           the sponsor&apos;s page before entering. Sweepstakes Central is not affiliated
           with the sponsors listed.
         </p>
