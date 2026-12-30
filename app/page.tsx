@@ -17,12 +17,23 @@ interface Listing {
   added: string; // YYYY-MM-DD — NEW badge shows when added within the last 3 days
 }
 
-// Listings verified December 29, 2026. Update this list regularly —
+// Listings verified December 30, 2026. Update this list regularly —
 // remove ended sweepstakes and add new ones by editing this file and redeploying.
 const SWEEPSTAKES: Listing[] = [
-// Listings verified December 29, 2026. Update this list regularly —
+// Listings verified December 30, 2026. Update this list regularly —
 // remove ended sweepstakes and add new ones by editing this file and redeploying.
   // ---- Instant Win Games ----
+
+  {
+    id: 1138,
+    title: "Steamy Kitchen \u201c$10 PayPal Christmas Day Special\u201d Instant Win Game",
+    type: "instant",
+    prizes: "5 Instant Winners: $10 PayPal Cash Each (Total $50; Spin the Prize Wheel Once Daily); US + Canada, 18+",
+    frequency: "Enter Daily",
+    ends: "2027-03-26",
+    url: "https://steamykitchen.com/256090-10-paypal-christmas-day-special-instant-win.html",
+    added: "2026-12-30",
+  },
 
   {
     id: 1051,
@@ -942,6 +953,156 @@ const SWEEPSTAKES: Listing[] = [
 
 
 // ---- Sweepstakes ----
+
+  {
+    id: 1125,
+    title: "Adventure Canada \u201cWin an Expedition to Greenland and Labrador\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner + Guest: Category 5 Superior Balcony Cabin for 2 Aboard Ocean Victory, Greenland & Wild Labrador Sailing Sept 26-Oct 10, 2027 \u2014 Charter Flight Toronto to Kangerlussuaq, Taxes/Fees, Jacket, Permits, Meals, Excursions + Basic Wi-Fi (ARV $40,295; Travel to Toronto / Return from St. John\u2019s Not Included; Limit 1 Entry per Person/Email); Worldwide Excl. Quebec, 18+",
+    frequency: "Enter Once",
+    ends: "2027-05-31",
+    url: "https://www.adventurecanada.com/registration/contest-enter-to-win-an-expedition-to-greenland-and-labrador",
+    hot: true,
+    added: "2026-12-30",
+  },
+
+  {
+    id: 1126,
+    title: "K-LOVE \u201c30 Day Challenge $2,027 Weekday Giveaway\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "20 Winners: $2,027 Digital Visa Gift Card Each, One Each Weekday Jan 4-29, 2027 (Total ARV $40,540; Limit 1 Entry per Person/Email, Winner Must Answer/Return Call Within 27 Minutes); US + DC Excl. NY and Territories, 18+",
+    frequency: "Enter Once",
+    ends: "2027-01-29",
+    url: "https://www.klove.com/faith/30-day-challenge",
+    hot: true,
+    added: "2026-12-30",
+  },
+
+  {
+    id: 1127,
+    title: "Bunkie Life \u201c2027 Epic Winter Contest\u201d",
+    type: "sweepstakes",
+    prizes: "1 Winner: Choice of Bunkie Life Bunkie Kit \u2014 Haven Ultra with Loft (ARV $16,995), Rockwood 199 (ARV $16,995) or Hideaway 199 (ARV $16,495; Delivery/Permits/Foundation/Roofing/Labor Not Included; 1 Base Entry = 50 Entry Points, Bonus Activities Earn More); 48 Contiguous US + DC and Canada Excl. Quebec, Age of Majority",
+    frequency: "Enter Once",
+    ends: "2027-01-30",
+    url: "https://contest.bunkielife.com/epic-winter-contest-2027",
+    hot: true,
+    added: "2026-12-30",
+  },
+
+  {
+    id: 1128,
+    title: "Crayola \u201cTeachers\u2019 Lounge Makeover\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "24 Grand Winners: $4,000 in Walmart Gift Cards + $1,000 in Crayola Art Tools Each, Plus Virtual Designer Consultation, Walmart Associate Volunteers + Makeover Reveal Box (Gift Cards Must Be Used for the Lounge Makeover); US, 18+, Must Be an Active Educator",
+    frequency: "Enter Once",
+    ends: "2027-01-31",
+    url: "https://crayola-walmart-sweepstakes.squarespace.com/",
+    hot: true,
+    added: "2026-12-30",
+  },
+
+  {
+    id: 1129,
+    title: "Taba\u00f1ero \u201cNational Hot Sauce Day\u201d Giveaway",
+    type: "sweepstakes",
+    prizes: "2,200 Mini Sampler Sets (4 Mini Bottles, ARV $10 Each) + 2 Merch Bundles (ARV $75 Each) + 1 Golden Ticket: 60 \u00d7 5 oz Bottles (Year of Hot Sauce) + Merch (ARV $500; Total Value $22,650; Drawings Jan 8, 15 and 22, Non-Winners Carry Forward); 48 Contiguous US + DC, 18+",
+    frequency: "Enter Once",
+    ends: "2027-01-22",
+    url: "https://tabanero.com/pages/national-hot-sauce-day",
+    hot: true,
+    added: "2026-12-30",
+  },
+
+  {
+    id: 1130,
+    title: "KING\u2019S HAWAIIAN \u201cBest Slider In Football\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "40 Grand Winners: $500 Check Each (Total $20,000) + Weekly Prizes incl. Swag Boxes, Slider Slicers, Cutting Boards, Eli Manning Signed Football/Jersey/Bullhorn + Battery Grill (Cumulative ARV of All Prizes $49,665; One Current-Video Entry per Day); 50 US + DC, 18+",
+    frequency: "Enter Daily",
+    ends: "2027-02-14",
+    url: "https://www.bestsliderinfootball.com",
+    hot: true,
+    added: "2026-12-30",
+  },
+
+  {
+    id: 1131,
+    title: "Expedia Cruises \u201cCaribbean Cruise for Two\u201d Sweepstakes 2027",
+    type: "sweepstakes",
+    prizes: "1 Winner: 7-Night Caribbean Cruise for 2 (Standard Outside Stateroom, Most Onboard Meals/Activities/Entertainment Included) + Roundtrip Economy Airfare for 2 (Estimated Value up to $5,000 incl. Taxes/Fees/Port Charges; Limit 1 Entry per Person, Newsletter Signup on Form); US incl. Puerto Rico, Canada incl. Quebec and Mexico, 21+",
+    frequency: "Enter Once",
+    ends: "2027-12-01",
+    url: "https://www.expediacruises.com/en-us/corporate/Contest",
+    added: "2026-12-30",
+  },
+
+  {
+    id: 1132,
+    title: "Valpak \u201cPuppy Bowl\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "50 Winners: $100 e.l.f. Cosmetics Gift Card Each (Total ARV $5,000; Each Daily Entry Requires a Pet Photo + Title + Caption, Closes 8:00 AM ET Feb 15); 50 US + DC, 18+",
+    frequency: "Enter Daily",
+    ends: "2027-02-15",
+    url: "https://www.valpak.com/puppy",
+    added: "2026-12-30",
+  },
+
+  {
+    id: 1133,
+    title: "Abe\u2019s \u201cGraduate Scholarship\u201d Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner: $5,000 Check for Graduate School Expenses (Total ARV $5,000; No Abe Loan Required); 50 US + DC, 18+, Enrolled in a Graduate Program at an Eligible US Title IV Institution (Excl. For-Profit) or Parent of Such a Student",
+    frequency: "Enter Once",
+    ends: "2027-02-28",
+    url: "https://abestudentloans.com/resources/scholarships/graduate-college-scholarship-sweepstakes-2026-27/",
+    added: "2026-12-30",
+  },
+
+  {
+    id: 1134,
+    title: "Garden Tower Project \u201c12th Annual Garden Tower Giveaway\u201d",
+    type: "sweepstakes",
+    prizes: "258 Winners (Over $6,800 Total): 1 First Place Garden Tower 2 Family Bundle ($1,079) + 3 Live Plant Bundles + Composting Worms + Free Shipping, 7 Second Place Garden Tower 2 ($399) + Free Shipping + Live Plants Bundle, 250 Third Place $100 Garden Tower 2 Discount + Seed Packet + Seed-Saving Ebook; US and Canada Only",
+    frequency: "Enter Once",
+    ends: "2027-02-28",
+    url: "https://gt.gardentowerproject.com/annual-giveaway-2027/",
+    added: "2026-12-30",
+  },
+
+  {
+    id: 1135,
+    title: "Maison Demain \u201cParis For Two\u201d Sweepstakes 2027",
+    type: "sweepstakes",
+    prizes: "1 Grand Winner: Round-Trip Economy Airfare for 2 from a Major Contiguous-US Airport to Paris, 3 Nights at a 4-Star Paris Hotel + L\u2019Ovale Diamond Pendant Necklace in 14K Gold, 1/4 Carat (Retail $775; Grand Prize ARV $4,400; Limit 1 Entry per Person/Email via Entry Popup on Sponsor Site); US 50 + DC 18+ (19 AL/NE, 21 MS), Canada incl. Quebec Age of Majority, UK and Mainland France 18+",
+    frequency: "Enter Once",
+    ends: "2027-05-30",
+    url: "https://demaindiamonds.com/",
+    added: "2026-12-30",
+  },
+
+  {
+    id: 1136,
+    title: "GFUEL \u201cNintendo Switch 2 Giveaway\u201d 2027",
+    type: "sweepstakes",
+    prizes: "10 Monthly Winners (1 per Entry Period): Nintendo Switch 2 Console + 2 Controllers Each (ARV $449.99 Each, Games Not Included; Limit 2 Entries per Person per Monthly Period, Entries Do Not Carry Over); 50 US + DC, 18+",
+    frequency: "Enter Monthly",
+    ends: "2027-08-27",
+    url: "https://gfuel.com/pages/nintendo-switch-2-sweepstakes-entry-rules",
+    added: "2026-12-30",
+  },
+
+  {
+    id: 1137,
+    title: "Taylor Guitars \u201cSigned Ben Harper Gold Label 512e\u201d Guitar Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner: New Taylor Gold Label 512e Special Edition Acoustic Guitar Signed by Ben Harper (ARV $2,999; Entry Joins Taylor Insider Email List); 50 US, 18+",
+    frequency: "Enter Once",
+    ends: "2027-01-26",
+    url: "https://insider.taylorguitars.com/sweepstakes-us",
+    added: "2026-12-30",
+  },
+
 
   {
     id: 1111,
@@ -2284,17 +2445,6 @@ const SWEEPSTAKES: Listing[] = [
   },
 
   {
-    id: 996,
-    title: "IGA \u201cHoliday Ugly Sweater\u201d Sweepstakes",
-    type: "sweepstakes",
-    prizes: "3 Judged Winners: $750 + $500 + $250 Visa Gift Cards (Total ARV $1,500; Upload Photo in Holiday Ugly Sweater); 50 US + DC, 18+",
-    frequency: "Enter Once",
-    ends: "2026-12-29",
-    url: "https://woobox.com/qrprds",
-    added: "2026-12-20",
-  },
-
-  {
     id: 990,
     title: "Portland Gear \u201cHoliday Giveaway 2026\u201d Sweepstakes",
     type: "sweepstakes",
@@ -2906,18 +3056,6 @@ const SWEEPSTAKES: Listing[] = [
     frequency: "Enter Once",
     ends: "2026-12-31",
     url: "https://rhacollection.com",
-    added: "2026-10-21",
-  },
-
-  {
-    id: 237,
-    title: "Hallmark Channel “Countdown To Christmas” Sweepstakes 2026",
-    type: "sweepstakes",
-    prizes: "(1) Grand: $20,000 Check + $250 Spoonful of Comfort Gift Card (ARV $20,250) + (11) Weekly: $1,000 + Spoonful of Comfort Package Each (Total ARV $32,759.89); 50 US + DC + PR, 18+",
-    frequency: "Enter Weekly",
-    ends: "2026-12-29",
-    url: "https://christmasmoviegame.hallmarkchannel.com",
-    hot: true,
     added: "2026-10-21",
   },
 
@@ -4962,16 +5100,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-12-15",
   },
   {
-    id: 918,
-    title: "Maverik “Raptor Rampage” Sweepstakes",
-    type: "sweepstakes",
-    prizes: "Grand: 2026 Ford Raptor + $5,000 Check + up to $1,000 Travel/Accommodations for Pickup in Salt Lake/Davis County, UT (ARV approx. $75,000); 21 States Only — AZ, AR, CA, CO, ID, IA, KS, MI, MN, MO, MT, NE, NV, NM, ND, OK, OR, SD, UT, WA, WY — 18+ (19+ NE; No Purchase Necessary, Free Mail-in AMOE)",
-    frequency: "Enter Once",
-    ends: "2026-12-29",
-    url: "https://maverik.com/sweepstakes/index.html",
-    added: "2026-12-15",
-  },
-  {
     id: 920,
     title: "Kentucky Dream Giveaway #004 — 2019 Ford Raptor + Two Honda Dirt Bikes",
     type: "sweepstakes",
@@ -5364,7 +5492,7 @@ export default function Home() {
         </section>
 
         <p style={{ color: "#94a3b8", fontSize: "0.8rem", marginTop: "40px", lineHeight: 1.6 }}>
-          Listings last verified December 29, 2026. Always check the official rules on
+          Listings last verified December 30, 2026. Always check the official rules on
           the sponsor&apos;s page before entering. Sweepstakes Central is not affiliated
           with the sponsors listed.
         </p>
