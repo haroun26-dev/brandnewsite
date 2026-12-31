@@ -17,10 +17,10 @@ interface Listing {
   added: string; // YYYY-MM-DD — NEW badge shows when added within the last 3 days
 }
 
-// Listings verified December 30, 2026. Update this list regularly —
+// Listings verified December 31, 2026. Update this list regularly —
 // remove ended sweepstakes and add new ones by editing this file and redeploying.
 const SWEEPSTAKES: Listing[] = [
-// Listings verified December 30, 2026. Update this list regularly —
+// Listings verified December 31, 2026. Update this list regularly —
 // remove ended sweepstakes and add new ones by editing this file and redeploying.
   // ---- Instant Win Games ----
 
@@ -481,17 +481,6 @@ const SWEEPSTAKES: Listing[] = [
 
 
 
-  {
-    id: 412,
-    title: "Camel \u201cOut There\u201d Giveaway Instant Win Game",
-    type: "instant",
-    prizes: "1,400 Instant Winners: $25 Digital Choice Prepaid Mastercard Each (Total ARV $35,000); 50 US + DC, 21+ (Tobacco Consumers with Registered Camel.com Account; Excl. MA & MI)",
-    frequency: "Enter Daily",
-    ends: "2026-12-30",
-    url: "https://www.camel.com/secure/promotions/outtheregiveaway.html",
-    hot: true,
-    added: "2026-11-06",
-  },
 
 
 
@@ -953,6 +942,142 @@ const SWEEPSTAKES: Listing[] = [
 
 
 // ---- Sweepstakes ----
+
+  {
+    id: 1139,
+    title: "HowToo “Dream Build Giveaway”",
+    type: "sweepstakes",
+    prizes: "Grand Prize: Up to $150,000 — Up to $100,000 Toward Winner-Chosen Vehicle + Up to $25,000 Parts/Accessories + Up to $25,000 Installation/Customization; 4 Finalists: $5,000 HowToo Credit Each (Total Up to $170,000; Free Account Actions/Mail-in AMOE, No Purchase Necessary); 50 US, 18+ (Age of Majority)",
+    frequency: "Enter Once",
+    ends: "2027-01-31",
+    url: "https://howtoo.com/giveaway",
+    hot: true,
+    added: "2026-12-31",
+  },
+
+  {
+    id: 1140,
+    title: "T-Mobile Tuesdays Week #552 Sweepstakes",
+    type: "sweepstakes",
+    prizes: "Grand: $27,000 Check + $11,571 for Taxes/Other Use (ARV $38,571); 20 First Prizes: $270 Check Each (Total ARV $43,971; Free Online AMOE or T-Life App, Not Both); 50 US + DC + PR + USVI, 18+",
+    frequency: "Enter Once",
+    ends: "2027-01-05",
+    url: "https://amoe.tmt.t-mobile.com/",
+    hot: true,
+    added: "2026-12-31",
+  },
+
+  {
+    id: 1141,
+    title: "Joy Rewards “Trip to Super Bowl LXI” Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner + Guest: 2 Super Bowl LXI Tickets (Feb 14, 2027, Inglewood, CA), 3 Hotel Nights, Round-Trip Coach Flights for 2, Hotel/Game Bus, 2 Gift Bags + $750 Check (ARV Up to $13,450; Each Joy Coin = 1 Entry, Joy Rewards Account Required); 50 US + DC, 18+ (19 AL/NE)",
+    frequency: "Enter Daily",
+    ends: "2027-01-21",
+    url: "https://www.us-joy.com/",
+    hot: true,
+    added: "2026-12-31",
+  },
+
+  {
+    id: 1142,
+    title: "Gambino’s “Trip to New Orleans” Sweepstakes",
+    type: "sweepstakes",
+    prizes: "Grand: Trip for 2 to New Orleans Feb 5–9, 2027 — 4 Nights at The Blake Hotel, Balcony Parade Tickets Feb 6 & 7 with Meals, Ground Transportation + Round-Trip Coach Airfare Up to $1,000 Total or $1,000 Visa Gift Card (ARV $4,999; Free Entry Form = 25 Entries); 50 US + DC, 18+",
+    frequency: "Enter Once",
+    ends: "2027-01-20",
+    url: "https://gambinos.com/pages/giveaway",
+    added: "2026-12-31",
+  },
+
+  {
+    id: 1143,
+    title: "Marriott Bonvoy “Celine Dion Paris 2026–2027” Sweepstakes",
+    type: "sweepstakes",
+    prizes: "3 Winners: 2 Tickets to Celine Dion in Paris (May 2027) + 1-Night Hotel Stay for 2 at Le Méridien Paris Arc de Triomphe (ARV $1,521–$1,755 Each, Total $4,797; Airfare Not Included; Free Marriott Bonvoy Membership Required); 50 US + DC + Listed Countries, 18+",
+    frequency: "Enter Once",
+    ends: "2027-04-08",
+    url: "https://www.joinmarriottbonvoy.com/CelineDionParis/EN-GB",
+    added: "2026-12-31",
+  },
+
+  {
+    id: 1144,
+    title: "Chicago Bears App Scavenger Hunt Sweepstakes",
+    type: "sweepstakes",
+    prizes: "Daily Prizes Dec 28–Jan 3 (Total ARV $3,738.10): Dr Pepper 12-Packs/Cases, $230 Bears Pro Shop Gift Card, Autographed Gear + Final Day: 2 Tickets + Parking Pass for a 2027 Bears Home Game, Bears Jacket + 1-Year Dr Pepper Supply (ARV $1,129.48; Find/Tap Hidden Dr Pepper Can in Bears App Daily from 9 AM CT); US Excl. RI, 18+",
+    frequency: "Enter Daily",
+    ends: "2027-01-03",
+    url: "https://links.chgobrs.com/p8NWu4",
+    added: "2026-12-31",
+  },
+
+  {
+    id: 1145,
+    title: "Valvoline Instant Oil Change “Winter Visa Gift Card” Sweepstakes",
+    type: "sweepstakes",
+    prizes: "6 Winners: $500 Visa Gift Card Each (Total ARV $3,000; Pick Jacksonville, FL or Mooresville, NC Drawing Location; No Purchase/Visit Required); 50 US + DC, 18+",
+    frequency: "Enter Once",
+    ends: "2027-01-30",
+    url: "https://www.vioc.com/qas/cltgiveaway/",
+    added: "2026-12-31",
+  },
+
+  {
+    id: 1146,
+    title: "Denver Broncos “Home Team Partner” Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner: 4 VIP Tailgate Passes + 4 Field-Level Tickets to Broncos vs. Chargers at Empower Field at Mile High (Jan 9 or 10, 2027) + 1 Autographed Jersey (ARV $1,250); US, 18+",
+    frequency: "Enter Once",
+    ends: "2027-01-01",
+    url: "https://web.witcontests.com/broncos/sweepstakes/win/home-team-partner-260803",
+    added: "2026-12-31",
+  },
+
+  {
+    id: 1147,
+    title: "TestAce Giveaway: $250 and a Year of TestAce Pro",
+    type: "sweepstakes",
+    prizes: "4 Prizes (1 per App — Instagram, TikTok, YouTube, Facebook): $250 + 1 Year TestAce Pro Each (ARV $449 Each, Total $1,796; Comment on Giveaway Post + Free TestAce Account); 50 US + DC, 13+ (Under 18 Needs Parent/Guardian Permission)",
+    frequency: "Enter Once",
+    ends: "2027-01-03",
+    url: "https://testace.org/giveaway/",
+    added: "2026-12-31",
+  },
+
+  {
+    id: 1148,
+    title: "comfiroom January 2027 Giveaway",
+    type: "sweepstakes",
+    prizes: "1 Winner: 1 comfiroom Single-Seat Home Theater Recliner of Choice (Simple or Classic Series), Worth Up to $899 (Gleam Entry Actions, Daily Return Entries); US, 18+",
+    frequency: "Enter Daily",
+    ends: "2027-01-31",
+    url: "https://wn.nr/PErXjph",
+    added: "2026-12-31",
+  },
+
+  {
+    id: 1149,
+    title: "Alaskan Seafood Guys “20 Person Seafood Boil” Sweepstakes",
+    type: "sweepstakes",
+    prizes: "1 Winner: 20 Person Seafood Boil Package — Shrimp, Snow Crab, Crab and Shrimp + Lobster Clam Bake Kits (ARV $625); US, 18+",
+    frequency: "Enter Once",
+    ends: "2027-01-31",
+    url: "https://app.viralsweep.com/sweeps/full/187dcd-243866",
+    added: "2026-12-31",
+  },
+
+  {
+    id: 1150,
+    title: "ProAudioStar “Mackie CR8SBT Studio Subwoofer” Giveaway",
+    type: "sweepstakes",
+    prizes: "1 Winner: Mackie CR8SBT Studio Subwoofer with Bluetooth (ARV $199.99); 50 US + DC, 18+",
+    frequency: "Enter Once",
+    ends: "2027-01-03",
+    url: "https://wn.nr/RzEChp8",
+    added: "2026-12-31",
+  },
+
 
   {
     id: 1125,
@@ -3931,16 +4056,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-11-24",
   },
 
-  {
-    id: 666,
-    title: "Travel + Leisure Vacations “2-2-2 Getaway” Sweepstakes",
-    type: "sweepstakes",
-    prizes: "1 Winner: Pro Sports Getaway — 2 Game Tickets, 2 Hotel Nights, 2 Round-Trip Coach Airfare + $200 Uber Gift Card (ARV Up to $3,000); 50 US + DC, 28+",
-    frequency: "Enter Once",
-    ends: "2026-12-30",
-    url: "https://222getaways.com/pro-sport",
-    added: "2026-11-24",
-  },
 
 
 
@@ -4564,16 +4679,6 @@ const SWEEPSTAKES: Listing[] = [
 
 
 
-  {
-    id: 849,
-    title: "Disney+ Perks “Ice Age: Boiling Point” Premiere Sweepstakes",
-    type: "sweepstakes",
-    prizes: "1 Winner: 3-Day/2-Night Trip for 2 to Ice Age: Boiling Point Premiere in Los Angeles or New York — Airfare, Hotel, Ground Transport, Premiere Admission + $100 Cash (ARV $2,960); 50 US + DC, 18+ (Disney+ Perks Login or Free Email AMOE per Official Rules; Ends 8:59 AM PT Dec 30)",
-    frequency: "Enter Daily",
-    ends: "2026-12-30",
-    url: "https://perks.disneyplus.com",
-    added: "2026-12-10",
-  },
 
   {
     id: 850,
@@ -5492,7 +5597,7 @@ export default function Home() {
         </section>
 
         <p style={{ color: "#94a3b8", fontSize: "0.8rem", marginTop: "40px", lineHeight: 1.6 }}>
-          Listings last verified December 30, 2026. Always check the official rules on
+          Listings last verified December 31, 2026. Always check the official rules on
           the sponsor&apos;s page before entering. Sweepstakes Central is not affiliated
           with the sponsors listed.
         </p>
