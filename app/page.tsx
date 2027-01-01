@@ -69,17 +69,6 @@ const SWEEPSTAKES: Listing[] = [
     added: "2026-12-25",
   },
 
-  {
-    id: 1038,
-    title: "Miller Lite Football 2026 Instant Win Game + Sweepstakes",
-    type: "instant",
-    prizes: "1,000 Instant Winners: $25 Venmo Payment Each + National Grand: Trip for 2 to a 2027/28 Regular-Season NFL Game \u2014 Airfare, 2 Hotel Nights, 2 Tickets + $250 Spending Money (ARV $3,067; Keyword Ticket Drawings Closed Nov 1 \u2014 Leave Keyword Blank for National Prizes); 50 US + DC Excl. ME, 21+",
-    frequency: "Enter Daily",
-    ends: "2027-01-03",
-    url: "https://www.millerlitefootball.com/",
-    hot: true,
-    added: "2026-12-24",
-  },
 
   {
     id: 1022,
